@@ -1,0 +1,418 @@
+[
+ {
+  "best_bid": 79972.74,
+  "best_ask": 79972.75,
+  "ts": 1788657056.9747744
+ },
+ {
+  "best_bid": 79972.79,
+  "best_ask": 79973.61,
+  "ts": 1788657057.510705
+ },
+ {
+  "best_bid": 79981.39,
+  "best_ask": 79981.4,
+  "ts": 1788657117.803793
+ },
+ {
+  "best_bid": 79981.39,
+  "best_ask": 79981.4,
+  "ts": 1788657118.397532
+ },
+ {
+  "best_bid": 79981.39,
+  "best_ask": 79981.4,
+  "ts": 1788657118.982921
+ },
+ {
+  "best_bid": 79985.1,
+  "best_ask": 79986.14,
+  "ts": 1788657119.6592305
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80099.0,
+  "ts": 1788657236.1974382
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80099.0,
+  "ts": 1788657289.4956808
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80099.0,
+  "ts": 1788657305.6275609
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80099.0,
+  "ts": 1788657367.361149,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80099.0,
+  "ts": 1788657395.2468438,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80200.0,
+  "best_ask": 80099.0,
+  "ts": 1788657456.4781506,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80200.0,
+  "best_ask": 80099.0,
+  "ts": 1788657484.4208946,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80200.0,
+  "best_ask": 80099.0,
+  "ts": 1788657513.4234326,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80100.5,
+  "ts": 1788657538.109093,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80100.5,
+  "ts": 1788657538.1166158,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79944.59,
+  "best_ask": 79944.6,
+  "ts": 1788657585.7552097,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79944.59,
+  "best_ask": 79944.6,
+  "ts": 1788657588.3487372,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79915.59,
+  "best_ask": 79915.6,
+  "ts": 1788657685.672054,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79924.38,
+  "best_ask": 79924.39,
+  "ts": 1788657851.8833768,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79928.36,
+  "best_ask": 79928.37,
+  "ts": 1788658031.1773722,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79919.84,
+  "best_ask": 79919.85,
+  "ts": 1788658216.6871362,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79920.0,
+  "best_ask": 79920.01,
+  "ts": 1788658388.9700096,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79987.48,
+  "best_ask": 79987.49,
+  "ts": 1788658571.7006907,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 80008.59,
+  "best_ask": 80008.6,
+  "ts": 1788658772.269001,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79977.41,
+  "best_ask": 79978.72,
+  "ts": 1788658930.5523384,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79966.59,
+  "best_ask": 79966.6,
+  "ts": 1788659114.1018014,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79966.45,
+  "best_ask": 79966.46,
+  "ts": 1788659290.795952,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79943.1,
+  "best_ask": 79943.11,
+  "ts": 1788659475.8379145,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 80005.19,
+  "best_ask": 80005.2,
+  "ts": 1788659655.456204,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79983.79,
+  "best_ask": 79983.8,
+  "ts": 1788659833.2697055,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 80008.33,
+  "best_ask": 80008.34,
+  "ts": 1788660016.7752042,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79938.49,
+  "best_ask": 79938.5,
+  "ts": 1788660198.7221985,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79952.59,
+  "best_ask": 79952.6,
+  "ts": 1788660376.7108917,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79976.98,
+  "best_ask": 79976.99,
+  "ts": 1788660561.141761,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79960.03,
+  "best_ask": 79960.04,
+  "ts": 1788660738.6021771,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79989.87,
+  "best_ask": 79989.88,
+  "ts": 1788660921.6008658,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79959.6,
+  "best_ask": 79959.61,
+  "ts": 1788661105.2357395,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79949.21,
+  "best_ask": 79949.22,
+  "ts": 1788661281.5816293,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79920.83,
+  "best_ask": 79920.84,
+  "ts": 1788661466.059477,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79916.65,
+  "best_ask": 79916.66,
+  "ts": 1788661646.649773,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79933.22,
+  "best_ask": 79933.23,
+  "ts": 1788661828.1000147,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79943.51,
+  "best_ask": 79943.52,
+  "ts": 1788662010.5173302,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79920.93,
+  "best_ask": 79920.94,
+  "ts": 1788662191.3827388,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79914.57,
+  "best_ask": 79914.58,
+  "ts": 1788662372.7634149,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 79922.37,
+  "best_ask": 79922.38,
+  "ts": 1788662532.067961,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 80060.15,
+  "best_ask": 80060.16,
+  "ts": 1788666413.2954807,
+  "best_bid_size": 0.00719258,
+  "best_ask_size": 0.06168935
+ },
+ {
+  "best_bid": 80300.0,
+  "best_ask": 80099.0,
+  "ts": 1788666485.5934527,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80027.53,
+  "best_ask": 80027.54,
+  "ts": 1788666486.9048033,
+  "best_bid_size": 0.03465765,
+  "best_ask_size": 0.03399789
+ },
+ {
+  "best_bid": 80009.63,
+  "best_ask": 80009.64,
+  "ts": 1788666586.7193232,
+  "best_bid_size": 0.00396483,
+  "best_ask_size": 0.19382342
+ },
+ {
+  "best_bid": 80006.25,
+  "best_ask": 80006.26,
+  "ts": 1788666599.0974462,
+  "best_bid_size": 0.05344805,
+  "best_ask_size": 0.03370743
+ },
+ {
+  "best_bid": 80200.0,
+  "best_ask": 80099.0,
+  "ts": 1788666663.1692896,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80100.5,
+  "ts": 1788666663.662997,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 80100.0,
+  "best_ask": 80100.5,
+  "ts": 1788666663.6911898,
+  "best_bid_size": 1.0,
+  "best_ask_size": 1.0
+ },
+ {
+  "best_bid": 80006.25,
+  "best_ask": 80006.26,
+  "ts": 1788666664.8277001,
+  "best_bid_size": 4.245e-05,
+  "best_ask_size": 0.37930147
+ },
+ {
+  "best_bid": 80006.25,
+  "best_ask": 80006.26,
+  "ts": 1788666675.5434425,
+  "best_bid_size": 0.07010187,
+  "best_ask_size": 0.00355626
+ },
+ {
+  "best_bid": 80034.39,
+  "best_ask": 80034.4,
+  "ts": 1788666704.9409933,
+  "best_bid_size": 1.08794659,
+  "best_ask_size": 0.01012358
+ },
+ {
+  "best_bid": 80200.0,
+  "best_ask": 80099.0,
+  "ts": 1788666705.147566,
+  "best_bid_size": 0.05,
+  "best_ask_size": 0.05
+ },
+ {
+  "best_bid": 80040.0,
+  "best_ask": 80040.01,
+  "ts": 1788666723.868147,
+  "best_bid_size": 0.07906557,
+  "best_ask_size": 0.00712776
+ },
+ {
+  "best_bid": 80066.98,
+  "best_ask": 80066.99,
+  "ts": 1788666753.7696836,
+  "best_bid_size": 0.18571425,
+  "best_ask_size": 0.02096054
+ },
+ {
+  "best_bid": 80053.01,
+  "best_ask": 80053.02,
+  "ts": 1788666846.7266302,
+  "best_bid_size": 0.10149913,
+  "best_ask_size": 0.01430291
+ },
+ {
+  "best_bid": 80039.6,
+  "best_ask": 80039.61,
+  "ts": 1788667031.3474686,
+  "best_bid_size": 0.00222905,
+  "best_ask_size": 0.22552172
+ }
+]

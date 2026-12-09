@@ -1,0 +1,18 @@
+TikTok @3jsa7 — phone upload pack (MOTION videos)
+=================================================
+All tt01–tt10 are MOTION-GRAPHIC videos (~7s each), not static slides.
+Brand: GENERATOR SIZER · generator-sizer.com
+
+1. Copy this folder to your phone (USB / LocalSend / Drive).
+2. Open TikTok as @3jsa7.
+3. Set bio:
+   Free size calculators
+   Generators · batteries · welders · coops · HVAC
+   Size first. Buy second.
+   ↓ tools
+4. Link in bio: https://generator-sizer.com/
+5. Upload tt01 first, paste caption from CAPTIONS.txt.
+6. 1–2/day. Next batch uses the same motion engine:
+   python HermesTools/autosocial/scripts/gen_tt_motion.py
+
+Do NOT post Machine Room money-mechanics (mr-*) on this handle.

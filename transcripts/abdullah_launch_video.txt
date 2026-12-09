@@ -1,0 +1,193 @@
+[0.0s] Hey, how's it going? So if you're watching this video, then chances are that you have made a kick ass product
+[4.3s] And now you're looking forward to make a product demo video. You've come to a right place
+[7.8s] So in this video, I'm going to quickly explain you how you can come up with great product demo videos all the way from coming up
+[15.2s] With the ideation of that on planning and scripting and coming up with the storyboard and then finally
+[21.3s] Executing the video now you might be wondering who am I and why am I telling you this? My name is Abdullah
+[26.0s] I'm the owner of Attic studio. We ship product demo and launch videos for funded startups and big corporate
+[32.4s] Completes for model ML, air wallets, TARS, etc. And as you can see, I'll just show you a quick glimpse of
+[40.2s] We filmed and shipped over 24 product launch videos on the month of April and as far as on the March
+[47.4s] We did 20 videos and for the month before that 21 and the month before that we did 21
+[53.6s] So every single month we ship around 20 to 22 videos including product demos and product launch videos for big companies
+[60.7s] So if you're watching this video, let me tell you what this is
+[63.6s] This is basically a framework we use at Attic studio to create demo videos for SaaS companies
+[68.7s] Now this is for SaaS founders product leads and marketing teams who need a demo video that actually could worse
+[74.3s] Now what this is not is a launch video guide like I'm going to make a launch video guide again
+[78.7s] But this is not a launch video guide
+[80.7s] This is strictly for demo videos the ones that show
+[84.4s] Explained and closed deals for your SaaS product inside this framework. I'm going to actually go through five fundamentals
+[90.6s] What is the difference between a launch video and a demo video?
+[93.0s] And what are the two approaches that you can utilize for a demo video?
+[96.6s] What is going to be a polished version and what is going to be a fast ship?
+[99.4s] What are the five fundamentals? What is the hook system?
+[101.8s] What is the process that we use at Attic studio to ship these demo videos and why fest impression is everything for your product?
+[108.6s] Now the difference between a launch video and a demo video before anything you need to understand the difference
+[113.9s] So a product launch video is basically something that builds the hype
+[116.5s] It creates anticipation and it teases the product before it goes live
+[119.6s] It is designed to generate the buzz and it is excitement announcement that you can use on Twitter
+[124.2s] LinkedIn and all these other platforms now
+[126.1s] This is a quick example of a product launch video that we shipped for our company that we work with and it also
+[131.8s] Got reposted by Y Combinator. You can see the example
+[135.2s] As you can see here, this is more focused on the UI and actually captivating the attention and we're actually teasing the product
+[141.6s] Okay, what does the product showcases? What is it about?
+[144.2s] So that's how the product launch videos actually look like now on the other hand, how does demo videos look like now?
+[150.0s] This is another example of a demo video here. You can see we go in a lot more depth
+[154.8s] We actually showcase the product UI we go inside the product and show you from the user point of view
+[160.8s] How the product is actually going to look like and product demo videos are relatively longer than product launch videos
+[166.0s] Here you go
+[177.1s] As you can see here, we're actually showcasing the main product demo here and how it is going to look like
+[181.2s] Reaching your ideal candidate in the right place
+[183.4s] Barbie automates the end-to-end outreach process with multi-channel sequences
+[187.1s] Seamlessly apply AI personalization with fully managed. That's the main difference
+[191.3s] You didn't showcase the product UI inside your product demo videos
+[194.0s] It is very important those videos are going to be a bit slow because we need to make sure your audience
+[198.8s] Understands the product. So that's why you need to give them time
+[201.6s] So that being said there are two approaches that you can pick now
+[205.2s] One of them is going to be a polished video and one of them is going to be a fashion
+[208.9s] So I'm also going to show you example
+[211.0s] This is one example of a polished video that we made for scale AI a company in which we professionally motion design the video
+[216.7s] We scripted it. We storyboard it. We could have used it everywhere. This is like your flagship asset
+[221.2s] You can use it on your paid ads and social media. You can use it as a landing page video
+[224.7s] You can use it in your invest index. You can also give it to your sales team so they can also
+[228.8s] You know showcase your product demo videos and your sales calls now
+[231.8s] Most of the companies use this approach when their product is ready, you know, it's stable
+[235.8s] It's not changing a lot of their features. Their main UI is finalized. You have to go with this approach
+[247.5s] Now what we're actually doing in this video is we are showcasing as I said the main UI of the video
+[252.0s] It might look ugly on the front end, but that's the reality
+[255.7s] You don't need to be captivating attention because someone if someone is watching your product demo video
+[259.4s] There's a high chance the audience is already worn either they have watched your ad either they have followed you
+[263.7s] Or you're organic either they have a word about if they're watching the product demo video
+[267.0s] The case is really simple. They need to see how the product itself looks inside
+[271.4s] so that's what we make sure in a product demo video to
+[275.0s] Break down your product UI and showcase them and give them a motion design look so we can explain your product
+[280.0s] How it actually works now the second approach that you can use if you do not want to spend a lot of money
+[285.3s] And you want to fast ship your product because if you're still iterating your product your features are going to change
+[289.6s] Your UI is going to change now
+[290.8s] This is a difference between a polished video and something that you can utilize as a screen recording that you can iterate fast
+[296.6s] And keep on captivating and changing. This is something that you should post shout out to my guy you should so you can take an example of this video
+[302.0s] So it's basically you give a talking at video and then you just do a screen recording process of your product
+[307.8s] You go through the product you can AB test different messaging with this one
+[311.0s] You can go through a feature specific walkthrough
+[313.0s] So for example, if you want to highlight a certain feature in your product, which is your main gun
+[317.3s] For example on notion no taking is the main gun. So they actually talk about that the most
+[321.2s] So if you want to highlight set in feature in your walkthrough, you can use this screen recording process now
+[326.1s] You can use this for onboarding flows
+[327.6s] You can update this every sprint cycle that you are having in your product. You can update this really quickly
+[332.9s] It's not that costly and you can update this anytime you want now
+[336.0s] Let's talk about the five fundamentals that we have to keep in mind when we're making a product demo video
+[340.4s] So the initial few seconds of your product demo video you need to talk about the solution
+[345.5s] You talk about the solution that you talk about the demo that how your product actually solves that solution
+[350.2s] Then you talk about the features and then you talk about the CTA
+[353.0s] The main problem that product demo videos have nowadays is that they actually jump into their features
+[358.6s] Nobody cares about your features talk about the solution first then showcase the demo how your product solves that
+[364.0s] Problem and then you talk about the features that your product has so first thing is that the outcome comes first and the features
+[370.4s] comes second. Nobody cares about your product XYZ feature. They care that how your product
+[374.5s] solves their XYZ problem, open with that problem or the result, never with a feature tool. For
+[378.9s] example, a bad product demo video would be our platform supports real time editing. What
+[383.8s] would be a good one? Your team will never lose work in their email threads. If you talk
+[387.4s] about the problem, you talk about what solution you're going to be giving with your product.
+[390.8s] Now the third and the five most important thing is that you need to make sure you're
+[393.4s] scripting it before you record. This is where the most SaaS founders waste money.
+[397.0s] They open a screen recorder and they start clicking around. The script needs to
+[400.5s] make sure that it defines what you're going to showcase in what order and what
+[403.8s] voiceover you're going to be using. So your script makes sure that your
+[407.0s] production is not going in based. So how we do it in Addix is basically anytime
+[410.6s] that we're working with a client in a product demo video, our script writer,
+[414.4s] our creative director actually goes inside the product and uses it for
+[417.4s] 24 to 48 hours. So he and she can actually get a familiarity with the
+[421.0s] product before we even start the scripting. So now let's just say you
+[424.4s] have built one mother demo video. Now, how does click up base 44 these
+[430.6s] companies make sure to maximize their creatives? What they do is that if they're
+[435.4s] going to build one mother video, they're going to create multiple hooks of this.
+[439.0s] I'm going to explain this visually in the presentation. Now each one is going
+[443.0s] to target a different audience and a pain point. One 60 second demo video
+[447.1s] becomes two, three assets by swiping the opening. Now what happens is that
+[450.8s] you get three videos just for 10% extra cost. You can test it
+[455.1s] simultaneously and you can double down on the winner. Now, as I said,
+[458.5s] you make one mother video of 60 seconds and then you make four hooks for that.
+[463.8s] So what happens is you make one product demo video and then you change the
+[468.6s] initial hook of those videos and then you try to target two, three
+[473.3s] different ICPs. So why is it beneficial? What happens is that you do not have
+[477.9s] to spend a lot of money on that. You can test a lot of different angles on
+[481.8s] ad creatives on social media and also a B test on your landing page that what is
+[486.6s] getting the most convergence and what is actually working for your product
+[490.7s] demo video. Now what happens is, for example, you make one 60 second video.
+[495.3s] The first hook can be about the founders. You build a great product,
+[498.5s] but if nobody understands it in 30 seconds, you can use it for LinkedIn ads.
+[502.0s] Now the second can be about paid point. Your landing page gets the traffic,
+[505.4s] but nobody signs up for a trial. You can use it for a YouTube pre-roll.
+[509.0s] The hook seek can be about dream outcome. Now imagine every visitor instantly
+[513.6s] getting what your product does. Now this is just like examples of the opening
+[516.8s] lines that you can change. You change these three opening lines with
+[520.1s] five percent of the extra effort. You test it simultaneously and you just
+[523.6s] double down on the winning angle that you find on your script or your copy.
+[527.7s] Simple as that. Now the main question that you might have in your mind is,
+[531.5s] okay, Abdullah, what about the softwares that offer multiple features?
+[534.9s] Right. 90% of the softwares offer multiple features. Now this is like a core problem
+[540.3s] many SaaS founders face. Like they try to over explain a lot of their
+[545.3s] features in just one product demo video. If a software offers more than one
+[549.6s] feature or multiple features, please do not try to cover them all in just one
+[553.5s] single video. This is where you need to make separate
+[556.2s] feature videos that cover one single feature that is being mentioned.
+[559.8s] That is something that you can utilize on and also run ads. This is how
+[563.6s] ClickUp, Base44, Notion, Asana, Irritable, Monday.com, all these big
+[569.5s] companies run their ads with. They make product feature videos that
+[573.8s] actually talks about one single feature when they're running product demo ads on them.
+[577.7s] For example, ClickUp just launched ClickUp Agents and this is going to be
+[580.9s] one feature video of ClickUp Agents that is going to be around 20 to 25 seconds
+[584.9s] that explains only one thing, ClickUp Agents. Simple. It's going to have its
+[589.4s] own lender, it's going to have its own marketing department that goes through
+[593.3s] and talks only about one thing, which is ClickUp Agents. So do not try to bundle
+[598.0s] all the features and over explain in your main product demo video.
+[601.5s] You need to make sure that if your product has complex features,
+[605.6s] please give them other feature videos that you can utilize on social media
+[609.4s] and ad platforms that can redirect the audience towards your main landing
+[612.8s] page. So in very simple words, now you might be
+[616.4s] wondering, okay, what is the process that you use at
+[619.5s] AdX Studio and how do you guys come up with, you can say product demo videos. Now
+[623.9s] you can see by our videos and the type of quality we make that we're really good
+[627.6s] with product demo and launch videos. And if we're making like 20 to 22 of them,
+[630.6s] every single month, of course, we're going to make sure that we are,
+[633.7s] you know, increasing our quality. Our process is really simple. On the first
+[637.7s] phase, what we make sure to do and what you can also do
+[641.0s] with your in-house team is you need to learn your product inside out.
+[644.5s] We go inside the product, we use the product, we actually make sure that
+[648.7s] we are in the same shoes as we are for the customers,
+[652.8s] and then we define the creative direction. This is the point where we make
+[656.3s] sure to map out exactly what we are about to build.
+[659.2s] Now on the second hand, then we start doing the research.
+[662.9s] On the research phase, we go through Reddit, we go through competitors, we go
+[666.7s] through users feedback. We make sure that we have joint
+[669.8s] forums with joint communities. On the basis of that, we see
+[673.3s] what is the winning angles on a winning launch videos or product
+[676.7s] demo videos which are getting a lot more
+[679.0s] convergence. We write the script on the basis of that.
+[682.2s] And once we write the script, we always share the script with the founder or the
+[686.2s] head of departments. So we make sure that we get an approval
+[689.1s] before we touch a single frame. Now I want to show you the back ends
+[693.3s] of what happens once we have done the scripting part.
+[696.4s] So after that, we move on to the storyboarding part. As you can see here,
+[700.1s] like this is the amount of effort that we put in.
+[703.5s] In every single frame, you can see this is a really clean UI product
+[707.4s] video that we're making for Model ML. And we go inside the product, we make sure
+[712.0s] that the UI we're showcasing is about the Model ML itself.
+[715.4s] Now this is like the comment that one of her, you could say
+[719.8s] creative director made is that if we can showcase and if we can change the
+[723.7s] graphs according to the main UI which is being
+[726.5s] showcased in the product itself, the video is going to be 10 times better.
+[730.2s] But because this is going to actually give familiarity
+[733.3s] to the customers that okay, if I'm seeing a product UI in a product demo video,
+[738.3s] that UI is also the same inside the product itself.
+[742.0s] So you get an idea that once we do the script, once we do the creative
+[746.3s] direction, this is where we bring the visuals to life.
+[749.6s] And once that's something that we get an approval on, we start doing our
+[753.0s] production and we move on to our production phase.
+[755.8s] So pretty much that's how our simple process is.
+[759.0s] You get one shot at this product demo video because
+[762.6s] as I said before, I'm going to say it again, when was the last time you used the
+[766.6s] software, you didn't like and you came back to it.
+[769.5s] It happens never. So if you want to make sure that your
+[772.8s] user understand your product before they even jump onto your product, you
+[777.8s] need to make a very detailed demo video. And if you can do that by
+[781.6s] yourself, great. If you want us to take care of it,
+[783.8s] book a call with us at Avis Studio and we're going to take care of it.
+[786.9s] Peace.

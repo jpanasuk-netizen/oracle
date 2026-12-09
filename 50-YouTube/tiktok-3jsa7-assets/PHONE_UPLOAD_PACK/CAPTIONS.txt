@@ -1,0 +1,90 @@
+﻿===== tt01-starting-watts =====
+Your generator sticker is lying to you.
+
+Running watts â‰  starting watts. Fridge: ~150W run / ~600W start. Well pump: ~1000 / ~2100.
+
+Free calculator â†’ link in bio
+#generator #backuppower #outage #preppers #diy #sizing
+
+
+===== tt02-well-pump-lra =====
+Well pumps kill generators on startup. LRA is the trap.
+
+1/2 HP: ~1,000W run / ~2,100W start. Size the spike or you stall.
+
+Free chart â†’ link in bio
+#wellpump #generator #offgrid #preppers #backup
+
+
+===== tt03-headroom =====
+Generators hate 100% load. Hot. Loud. Short-lived.
+
+Add ~20% headroom. Leave room for the appliance you forgot.
+
+Free sizing â†’ link in bio
+#generator #diy #outage #prepping #backuppower
+
+
+===== tt04-fridge-inverter =====
+You don't need 4,000W to run a fridge + freezer.
+
+~1,000W inverter can win if you respect the surge.
+
+Walkthrough â†’ link in bio
+#fridge #generator #outage #inverter #preppers
+
+
+===== tt05-gas-propane =====
+Propane stores forever. Gasoline doesn't.
+
+Trade: ~25% less runtime, ~10% less power on dual-fuel. Indefinite storage.
+
+Fuel math â†’ link in bio
+#propane #gasoline #generator #prepping #stormprep
+
+
+===== tt06-transfer-switch =====
+Never back-feed the house. Suicide cords kill linemen.
+
+Transfer switch or interlock. Licensed electrician. Permits matter.
+
+Circuit planner â†’ link in bio
+#electrical #generator #safety #transferwitch #outage
+
+
+===== tt07-battery-dod =====
+Nameplate â‰  runtime. Depth of discharge + inverter losses first.
+
+LiFePO4 ~80% usable. AGM ~50%. Same Ah. Different night.
+
+Runtime calc â†’ link in bio
+#lifepo4 #battery #offgrid #solar #prepping
+
+
+===== tt08-tongue-weight =====
+Tongue weight ~10â€“15% of trailer weight. Miss this and you sway.
+
+GVWR is not a suggestion. Hitch class matters.
+
+Free calc â†’ link in bio
+#trailer #towing #rv #truck #gvwr
+
+
+===== tt09-coop-space =====
+Cramped coops = sick birds. Size by bird, not vibes.
+
+Nesting boxes, run space, heat lamp watts â€” do the math first.
+
+Free coop calc â†’ link in bio
+#backyardchickens #homestead #chickens #coop
+
+
+===== tt10-hvac-btu =====
+Bigger AC is not colder. It's short-cycling and humidity.
+
+Size by room BTU load. Mini-split oversize is a real mistake.
+
+Free load calc â†’ link in bio
+#hvac #minisplit #airconditioning #btu #homeimprovement
+
+

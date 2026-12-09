@@ -1,0 +1,11 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/data.json
+.env
+.env.*
+!.env.example
+*.tmp
+*.log
+*.db
+*.sqlite
+*.mp4

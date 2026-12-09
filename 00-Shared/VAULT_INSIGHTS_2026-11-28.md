@@ -1,0 +1,55 @@
+# Vault insights — 2026-11-28
+
+I'll start with the vault rules in `GROK.md`, then ingest anything new in `raw/` and write today's cross-note digest.
+
+Rules are in. Next I’ll see which `raw/` files are still unprocessed and match the digest format from the latest insight.
+
+The latest digest is 2026-11-27 and `raw/` looks unchanged. I’ll confirm file dates, then read the wiki for links that earlier digests have not already named.
+
+`raw/` is unchanged since 24 September, so tonight is a dreaming pass. I’ll read the wiki notes and look for pairings earlier digests have not already named.
+
+Eighty days of digests have already paired most of the obvious lines. I’ll check a short list of phrases that may still be unjoined.
+
+No new captures in `raw/`. The five links below are pairings none of the notes, and none of the earlier digests, put in one place. I’m writing that into today’s digest.
+
+No new captures in `raw/`. Tonight is a dreaming pass. The digest is `insights/2026-11-28.md`.
+
+# Vault insights — 2026-11-28
+
+## NEW NOTES PROCESSED
+
+- None. `raw/` still has the same 11 captures. The newest raw write is `raw/2026-09-24-everestchris-websites.md` (2026-09-24). The newest wiki write is `wiki/proof-first-local-business-website-loop.md` (2026-09-30). `wiki/` holds 38 markdown files. `wiki/e-com/` is an empty folder. Each of the 11 raw files is already cited from at least one wiki note. Nothing was created or extended tonight. Dreaming-only night.
+
+## CROSS-CONNECTIONS
+
+1. **One tier is Meta account standing. The other tier is how far a referral is from you.** [[whop-ads]] says Whop's agency accounts sit at Meta's top tier, and then names priority in the auction, a lower cost per thousand at scale, and a Meta rep plus a Whop account manager rather than the standard one. [[whop-partner-program]] says there are two tiers: a first tier is a business referred directly, and a second tier is a business referred by someone you referred, with a smaller share. [[Whop MOC]] puts "two tiers" on the partner bullet and "agency accounts" on the ads bullet. The ads note does not say "first tier," "second tier," or "referred." The partner note does not say "Meta" or "top tier." The map does not say "top tier." No note places "Meta's top tier" next to "Two tiers."
+
+2. **The methods note sends every method-two onboard through the referral link. The partner note's first tier is a business referred directly.** [[whop-two-methods]] says enrol as a partner on day one so every method-two onboard comes onto Whop through the referral link. [[whop-partner-program]] says the first tier is a business referred directly, and the second tier is a business referred by someone you referred. The methods note does not say "first tier," "directly," or "second tier." The partner note does not say "method-two onboard" or "day one." No note places "referred directly" next to "comes onto Whop through the referral link."
+
+3. **The lane points at a note for render quality. That note names a pipeline law and does not use the word quality.** [[machine-room]] says render quality for the MPT / HyperFrames path is under [[youtube-xiaobai-correspondence]]. That note's rules are that objects, actions, and VO must correspond, that the actual render is verified before it is a deliverable, that rework stops at two evidence-based rounds, and that old renders are never overwritten. It says those rules were adopted as MPT / HyperFrames pipeline law. The lane note does not say "pipeline law," "correspond," "deliverable," or "max 2." The law note does not say "render quality" or "Machine Room." No note places "Render quality" next to "pipeline law."
+
+4. **The same ZenoX community is the best open-source proxy on one note and the best public proxy on the other.** [[google-commerce-playbook]] says the free competitor community at `skool.com/google-ads-ecom` has a 12-course, 100-module syllabus exposed publicly, and that this syllabus is the best open-source proxy for how a Google Shopping scaling course is shaped. [[google-commerce-doctrine-only]] says that same ZenoX Media community was the best public proxy in this capture, inside the phrase "a public/free proxy." The playbook does not say "public proxy." The doctrine note does not say "open-source." No note places "best open-source proxy" next to "best public proxy."
+
+5. **The instruction file says raw is the archive. The park note says this vault's archive for that capture is raw, and it names a different archive path that is not here.** [[GROK]] says move nothing out of `raw/`, that raw is archive, and that the note records it was processed from `raw/<file>`. [[treg-park-until-verified]] says the analysis would park the tool in `90-Archive/vault-tools-evaluation/`, that this path is not a folder in this vault, and that this vault's archive for the capture is `raw/` here. The instruction file does not say `90-Archive` or name treg.to. The park note does not say "Move nothing out" or "raw is archive." No note places "raw is archive" next to "This vault's archive for the capture is `raw/`."
+
+## CONTRADICTIONS OR GAPS
+
+- **"Month two or three" still has no start date.** [[trinity-build-order]] dates the article 2026-06-28. [[00 Home]] dates the vault 2026-09-05. Today is 2026-11-28. That is 153 days after the article date and 84 days after the vault date. The 60th day after 2026-09-05 was 2026-11-04. The 90th day after 2026-09-05 is 2026-12-04. [[processor-compounding]] refuses its own month-one / month-six timeline as a measurement of this vault. The build-order sentence has no such refusal, and it does not say which date the month words use.
+- **The 30-day reference window is another day further outside the rule.** [[youtube-slideshow-pattern-mine]] step 1 asks for slideshows from the last 30 days. As of 2026-11-28 the index rows are 81 days old (house S01 and S02, 2026-09-08) and 79 days old (the Voxyz_ai thread, 2026-09-10). The S02 hook cell is "tombstone is labeled wrong." The stole cell on that row is "folklore-vs-gears + 3-question test." The note does not say the hook is that stolen pair, or which hook family either phrase belongs to.
+- **"Before Q4" still has no date.** [[google-commerce-playbook]] says a 60-day warm-up before Q4, then names Black Friday, Cyber Monday, Christmas, and New Year. [[google-pmc-approval-pattern]] says both stores spend small and learn before Q4. Both notes are dated 2026-09-24. Neither dates the quarter or the start of the 60 days. Today is 2026-11-28, 65 days after those notes. A calendar fourth quarter began 2026-10-01, so today is day 59 of that calendar. The notes do not say they mean that calendar.
+- **The board still says ingestion is running. The newest capture is nine weeks and two days old.** [[threads-in-motion]] says a thread is in motion when capture or processing is happening now, and its processor row says ingestion is running. [[trinity-failure-modes]] says to run ingestion even once a week. The newest raw file is 2026-09-24 (65 days). The newest wiki write is 2026-09-30 (59 days). The Done table is still "this vault, 2026-09-05" and still lists only the Grok skills dump.
+- **The graph tip says every leaf links home. Five leaves leave that link unclosed.** [[00 Home]] says every leaf note carries a Map callout linking back to its MOC and [[00 Home]]. [[google-commerce-playbook]], [[google-commerce-doctrine-only]], [[google-merchant-center-gating]], [[google-pmc-approval-pattern]], and [[google-shopping-ads-vs-classic-search]] each end on `[[00 Home|Home]` with the link unclosed. [[E-commerce MOC]] ends on `[[00 Home]]|← Home` and has no Map callout.
+- **"Unit economics" and "different surface" still name the Machine Room split on different notes.** [[google-commerce-playbook]] uses "unit economics" and does not say "surface." [[E-commerce MOC]] and [[google-commerce-doctrine-only]] use "different surface" and do not say "unit economics."
+- **The website note uses "batch" for two instructions and does not say which one stands.** [[proof-first-local-business-website-loop]] records the page line that a sample batch is shown, and the validation heading "no batch, no paid mailing." It does not say the heading retires the page line.
+- **The park note's test heading and its status word are not one sentence.** [[treg-park-until-verified]] says the playground test below was not run. The heading under that sentence is "Proposed test." No other wiki note contains "playground."
+- **Still open.** Step 1 of [[youtube-slideshow-pattern-mine]] saves story arc and CTA, and step 2 logs story-drop and action, with no sentence that identifies them. Concepts 4, 12, and 14 ("nobody went to jail," "why studios bill themselves," "the Korean friend line item") appear on no other wiki note. Accent style is logged and not defined. [[00 Home]] counts 82 annotated import notes in the same sentence as a separate wiki-ingestion count, and it does not say the 82 are the files now in `wiki/` (38 markdown files). The home tag line still stops before #ecom and the later capture tags. $5.84 has no measurement file ([[youtube-politics-niche-skip]]). The video publish actor is unnamed ([[youtube-zero-dollar-protocol]]). The kill-metric heading has no body ([[whop-outreach-then-ads]]). The ads launch prompt is omitted ([[whop-ads]]). The CLI permission list is omitted ([[whop-hermes-cli]]). treg.to headlines are unchecked and no signup was run ([[treg-park-until-verified]]). Demonetization-safe script rules still have no note. [[treg-park-until-verified]] still has `date: 2026-09-24` and `#decision · 2026-09-30`. [[google-shopping-ads-vs-classic-search]] is tagged `ecs`. [[google-merchant-center-gating]] is tagged `ops`, `gating`, and `doctrine`, with no `ecom` tag. The playbook, the doctrine hold, and the approval pattern use `ecom`. [[google-commerce-playbook]] still points the cluster at `[[e-commerce MOC]]`. `wiki/e-com/` is still empty. [[judgment-stays-human]] still does not name Whop. [[threads-in-motion]] Doctrine is still Whop only. No reasoning digest for 2026-10-12 or 2026-10-15. `insights/2026-10-02.md` through `insights/2026-10-06.md` and `insights/2026-10-18.md` record that reasoning did not run. `insights/2026-11-23.md` and `insights/2026-11-24.md` are HTTP 402 stubs.
+
+## TOMORROW'S SUGGESTED ACTION
+
+- On [[whop-ads]], put "Meta's top tier" next to "Two tiers" on [[whop-partner-program]].
+- On [[whop-partner-program]], put "referred directly" next to "comes onto Whop through the referral link" on [[whop-two-methods]].
+- On [[machine-room]], put "Render quality" next to "pipeline law" on [[youtube-xiaobai-correspondence]].
+- On [[google-commerce-playbook]], put "best open-source proxy" next to "best public proxy" on [[google-commerce-doctrine-only]].
+- On [[GROK]], put "raw is archive" next to "This vault's archive for the capture is `raw/`" on [[treg-park-until-verified]].
+
+Processed: no new raw files. Notes created: none. Notes extended: none. Digest: `insights/2026-11-28.md`.

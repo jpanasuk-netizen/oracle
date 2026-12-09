@@ -1,0 +1,51 @@
+# Chapter 10: The Environment + Timing Fix — Engineer the Wake-Up Away
+
+The least glamorous triggers are usually the last ones standing. Nobody writes viral posts about bedroom temperature. Nobody does a podcast tour about light leaks. But if your log shows wake-ups that *vary in time* — 2:20 one night, 3:40 the next, not clockwork — and they're worse in a hot, stuffy, or noisy room, you may be one cheap Tuesday away from the most satisfying fix in this book. And if your log shows the opposite — wakes pinned to the same fifteen-minute window nightly, rain or shine, hotel or home — then your trigger isn't in the room at all. It's the appointment your brain made with 3 AM. This chapter handles both, in that order.
+
+## Part 1: The environment sweep
+
+Work through these four, one per night or all at once if you're impatient. Each has a one-line test so you're reading results, not vibes.
+
+**Temperature.** The body needs to drop its core temperature to initiate and maintain deep sleep, and a warm room fights that all night — with the fight peaking in the shallow second half. The range worth trying is roughly **60–68°F (16–20°C)**, and for most adults the cooler end of that band is where the good nights live. Test: if your log's worst nights coincide with warm evenings, closed windows, or heavy bedding — set the thermostat two degrees cooler tonight than feels comfortable at bedtime, and compare three nights. A fan does double duty (airflow plus noise masking, below). If you share a bed with someone whose temperature preferences differ from yours, remember this is an experiment, not a negotiation: two weeks of testing, one blanket layer each so neither of you is hostage to the other's thermostat.
+
+**Noise.** The midnight noise that wakes you is rarely the noise itself — it's the *change* in noise: a door, a siren's fade-in, a partner's shifting. The fix isn't silence, which is impossible; it's masking, which flattens the changes. White or pink noise from a small speaker or app, steady and low, gives your brain a consistent floor so that transient sounds don't spike above it. Test: three nights with a masker, three without. Masker nights quieter? That's your answer for about $20.
+
+**Light.** Even modest light reaching your eyes during sleep can shallow out sleep, and it doesn't take a sunrise to do it — a charging LED, a streetlamp through thin curtains, a bathroom door left ajar. Test: make the room as dark as you can make it tonight (tape over LEDs, blackout options ranging from proper curtains to a $10 sleep mask) and see whether the log notices. Dark and boring is the goal; your future self at 3 AM should open their eyes and see nothing at all — because seeing nothing means no clock-check and no light-triggered surfacing. Two practical notes: your eyes' light sensitivity at night is far higher than your daytime intuition suggests (you can perceive a flashlight through your closed eyelids — of course a streetlamp registers), and the test cuts both ways. If your log's worst nights followed evenings of bright late screens, you've found a second entry point for the same lever: dim the *evening*, not just the room.
+
+**Partner and pet factors.** Snoring (yours or theirs — see Chapter 9 either way), blanket theft, different bedtimes, a dog that re-invents itself at 2:50 AM. Test: one or two nights apart — spare room, couch, wherever — and compare the log. If sleeping solo for two nights visibly softens your wakes, you've learned the room's problem has fur or a name. You do not have to exile anyone permanently; you've just located a variable worth negotiating with. (A partner's snoring deserves one more sentence: if the sleep-apart test improves *your* nights, and their snoring is loud, note it in your log anyway — you may be collecting the evidence that gets *them* to Chapter 9. The trigger you discover during your experiment is sometimes somebody else's.)
+
+**The 60-second version, for the impatient:** tomorrow morning, do all four — thermostat down two degrees, masker on a timer, tape over the LEDs, phone charging outside the bedroom. Four changes at once violates the one-at-a-time rule *if you're debugging*, but there's a case for running the full sweep first: if four cheap changes together produce a visibly better fortnight, environment was real and you can then isolate which lever mattered most by removing them one at a time. If the fortnight is unchanged, you've cleared the whole trigger in one test cycle instead of four.
+
+Note what this sweep is not: it's not a hygiene list to adopt wholesale. Each item exists because your log gave it a reason. An item that doesn't match your log gets dropped without guilt. Load reduction, not lifestyle.
+
+## Reading your sweep results
+
+After your test fortnight, read the log the same way you've read it before — trend, not nightly noise:
+
+- **Wakes shorter or rarer, and the room changed** → environment was real. Keep the levers that moved the needle; drop the ones that didn't; move on to your primary fix chapter with a quieter stage.
+- **No change, and your wakes were clockwork** → environment was a bystander; the conditioning half of this chapter (or Chapter 6) is your real target.
+- **No change, and your wakes were scattered** → look outside the bedroom entirely: re-run the Chapter 4 and 5 self-checks against the fresher data, because a negative here is useful information about where your trigger *isn't*.
+
+One honest caution: environment fixes feel so immediate that they're easy to over-credit. If the first three cool-dark-quiet nights are also your three least stressful nights of the month, give it another week before filing the result. Correlation is the start of the reading, not the end of it — that discipline applies to every trigger in this book, including the boring ones.
+
+## Part 2: Breaking the 3 AM appointment
+
+Now the stranger, more interesting trigger. If your wake is pinned to the same time nightly — same fifteen-minute window, night after night, regardless of what you ate or drank — coincidence stops being the best explanation. Your brain has learned the pattern, and expectation itself is arousing: the closer your body rolls toward the predicted wake, the lighter your sleep gets, until the prediction fulfills itself. It's the same machinery that wakes you two minutes before an important alarm — pointed, this time, at 3 AM.
+
+And it feeds itself. The more you've *noticed* the pattern, the more your brain has noticed you noticing — anticipating a wake-up is, physiologically, a mild rehearsal of having one. That sounds bleak until you flip it: a loop partly powered by expectation is a loop you can partially starve. You can't argue with a prediction, but you can make yourself harder to predict. The goal of every move below is the same: **introduce enough variability that the brain loses confidence about when the wake should happen.**
+
+**Randomize bedtime, deliberately.** For one to two weeks, vary your bedtime by **±30 minutes** night to night — 10:15, then 10:45, then 10:00 — changing it on purpose, not by accident. A predicted wake is calibrated to a predicted schedule; wobble the schedule and the calibration degrades. Expect this to feel wrong ("everyone says keep a consistent bedtime!") — consistency still matters most at the *other* end of the night, which is the next move.
+
+**Anchor the morning, hard.** Pick one wake time and keep it constant, seven days a week, then get **daylight into your eyes within the hour** — outside if possible, ten to thirty minutes. This does two jobs at once: a fixed wake time is the strongest single stabilizer of a sleep schedule (far more powerful than a fixed bedtime), and early daylight sets the clock that makes your shallow-sleep window shallow *at the right hours*. Morning anchor, evening wobble — that combination is the trick.
+
+**The alarm-free probe, on a low-stakes day.** Once, on a morning that doesn't matter, don't set an alarm. Some conditioned wakers find their wake time drifts or softens when nothing is predicted — which is itself useful information, and a safe one to collect on a Saturday.
+
+**The weekend caveat.** Sleeping in feels like recovery and often trains Monday's 3 AM: a two-hour weekend lie-in shifts your shallow-sleep window, so Monday's fragile hours land earlier — right in the middle of your night — and the wake arrives exactly when the week needs you functional. You don't need monastic weekends. Loosen, don't eliminate: cap the sleep-in at about an hour past your weekday wake time, and get your morning daylight even on Saturdays. The daylight matters more than the clock.
+
+## When two triggers overlap
+
+Most readers' profiles are "primary + contributor," and environment is the most common contributor precisely because it's the least diagnosed. The sequencing rule: **run this chapter's sweep first if environment showed up in your log at all, then move to your primary fix chapter** — not both from scratch in the same week. Stacking five changes at once makes it impossible to tell which one worked, and this book's whole method is built on being able to tell. One sweep, one primary fix, log the difference between them. If your primary fix is the stress work of Chapter 6, the ordering is easy: environment changes tonight, stress work starts when the sweep's results are read.
+
+A note on how the two triggers interact, because they're not just additive: an arousing room *amplifies* every other trigger. The stress-wired surfer wakes into a warm, bright, noisy room and stays awake; the same surfer in a cool dark silent one rolls over. That's why the environment sweep is worth running even when environment isn't your primary — it's not competing with your main fix, it's removing the friction from it. Think of the sweep as tuning the stage your primary fix performs on.
+
+One closing note for the clockwork wakers specifically: conditioning-based wakes often need both halves of this chapter — the sweep because an arousing room makes the predicted wake more *likely*, and the randomization because it makes it less *predicted*. If after two weeks the appointment still holds, read Chapter 6 anyway; the no-clock-check rule and the 3 AM reaction-shrinking tools are the third leg of this particular stool, and for conditioned wakers they're the heaviest one.

@@ -1,0 +1,456 @@
+[0.0s] All right, I get asked a lot about the best way to use AI to research crypto and to enter crypto trades
+[6.1s] So today I'm going to be sharing the secret source with you how you can research positions to spot
+[12.3s] Potential opportunities in the market and I'm basically just going to run you through my entire flow that I used to spot trades
+[18.2s] I actually used the prompts that I'm going to share in today's video to spot a trade yesterday
+[21.9s] Which was a pretty nice breakout trade which ended up resulting in 20% gains overnight. I still think there's a trade here
+[27.8s] I'm actually going to speak about that today, but I truly feel like if you want to garner an edge in today's market
+[33.9s] Like you have to be using AI tools
+[36.0s] You just have to be using AI to research. You have to be using AI scanners
+[40.4s] You have to be using AI alert bots because it's the only way to stay ahead
+[44.5s] algorithms are now dominating the crypto market
+[46.5s] It's become such a more competitive space since 2021 and 2024 the industry's become more sophisticated
+[53.0s] And let's be honest even though over the past few weeks there has been some positive price action across bitcoin
+[58.7s] And you know some old coins will talk about that today. It still isn't peak bull euphoria where it's completely pve
+[65.0s] So I think that's really what I've tried to do over the past
+[68.6s] Couple of years as the market has you know become especially over the last 12 months
+[73.2s] You know a lot quieter a lot less volatile
+[75.6s] I really spent a lot of time learning AI perfecting my AI systems
+[80.2s] And now what I'm finding already, you know a couple of weeks back into some bullish price action for crypto
+[85.8s] This is stuff that can present lots and lots of opportunities. So I'm going to break down more of that here on the channel
+[91.4s] So firstly, let's just actually break down like what my basic research system is
+[95.8s] I'm going to keep things really simple today and then we'll expand on it in future videos
+[100.1s] Then at the end of the video
+[100.8s] I'll give you my opinion on the market for those who want to know my thoughts on bitcoin and the
+[104.6s] The broader market equities, etc
+[106.6s] But you know the first thing I do is I just scroll x every day and the cool thing about x now is that they have
+[111.7s] This crypto tab up the top so you can actually you know choose between whether you want to research
+[116.5s] Um AI so this is like a pure AI feed crypto or stocks. You can obviously create curated lists
+[121.9s] That's something I do as well. So if you scroll across I have my you know vc list of vcs
+[126.3s] I have my markets list, which is my um, you know favorite accounts in the space that I want to track
+[131.5s] So if I want something more curated I go here
+[134.2s] So what I'll do is I'll basically you know when I'm sitting down to research crypto
+[137.8s] I'll ping pong between the crypto feed, which is this one here
+[141.5s] This is you know automatically generated from x and the markets tab here, which is the
+[146.0s] Feed of people that I specifically want to see and you know accounts that I'm specifically interested in
+[151.8s] So a lot of my research starts on x
+[154.6s] I find it's like the best app on the planet to doom scroll because it's where all the alpha is
+[159.9s] You'll actually be shocked at how much alpha is posted here
+[163.4s] And basically what I do every morning is I sit down for like 15 minutes 20 minutes
+[167.1s] I literally just go through and I bookmark stuff that I think is relevant
+[171.7s] And I do this on the go like if I'm in the car on the way to the gym or if I'm in between meetings
+[176.0s] I'll just scroll bookmark and save things for later
+[178.8s] Then when I'm actually at my desk and I'm sitting down
+[181.3s] I'll go through my bookmarks and I'll start to use the research system that I'm about to show you
+[186.0s] So that is
+[187.3s] Basically, I think the highest leveraging you can do just becoming really really in depth on x and curating a good list
+[193.0s] And then if you want to add to this you apply the same principle for telegram
+[196.3s] So you get into telegram alpha groups and you run the same system
+[199.8s] Anytime you find something interesting you can save it into an ai it could be an ai chat on claude
+[205.7s] I'm going to show you how I personally am doing it on grokbot now because
+[208.9s] The grokbot basically has agents which have their own computers
+[211.6s] So a lot of this can be automated you just drop it into grokbot
+[215.2s] This can scan your accounts and it can actually save things for you and create a curated watchlist
+[219.8s] And the other thing you can do is obviously, you know pay for more curated information on discord
+[223.8s] For example, you know, we've curated a bunch of the best analysts in the space to help you guys
+[227.9s] We are running a sale right now, which you can check below
+[230.7s] For a limited time only you can get half price 99 dollars
+[233.9s] We've only done that I think once before in miles high high club history
+[237.4s] If you want more alpha and what I do with all my discord groups
+[239.9s] No matter whether it's my group or another discord alpha group that i'm paying for is actually run ai scanners
+[245.4s] So I get my grokbot or you can use another ai scanner of your choice if you're running like hermes on um, you know, uh
+[251.5s] A vps or another computer you can actually get it to scan your discord
+[256.6s] So it can actually extract the alpha from your favorite channels and present you a report
+[260.4s] I'll show you very shortly how to do that on grokbot
+[262.8s] But the first step before you even use ai to analyze things like charts like momentum like fundamentals is just idea
+[269.4s] Generation and curation I still find that manual curation is the best because I feel like I just become smarter if I'm tapped in with the market
+[275.8s] And I'm bookmarking I'm going through telegrams. I'm going through discords
+[279.0s] But you can certainly you know run ai to cover more surface areas where maybe you know
+[283.9s] You can't be in every single group looking at every single post and i'm actually going to show you today a prompt
+[288.5s] I'm going to give it to you for free, which is a ct signal scout
+[291.9s] So it can actually be scanning 24 seven
+[294.7s] Maybe you don't have the time to go through your entire feed or even if you do a 15 minute session
+[299.8s] Sometimes throughout the day stuff happens or people post our friend you might miss it
+[303.2s] So I actually created a scanner, which I'll show you which actually fills those gaps
+[308.2s] So, okay
+[309.7s] We scroll through all of our accounts. We bookmark the things that might be interesting
+[314.2s] So, you know, for example, I saw this post um from kyle on on chip
+[318.2s] I actually saw it a few days prior and then um, you know, I decided to do some more research
+[322.8s] A lot of people ask me miles. What are your favorite?
+[325.1s] um
+[325.8s] llms
+[326.6s] So ai models to actually research crypto and I gotta say it's it's probably grok right now
+[331.4s] I am working on a custom agent for grok because I do think it could be better
+[336.4s] Um in terms of some of the functionality it has and it's not super flexible like clod code where you can plug in
+[342.5s] You know mcp
+[343.5s] So like quiver or other data sources or get like, you know, kaito
+[347.5s] Api so you can start looking at mind share and like who's talking about what that's more advanced
+[352.2s] That is stuff that i'm building and spending more time on building that tooling for myself
+[356.0s] And I might share it with you guys in the future
+[357.5s] So make sure you subscribe if you want that
+[359.3s] But I think the highest leverage simple way to get started is to use uh grok because you know
+[364.4s] If you see a tweet that you like um like this one on a thesis in the top right hand corner of a tweet
+[370.8s] You have the option to it's this little button here in the top right whether it's on uh mobile or on desktop
+[376.7s] You have the option to expand the tweet into a chat. I always use the expert mode. I just you know, trust it more
+[382.2s] Um, also, you know trusted fully but you know
+[384.4s] It is the quickest way to pull information than having to go into like the white paper and and even like downloading the white paper
+[390.7s] And putting it through clod in my opinions inefficient when you can just do it on x
+[394.6s] Uh, and I'll basically just go through and I'll just ask questions
+[397.7s] So I'll say tell me more about the token. This is like a real chat that I was doing the other night
+[401.4s] Um, is it a goodbye like these are really basic questions
+[404.3s] But I just you know test the lm to just get various information. I consume all the information
+[409.4s] I ask who the founders are want to understand their background. That's very important. I asked for the revenue numbers
+[414.6s] I ask for you know, uh a potential catalyst. So in this case, uh chip really needs to turn on a fee switch
+[421.0s] If the value is to accrue to the token and um provide the token holders with more value
+[426.1s] So I basically just go through and ask questions, you know, I'm just hyper curious and I feel like this is the best way to
+[431.4s] Research tokens. It's just to be hyper curious about a token. Keep asking questions
+[435.4s] develop a real understanding of the strengths the weaknesses and the opportunities for a specific token now
+[441.8s] I've basically taken all of these questions and my own knowledge and I've you know used it to create a prompt here
+[447.0s] And I'll run it right now and I'll explain what it is
+[449.5s] This is like the full prompts that you can use whenever you want to research something
+[453.8s] So you're a senior crypto research analyst produce a full due diligence report on the token below a snapshot
+[460.0s] Revenue and cash flow who's in listings and access narrative?
+[464.2s] SWOT analysis and verdict. So I'm running that right now for chip, which is a token that I actually entered
+[470.2s] You know after doing my due diligence
+[472.0s] But if you use this prompt it'll save you a lot of time
+[474.6s] And all of the free assets including this prompt are available for free down below in my school community
+[479.4s] You just sign up for the school community and if you go over to classroom
+[483.6s] I have a free assets library which includes all of the prompts from every video
+[487.9s] This is where all of my guides are on trading bots all of my assets all of you know
+[491.8s] My best prompts for you know financial data sets and everything
+[494.9s] It's all going to be in the school and I've got some cool stuff here
+[497.5s] We just soft launched this so you know you'll be one of the first members to join
+[501.2s] It's free and it's a place where I can just basically put everything from these videos on the resources side
+[507.3s] So you can see here after running that prompt
+[509.9s] It basically you know has summarized the entire token for me the revenue the cash flow who's in the listings the narrative
+[517.2s] Basically to summarize chip is essentially you know a credit provider. So it's on-chain credit
+[523.0s] for
+[524.6s] Companies that need compute so you know a company like Nvidia for example
+[528.2s] They might need more compute so they can tap into the market and chip is basically financing this through on-chain credit
+[534.6s] Which I think is cool because they're generating real revenue and you can see this if you go to
+[539.6s] Where is it number two revenue and cash flow one of the questions I asked?
+[543.6s] They're actually doing annualized 23.4 mil
+[547.8s] They're doing quarterly gross revenue
+[550.2s] of
+[551.5s] 8.89 in q2
+[553.8s] q3 today just 2.8 mils. They're one of the only revenue generating protocols in crypto
+[558.7s] They have almost 500 million in tvl
+[561.5s] You know and compared to the valuation of the token. It's actually quite low
+[565.0s] I think the tokens at like a 400 mil fdv and they're basically doing
+[570.8s] You know they've got 492 million in tvl and annualized they could be doing up to you know 30 mil of revenue
+[576.9s] Which is if all of that was going towards buybacks
+[580.1s] This would be an undervalued token the thing that's actually holding it back is the fact it doesn't have a fee switch
+[584.6s] But on my analysis it was one of the more undervalued ai
+[588.6s] projects in crypto because they are a real play. They're a real business making real revenue
+[593.4s] Kyle did a great write-up on it if if you want to read more into it, but uh, yeah
+[597.4s] It was really interesting and I you know was just using ai to deepen my research of the protocol
+[602.5s] And then you know combine that with the technicals always fundamentals into technicals to manage my risk on a position
+[608.6s] Uh, that's also something I do a lot more of now in this environment
+[611.8s] Like once I have the fundamentals of you know, whether it's a stock whether it's crypto
+[615.6s] I always want to go onto the chart and I want to make sure that there's good risk reward
+[619.8s] For example on this one basically when I entered it was here about to break out
+[623.5s] It's like just starting to break out. I wanted to define my downside
+[626.8s] So if I enter here on the breakout
+[628.6s] I want to basically invalidate under the high time frame support level under the prior low
+[633.3s] That's a 10 stop and I put my stop in here. This line also helps me
+[637.7s] Um, you know my grokbot ai assistant actually alert me
+[641.1s] Obviously gets it alerts on trading view as well if my position is starting to invalidate
+[645.0s] If I want to manually, you know tweak execution even though I like preset a stop loss on the exchange
+[649.9s] And this just helps me understand like right if my thesis is wrong
+[653.3s] This is my limited downside
+[654.6s] But you know, I've got unlimited upside or at least like skewed rr to the upside because you know, this could run
+[660.2s] 64 percent to the upside. Um, you know to complete this full move
+[664.0s] But my downside is capped it from the time of entry 10 percent
+[667.8s] So I think the most important thing in trading is just understanding, you know, what your max drawdown is because
+[673.7s] Let's say I put 100k into this if my max drawdown is 10 percent, you know, I'm going to end up walking away with 90
+[679.0s] It's not so bad. Whereas if you don't set a max drawdown and or use leverage
+[684.2s] And you know, you're exposing yourself to 30 40 50k downside
+[687.5s] It becomes extremely hard to manage position. So I think people sometimes get position sizing wrong
+[692.4s] I think how they need to think about it is like, what is your downside?
+[695.4s] Like how much are you actually going to lose on a trade and almost when you open a trade
+[699.8s] Except that it's almost happened. Like when I open a trade like that, I'm like, yep
+[703.3s] I'm accepting in this case
+[705.1s] My position is going to be worth 90k and then all the upside is like free in your head
+[709.4s] I think it's important to like think from that perspective
+[712.0s] So you're not like caught out on a trade and I think, you know, this has basically just been learned through the hard lessons of
+[718.2s] Many cycles that will two cycles now. This is my third
+[721.1s] But in 2024 like even though I was making a lot of money
+[723.9s] I was doing some stupid things and round tripping because I wasn't you know in in validating positions correctly
+[728.8s] And I feel like a lot of us learned that lesson the great thing with ai now is it's like
+[733.0s] Helping us a lot when it actually comes to invalidation because I'll show you grokbot in a second
+[737.3s] And how to set it up as an assistant
+[738.6s] But you can literally tap it into like your exchange like a buy bit and you can have it reading your positions and sending you morning alerts
+[745.4s] and um actually sending you alerts when
+[748.4s] A position is about to invalidate in terms of a price target
+[752.7s] Which you can't really do on trading view because the alerts are stagnant
+[755.8s] So on trading view I can only set an alert if price crosses this level
+[759.5s] Whereas on grokbot it might you know, tell me hey miles, you know, here's your morning report
+[763.8s] Just letting you know your chip positions 2% off your invalidation
+[767.2s] You might want to consider paying attention to the chart and that just extra nudge to pay attention
+[772.6s] Actually helps me with managing positions and the same logic is for the flip side
+[776.6s] The upside profit taking is easier when you have awareness as well
+[780.5s] Very easy, especially when markets get busy to bury your head in the sand
+[783.8s] So ai is not just about finding alpha or scanning for alpha or helping you research
+[788.3s] It's also about execution and for me. I think that is just such a massive thing actually being
+[793.2s] You know more on top of my positions
+[794.8s] So that is essentially the prompt that I use to analyze tokens based on you know, things that actually matter
+[800.7s] Um, I think this will save you a lot of time now. Let's move on what you can do with grokbot
+[804.6s] Um, if you don't have grokbot, I don't necessarily think you have to go out and pay for it
+[809.6s] But it is very cool. I'll show you what it can do. I'll show you how I'm using it
+[813.2s] Um, but you can also replicate something similar on claude. It's really up to you
+[817.8s] But let me show you some of the cool stuff you can do and how I'm setting it up and
+[822.0s] Then I will run through the market because I do want to give you my uh, personal thoughts on the market
+[827.6s] Non ai related. These are just personal thoughts because it is starting to look a bit shaky
+[831.6s] And there's there's a reason why and I'll kind of tell you the the key line in the sand
+[835.0s] I think for bitcoin, you know, especially okay, so we're on grokbot now
+[838.5s] And I'm going to do a video on this in the future
+[840.5s] So make sure you subscribe because I can go really in depth
+[843.3s] But I'll go through the high level now
+[845.6s] Each agent essentially has on well the grokbot interface itself and then each agent can tap into grokbot's own computer
+[852.8s] So each each user gets a computer. So you get your own basically
+[856.4s] virtual computer that you can actually see what your agents are doing and
+[861.4s] It's on linux. So it can access your trading view can access your exchange
+[864.6s] Hey, it could go into your whatsapp your telegram pretty much whatever your email your slack
+[868.7s] And it could do anything. So the way to think about grokbot is like just chuck it literally anything
+[873.6s] And it's going to be able to do it now for crypto
+[876.2s] This is quite interesting because it opens up a lot of possibility like you could build a wallet tracker in here
+[880.8s] You could build a new listing sniper
+[882.6s] You could build an unlock and cattle catalyst bot reminder
+[885.9s] You could build a ct signal scout which I think is probably one of the best use cases
+[890.0s] So I thought today what I could do is literally just
+[893.4s] Create a new bot right in front of you and I'll show you what it could do
+[897.0s] So I'm going to click create new bot and I'm going to call it scout
+[902.2s] And I'm going to use this prompt which I made before the video and I'll show you what it is. So
+[908.1s] Your name is scout. You are a crypto signal detection bot
+[911.3s] Your only job is to find tokens gaining momentum on crypto twitter
+[915.0s] I guess crypto x now technically before the obvious and alert me with but it's always going to be ct
+[919.9s] And alert me with high signal low noise
+[922.5s] So it's going to log into x on my browser
+[924.6s] It's going to save a watch list of accounts. It can even just go onto the computer as you can see here
+[930.3s] This is scouts real screen. So you can see right now. He has google pulled up and he's going onto x
+[935.5s] He's gone onto x on his own and this is a computer that you can control like i'm controlling this virtually
+[940.8s] And the agent could control it 24 7
+[943.4s] Um, so what I could do is I could log into my x account
+[948.0s] Um, show him the accounts that I want him to scan and he's essentially going to scan
+[952.8s] All of the tokens that are being discussed. He's going to extract every token mentioned
+[957.0s] But he's going to ignore the majors. He's going to look at the FOMO leaderboard because FOMO has been popping recently
+[961.9s] It's been where a lot of people have been trading on chain and it's going to
+[966.2s] Look if a token is gaining or losing momentum
+[969.0s] And then it's going to create a report with a one line summary of the narrative being pushed
+[973.4s] Uh potential risk and it's going to link you to the origin posts
+[976.6s] So what I said before like I like to use x every day and I do it manually and that's still
+[981.8s] An essential part of my process because it helps me get better
+[984.9s] But the best thing about AI is now it can fill in the gaps and it can actually scan things
+[990.7s] When you're not even at your computer and the best thing about grokbot is
+[995.0s] similar to claude code. You can just chuck shit at it and
+[998.5s] It could do it on its own. I think it has a lot of tenacity. It's one of the best
+[1002.6s] AI
+[1003.3s] softwares that I've ever used in my life because you can literally just tell it to do stuff and it'll figure
+[1007.3s] Out a way to do it and it has its own computer. So the ui is like really easy to use versus like, you know, open claw
+[1014.3s] Or hermes where in many cases you need to like set up a new device set it up
+[1019.0s] Um, you know buy mac mini it breaks. It was like so janky
+[1022.9s] we've come
+[1024.2s] So far in the last eight months now that you can literally just like download this
+[1027.8s] You've got a virtual computer and it can just do stuff on your behalf
+[1030.4s] So i'm gonna do a deeper video later
+[1031.8s] We'll actually show you some examples of scripts that have been running overnight
+[1035.8s] Um, but in today's video
+[1037.4s] I actually wanted to give you more so like the ideas and the prompts that you could test yourself
+[1041.8s] Which will be available in the school community below under the video resource, but uh, I want to show you another one
+[1047.8s] Which I think is quite good
+[1049.5s] If you connect it to your accounts and this is perfect for the people that are complacent
+[1053.1s] Like I have been in the past you can actually create a position monitoring bot
+[1056.7s] Which will just go through all of your accounts every morning. So, you know, let's say you trade on
+[1061.5s] Bybit and blofen you could just
+[1063.8s] Either get the apis and give it to grokbot or you could just you know stay logged in on on on the browser
+[1068.6s] It's within its own environment and it'll essentially just look through your portfolio look through your positions
+[1074.4s] You can give it your stop loss your liquidation threshold
+[1077.0s] All of the levels each time you open a trade and it will just scan your positions
+[1081.4s] It'll basically be journaling for you, but it'll send you a morning risk brief
+[1085.1s] So you can find out how much risk you're taking on how much you're paying in funding
+[1088.6s] Like all of this stuff that you used to have to calculate manually like oh if I open it for eight hours
+[1092.5s] Like how much is it going to cost me in funding and is it worth it and all this stuff?
+[1095.8s] It's just going to be calculated for you
+[1097.8s] With a morning risk brief and you can combine this this is you know
+[1101.1s] What I have running every morning on a script with a morning brief that goes and aggregates your all your portfolio positions
+[1107.8s] The news that happened overnight the headlines that may affect your portfolio
+[1111.8s] um a follow-up prompt that I think is really good, uh, which you know technically could be created as a new bot is the
+[1119.7s] Uh stop loss and take profit darting and I think this can just be combined into the risk management bot
+[1125.1s] This essentially prepares orders for approval and this can actually trade in your behalf
+[1129.5s] I'm going to do a video on this in the future, but grew up walking literally execute trades on your behalf
+[1134.5s] So it can show you uh, so it can basically watch all of your trading view alerts
+[1138.2s] So every single position you're watching it can alert you when a price gets close to an entry
+[1143.3s] When when price comes close it'll send you an alert
+[1146.7s] I mean for me it's into slack because I have a slack account
+[1149.8s] In my company, but you know for you it might be on whatsapp. It could be on telegram
+[1153.0s] You can push a mobile notification whatever you want and it will say order ready
+[1157.1s] And I I feel like this is huge because this is like an area that I've struggled with in the past
+[1161.4s] It's like, yeah, I really want to open a position in my head
+[1164.5s] But you know when time comes to execute like maybe you've experienced this too
+[1167.9s] You just don't execute for whatever reason whereas this actually tells you the orders ready or it's getting close
+[1172.4s] Get ready to execute and then you know even if you don't want to have fully automated execution
+[1176.5s] Which even I don't a lot of the time because I still want to go in and manually execute
+[1180.4s] It'll actually you know alert you to that and it'll also alert you to follow your rules
+[1185.3s] And you can develop a system so you can actually create like a folder with you know
+[1188.9s] Markdown file of your trading system your rules your invalidations
+[1192.2s] So I feel like this is just so good for organization and you know making sure you don't miss trading opportunities
+[1198.1s] Which I think is a is a big thing for a lot of people. So
+[1201.5s] That is what grokbal can do. I have so many ideas, but I'm going to put a few of the top ones below in the school
+[1208.0s] So you can go down and check that out for free and you can start test to get out
+[1211.2s] If you don't have grokbal and you've just got claud you can actually do it or gbt codex
+[1215.8s] You can actually do it within the coding terminals
+[1218.0s] You'll be you'll still be able to do it
+[1219.3s] The only downside is if you're on your mac and the new mac goes to sleep you can't do anything
+[1223.7s] So maybe you want to consider a virtual server if you don't want to get grokbal
+[1227.6s] Maybe you want to consider a separate device with claud code always on that's just the only downside
+[1232.9s] And I just think the UI on grokbal is better. Hence or mostly UX actually like the actual experience of interfacing with the agents
+[1240.7s] Which is why I'm using it
+[1242.7s] Now let's go into discretionary aka my thoughts on the market not not the AI stuff
+[1248.9s] And I just want to go through bitcoin like I think the first thing to establish on the daily is that bitcoin
+[1253.8s] Technically is making lower highs now the I guess the positive thing is the fact we made a higher low
+[1259.4s] So this doesn't mean you know
+[1261.4s] It's very bearish the fact we're making lower highs because we do have the higher low technically
+[1265.3s] It would have been worse if this low was down here
+[1267.4s] But it is something to keep in mind that until we break and I do think this is the linens line in the sand for bitcoin
+[1273.2s] Above 81 to 82k. This is technically not a break of structure yet. Um, so keep this in mind
+[1279.2s] I know a lot of people are bullish. I think this is bullish as well like
+[1282.8s] Objectively, I think there's been a turning point in the sentiment of the market and bitcoin's behavior versus
+[1288.0s] Versus equities, but at the same time, I'm wary of the fact and I've said this in my last couple of videos
+[1293.0s] You know, we're heading into resistance. Um, and now we are starting to see bitcoin roll over a little bit
+[1298.4s] If you go into the h4, which should make this even cleaner and you know, we can actually even go one hour
+[1303.0s] You can see
+[1304.3s] It's actually just a range for bitcoin at the moment
+[1306.8s] And we're going to go back towards the bottom of the local range, which is here
+[1310.7s] We're kind of breaking below already mean depends where you draw it
+[1313.8s] Usually these are zone based supports, but we are heading down to the bottom here this support level
+[1319.1s] This was the last cluster of candles at 75.9
+[1323.4s] There was obviously one big wick which took us lower
+[1326.1s] But like could we be about to fill that wick like I actually think
+[1329.8s] Yes, based on momentum. I mean, you never know, but there is actually a chance here
+[1333.6s] We come down and fill this pocket between 72 and 74. That's almost base case in my head. Um, obviously
+[1340.5s] We can hold local range and you know
+[1343.4s] Potentially swing here and then pivot higher and start to make a run again
+[1347.3s] But now we have a resistance level at the 79 to 80 k zone. You see in this pocket here
+[1352.9s] So things are starting to look a little bit bearish on like a lower time frame for bitcoin like you have
+[1358.6s] You know, your stacked highs here. You have lower highs
+[1362.2s] starting to lose a bit of momentum
+[1364.3s] The other worrying thing is gold actually retrace the entire
+[1368.0s] Besson's buying back bond, you know, treasury announcement where gold absolutely flew alongside bitcoin
+[1373.8s] You can see gold's now retraced that and I think right now gold's actually lower than when Besson actually announced the buyback program
+[1380.6s] So gold's tanking. I'm actually bullish on gold mid to long term, but gold's doing badly
+[1385.5s] And um, you know bitcoin and gold run up on the same announcement
+[1388.7s] So, you know, bitcoin was actually holding up when gold was retracing
+[1392.6s] Um retracing but now bitcoin is starting to retrace. However, I do think it's a positive sign
+[1397.8s] That bitcoin hasn't retraced the whole move and that it's still showing relative strength versus gold
+[1402.4s] Like it is objectively positive that, you know, it hasn't round tripped
+[1406.8s] I guess people are asking like is it just lagging, you know, did gold front run and is bitcoin going to round trip?
+[1412.0s] Um, I don't think it'll round trip the full way, but I do think we can expect downside in the short term
+[1416.7s] So I think there are still great signs for bitcoin in the sense that
+[1420.6s] There was a lot of changing of hands of coins that happened in the mid 60s a lot of, you know, the weak hand sold out
+[1426.4s] Um, a lot of bullish people that were accumulating funds, etc. They bought in
+[1431.7s] Momentum has been strong. We got a big short squeeze and we didn't just round trip the entire move
+[1436.1s] Like, you know, we have held up and we've formed a range. Um, so, you know, objectively
+[1440.5s] I think bitcoin is in a decent spot
+[1442.6s] but
+[1443.4s] This was heavy resistance. We spoke about it and um, you know, until there is another catalyst until equities
+[1449.4s] And macro improves. I think it's it could be a little bit shaky. Obviously, you know
+[1453.0s] Oil spiking again on middle eastern concerns, you know equities are looking weak bitcoin wants to pump crypto wants to pump
+[1460.6s] People want to buy there is risk in the air, you know ponds robert hoods exploding
+[1464.4s] by the way
+[1465.0s] We I mentioned this uh
+[1466.6s] As a coin of interest in uh, the live streaming paradise on monday literally pumped like almost a 2x and I had already flown before that
+[1472.8s] That's crazy. Like people clearly want to get involved
+[1475.9s] With what's happening in the market right now. Um, the only thing holding crypto back is macro
+[1480.6s] So I would say crypto bullish macro bearish and macro right now is just weighing on the crypto market
+[1486.9s] Going through a few alts
+[1489.0s] And then um, I'll save the rest for
+[1492.1s] Maybe a live stream tomorrow or the day after so make sure you stand alert for that. Um zcash
+[1497.4s] You know finally starting to lose the noodle on four hour looking bearish
+[1500.9s] I'd love an entry between seven to seven forty. That'd be a great long-term entry
+[1504.7s] Hyper liquid losing as well. Um mid seventies is where I bid hyper liquid
+[1509.4s] Pump fund losing trend as well. Um
+[1512.4s] I think maybe we go down to the daily noodle. This has been
+[1515.5s] Basically riding the trend the entire way up and I think we just need to respect that
+[1519.1s] So I think we might form a range
+[1521.7s] Potentially giving us an entry on pump. I'm still bullish on that midterm
+[1525.4s] Um in a kind of similar story
+[1528.5s] I think we potentially see a convergence of the daily noodle and the support that you can see highlighted in the
+[1535.6s] Red here potentially coming back down to this zone. That is where I look to enter ena
+[1540.3s] And by the way going back to the grokbott point before if you just draw if you just scribble like this
+[1545.0s] And then tell grokbott to read your charts
+[1547.2s] It'll be able to just it's smart. It's ai it could see stuff
+[1551.4s] It'll just note where you want your entry
+[1553.8s] So that's also something you can do you can just like start scribbling
+[1556.7s] Um like this do things like this and just like draw an x and just say to grokbott every time I write an x
+[1562.2s] Like that's where I want to buy um or you just mark out a key level it can read the chart for you
+[1566.4s] So that's also pretty cool chip this I actually like this because it's looking very bullish just by the market looking bad
+[1572.0s] The only thing I would say is that I try um and bid the noodle
+[1577.4s] As closely as possible like potentially if we get a bit of a pullback you could look to bid
+[1582.3s] But in val for me is still below this wick low
+[1585.3s] So just accept that if you do get it up here, it's like a 15 in val
+[1589.0s] So pretty much, you know, you can't go to like super high leverage in my opinion. It's just a spot play personally
+[1594.9s] Uh robin hood. I mean things are still going crazy. I'll probably have to do another video on this
+[1600.2s] My overall thoughts on robin hood is that I'm very bullish on the ecosystem
+[1604.1s] I do think we are due for a bit of a cool down now like ponds went crazy
+[1607.9s] I'd still actually buy some ponds if it consolidated. I just think it went a little bit too crazy
+[1613.8s] I'll try and chart it for you guys. Um, yeah, you can see it actually broke down
+[1617.4s] You can see on the log chart. I was tracking this channel
+[1619.8s] broke down from the channel
+[1621.5s] And now we are coming back down to test um h4 noodle for the first time
+[1625.7s] honestly this noodle and um range low retest at the high 20s
+[1630.1s] If we actually got there got a nice bid then you could actually buy and then set your your stop below
+[1635.3s] That zone like this so you could look for a swing tp a little bit here and then ride the rest
+[1639.1s] Like if you think ponds will go out more
+[1641.1s] I think balance of probability is it can and you want a position to robin hood's leading launch pad
+[1645.9s] That's probably the play cash cats starting to come back down but not as interested
+[1649.9s] Um, yeah, some of the other memes like thinking cat interested but like very choppy
+[1653.9s] And then like ai ran and i'm kind of annoyed because I I actually spotted this and didn't um
+[1658.8s] Didn't execute on ai, which is the artificial enu coin. This went absolutely insane
+[1664.6s] Um starting to pull back a little bit now, but you know, I'm just not too sure on this one
+[1670.6s] Personally like the narrative, I guess is interesting like I guess bonding within video
+[1674.4s] You know stock cryptos bonding with stocks interesting narrative, but
+[1678.5s] I don't know. It's not revenue generating and
+[1681.6s] Getting in at a high price of a meme that isn't
+[1684.6s] Um, doesn't have like the revenue memetics and this is like just pure memetics
+[1688.4s] That's the only thing that
+[1690.0s] It has me a bit wary, but I do think it's like a leading meme
+[1693.0s] So, you know with these new ecosystems sometimes it's just easy to beat the leaders, but
+[1698.0s] Yeah, going down from there. I'm not actually that interested in the rest. I'm very interested in the ecosystem
+[1702.4s] I'm tapped in looking at stuff all the time. Um, but I'm just not
+[1707.0s] Not vibing loading into these ones specifically really only sticking to the major
+[1711.9s] Major ones right now or maybe, you know, taking some more speculative plays down the track
+[1716.3s] I'm gonna do some stuff in the future on ai to like spot on chain stuff
+[1720.2s] I'm doing a lot of tests right now in my own time
+[1722.5s] But I'll only kind of do a video on that once I'm you know confident in what I'm what I'm sharing and I've actually tested it
+[1727.6s] So, yeah, I think that's it for now guys
+[1730.1s] If you want to join the discord where the alpha drops first make sure to join
+[1733.4s] Um, we've got amazing analysts in their paradises in their fabi and myself
+[1736.7s] Um, more and we have multiple live streams sessions a week where we're breaking everything down
+[1741.2s] And I think the community's really been enjoying
+[1744.0s] Um, a profitable couple of weeks here in the group. So it's been amazing to see
+[1748.4s] Congrats everyone that's been crushing it. There's a lot of cool stuff coming to Mars High Club
+[1752.6s] So we we did a little offer just to reward the people that have been on the fence with a slow market if you do want to get involved
+[1758.9s] Um, cheapest price. It's probably well not probably cheapest price. It is ever going to be right now
+[1763.7s] And uh, we're gonna close I think at 100. I think we're almost sold out. So you've probably got
+[1769.0s] Maybe 24 hours, maybe 48
+[1771.0s] But um, I'd get in as soon as possible if you do want to secure your spot
+[1775.0s] And then prices going up and up and up, um because of what we got coming, which uh, you will see very very soon
+[1780.6s] But yeah, I'll see. Oh also last point. Um, a lot of people like maybe you're risk averse and I don't know
+[1786.2s] You started following me from AI and you're like, oh, why is he like degening into like memes and all this stuff?
+[1790.5s] Well, my whole thesis is just like use AI to get an edge
+[1793.9s] Whatever asset it is if it stocks if it's um on chain like whatever is showing volatility
+[1799.0s] And wherever you have an edge try and get an edge. Um, but if you do just want like a more passive investment
+[1803.7s] Like you believe in the robinhood thesis of like, okay, they're gonna, you know, they're launching social trading soon
+[1809.4s] They're gonna compete with FOMO. They're going to um, you know
+[1813.0s] Big big beneficiaries of the volume boost that the chain's getting but you don't want to speculate on ponds or
+[1818.3s] I mean coin or something like don't forget. You can simply just position in the stock
+[1823.0s] and this is one
+[1824.4s] That me and fabian or fabian and I called at 75 dollars and you know was a 2x almost at one point. So
+[1832.2s] I still think it's solid. Um
+[1834.6s] Law high could come back down to this zone, but anywhere from 86 and this is kind of your inval pivot point. It's like, um,
+[1840.8s] IPO high
+[1842.2s] This is your level to potentially ladder in between. Yeah, as I said 85 and 100
+[1849.0s] And build a position and if robinhood does well, this can go to 200 plus
+[1853.2s] Obviously not financial advice not saying to ape just
+[1856.3s] Giving you an option if you are bullish on robinhood that isn't aping into a coin
+[1860.7s] There are equities with real, you know cash flow also linked to this trade. So, yeah
+[1866.5s] I'll see you guys in the next life. Have a lovely rest of your day. Peace out

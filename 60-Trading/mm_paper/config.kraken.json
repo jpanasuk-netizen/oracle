@@ -1,0 +1,18 @@
+{
+ "symbol": "BTCUSD",
+ "venue": "kraken",
+ "poll_url": "https://api.kraken.com/0/public/Depth?pair=XBTUSD&count=1",
+ "fee_rate": 0.004,
+ "gamma": 2e-07,
+ "k": 1.5,
+ "T_ticks": 1,
+ "q_max_btc": 0.005,
+ "order_size_btc": 0.001,
+ "max_notional_usd": 500.0,
+ "max_daily_paper_loss_usd": 25.0,
+ "vol_lookback_ticks": 50,
+ "vol_spike_multiple": 3.0,
+ "stale_book_seconds": 30,
+ "tick_interval_seconds": 60,
+ "session_date": "2026-09-06"
+}

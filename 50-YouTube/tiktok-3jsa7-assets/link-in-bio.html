@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Generator Sizer — Free Tools</title>
+<style>
+  :root {
+    --bg: #0B0D10; --panel: #14181D; --line: #252A31;
+    --ink: #E8ECF1; --haze: #8B949E; --amber: #E8A838; --teal: #3DCCA8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--bg); color: var(--ink);
+    min-height: 100vh; padding: 28px 16px 48px;
+  }
+  .wrap { max-width: 420px; margin: 0 auto; }
+  .brand {
+    text-align: center; margin-bottom: 28px;
+  }
+  .brand img {
+    width: 88px; height: 88px; border-radius: 50%;
+    object-fit: cover; border: 2px solid var(--amber); margin-bottom: 12px;
+  }
+  h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+  .tag { color: var(--haze); font-size: 14px; margin-top: 6px; line-height: 1.4; }
+  .badge {
+    display: inline-block; margin-top: 10px; font-size: 11px;
+    font-family: Consolas, monospace; color: var(--amber);
+    border: 1px solid #8A6420; border-radius: 999px; padding: 3px 10px;
+  }
+  a.tool {
+    display: block; background: var(--panel); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 18px; margin-bottom: 10px;
+    color: var(--ink); text-decoration: none; transition: border-color .12s;
+  }
+  a.tool:hover, a.tool:focus-visible { border-color: var(--amber); outline: none; }
+  a.tool strong { display: block; font-size: 16px; margin-bottom: 4px; }
+  a.tool span { color: var(--haze); font-size: 13px; }
+  a.tool.hub { border-color: #8A6420; background: linear-gradient(180deg, #1a150c, var(--panel)); }
+  .foot {
+    text-align: center; margin-top: 24px; color: var(--dim, #5C6570);
+    font-size: 12px; font-family: Consolas, monospace;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <img src="ig-profile-generator.png" alt="Generator Sizer" width="88" height="88" />
+      <h1>Generator Sizer</h1>
+      <p class="tag">Free size calculators. Generators · batteries · welders · coops · HVAC · trailers.</p>
+      <div class="badge">SIZE FIRST · BUY SECOND</div>
+    </div>
+
+    <a class="tool hub" href="https://generator-sizer.com/" target="_blank" rel="noopener">
+      <strong>⚡ GeneratorSizer (hub)</strong>
+      <span>Running vs starting watts, runtime, fuel, transfer switch</span>
+    </a>
+    <a class="tool" href="https://jpanasuk-netizen.github.io/battery-bank-sizer/" target="_blank" rel="noopener">
+      <strong>🔋 Battery Bank Sizer</strong>
+      <span>LiFePO4 / AGM runtime &amp; bank math</span>
+    </a>
+    <a class="tool" href="https://jpanasuk-netizen.github.io/trailertowcalc/" target="_blank" rel="noopener">
+      <strong>🚚 Trailer Tow Calc</strong>
+      <span>GVWR, tongue weight, hitch class</span>
+    </a>
+    <a class="tool" href="https://jpanasuk-netizen.github.io/chickencoopcalc/" target="_blank" rel="noopener">
+      <strong>🐔 Chicken Coop Calc</strong>
+      <span>Space, boxes, heat lamp watts</span>
+    </a>
+    <a class="tool" href="https://jpanasuk-netizen.github.io/hvacloadcalc/" target="_blank" rel="noopener">
+      <strong>❄️ HVAC Load Calc</strong>
+      <span>Room BTU &amp; mini-split sizing</span>
+    </a>
+    <a class="tool" href="https://jpanasuk-netizen.github.io/weldingcalc/" target="_blank" rel="noopener">
+      <strong>⚙️ Welding Calc</strong>
+      <span>Amps, wire speed, thickness</span>
+    </a>
+    <a class="tool" href="https://jpanasuk-netizen.github.io/aquariumstocking/" target="_blank" rel="noopener">
+      <strong>🐠 Aquarium Stocking</strong>
+      <span>Density &amp; heater watts</span>
+    </a>
+
+    <p class="foot">TikTok @3jsa7 · gears, not folklore</p>
+  </div>
+</body>
+</html>

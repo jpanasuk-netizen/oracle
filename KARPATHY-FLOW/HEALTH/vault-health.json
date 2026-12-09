@@ -1,0 +1,519 @@
+{
+  "ok": true,
+  "vault": "C:\\Users\\jpana\\Documents\\HermesVault",
+  "markdown_files": 2436,
+  "bytes": 21318056,
+  "required_missing": [],
+  "link_resolution": {
+    "ambiguous": 132,
+    "exact": 1663,
+    "missing": 609,
+    "unique-name": 123
+  },
+  "frontmatter_types": {
+    "hand-drawn SVG (daisy, star, sun, cloud, rainbow)": 1,
+    "untyped": 2435
+  },
+  "broken_link_samples": [
+    {
+      "source": "00-Inbox/2026-09-05 REPORT noirevault map done (for Leo).md",
+      "target": "SKILL",
+      "status": "ambiguous"
+    },
+    {
+      "source": "00-Inbox/2026-09-05 REPORT noirevault map done (for Leo).md",
+      "target": "editing",
+      "status": "missing"
+    },
+    {
+      "source": "00-Inbox/2026-09-05 REPORT noirevault map done (for Leo).md",
+      "target": "docx - editing",
+      "status": "missing"
+    },
+    {
+      "source": "00-Inbox/2026-09-05 REPORT noirevault map done (for Leo).md",
+      "target": "kohls-resume-kit - SKILL",
+      "status": "missing"
+    },
+    {
+      "source": "00-Inbox/xiaobai_README.md",
+      "target": "SKILL.md",
+      "status": "ambiguous"
+    },
+    {
+      "source": "00-Inbox/xiaobai_README.md",
+      "target": "references/execution.md",
+      "status": "missing"
+    },
+    {
+      "source": "00-Inbox/xiaobai_README.md",
+      "target": "references/executable-score.md",
+      "status": "missing"
+    },
+    {
+      "source": "00-Inbox/xiaobai_README2.md",
+      "target": "SKILL.md",
+      "status": "ambiguous"
+    },
+    {
+      "source": "00-Inbox/xiaobai_README2.md",
+      "target": "references/execution.md",
+      "status": "missing"
+    },
+    {
+      "source": "00-Inbox/xiaobai_README2.md",
+      "target": "references/executable-score.md",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/NIGHT_SHIFT_REPORT_2026-09-09.md",
+      "target": "C:/Users/jpana/Documents/HermesVault/50-YouTube/machine-room/work/fix_short_subs.py",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/NIGHT_SHIFT_REPORT_2026-09-09.md",
+      "target": "C:/Users/jpana/Documents/HermesTools/edit_page.py",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/NIGHT_SHIFT_REPORT_2026-09-09.md",
+      "target": "C:/Users/jpana/Documents/HermesTools/seo-audit-agent/",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "trinity-failure-modes",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "youtube-xiaobai-correspondence",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "ugc-start-frame-chain",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "whop-outreach-then-ads",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "hermes-learning-loop",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "processor-compounding",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "Skills MOC",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "hermes-learning-loop",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "whop-partner-program",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "youtube-six-revenue-streams",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "youtube-zero-dollar-protocol",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "GROK",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "threads-in-motion",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "judgment-stays-human",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "youtube-politics-niche-skip",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "ugc-parked-until-paid",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "hermes-learning-loop",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "youtube-politics-niche-skip",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "youtube-zero-dollar-protocol",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "youtube-xiaobai-correspondence",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "ugc-start-frame-chain",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "hermes-learning-loop",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "ugc-parked-until-paid",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-06.md",
+      "target": "machine-room",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-xiaobai-correspondence",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "ugc-start-frame-chain",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "machine-room",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "whop-outreach-then-ads",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-zero-dollar-protocol",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "threads-in-motion",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "GROK",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "judgment-stays-human",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "trinity-failure-modes",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "YouTube MOC",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "raw-wiki-boundary",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "processor-compounding",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-politics-niche-skip",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-six-revenue-streams",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "ugc-product-lock",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-politics-niche-skip",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-zero-dollar-protocol",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-xiaobai-correspondence",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "ugc-start-frame-chain",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "hermes-learning-loop",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "whop-outreach-then-ads",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "processor-compounding",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "YouTube MOC",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-politics-niche-skip",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-six-revenue-streams",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "youtube-zero-dollar-protocol",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "whop-blueprint",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-12.md",
+      "target": "ugc-parked-until-paid",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "trinity-stack",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "processor-compounding",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "trinity-failure-modes",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "threads-in-motion",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-method-two-onboarding",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "youtube-six-revenue-streams",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "machine-room",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "trinity-build-order",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "youtube-zero-dollar-protocol",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-blueprint",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-two-methods",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "GROK",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "trinity-failure-modes",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "judgment-stays-human",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "processor-compounding",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "youtube-xiaobai-correspondence",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "youtube-politics-niche-skip",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "youtube-zero-dollar-protocol",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "youtube-xiaobai-correspondence",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "ugc-start-frame-chain",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "hermes-learning-loop",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-outreach-then-ads",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "YouTube MOC",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "YouTube MOC",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "raw-wiki-boundary",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "whop-hermes-cli",
+      "status": "missing"
+    },
+    {
+      "source": "00-Shared/VAULT_INSIGHTS_2026-09-13.md",
+      "target": "processor-compounding",
+      "status": "missing"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Vault insights — 2026-10-26
+
+I'll start with the vault rules in `GROK.md`, then ingest anything new in `raw/` and reason across the wiki.Vault rules are loaded. Next I’ll see which `raw/` files are still unprocessed, then read those before writing anything.Last night’s digest is in. I’ll confirm whether `raw/` changed, then look for links the earlier passes have not already named.The harness is read. I’ll score this pass against the vault rules, then check whether `raw/` actually changed.`raw/` is unchanged since 24 September, so this is a dreaming pass. I’ll read the notes for links the earlier digests have not already named. The vault rules stay pinned: no invented claims, and no send, spend, or publish.The harness kept this on the frontier model and pinned the vault rules. No new captures are in `raw/`. I’m writing today’s digest from links the earlier nights did not name.No new files in `raw/`. Tonight is a dreaming pass. The digest is in `insights/2026-10-26.md`.
+
+# Vault insights — 2026-10-26
+
+## NEW NOTES PROCESSED
+
+- None. `raw/` still has the same 11 captures. The newest raw write is `raw/2026-09-24-everestchris-websites.md` (2026-09-24). The newest wiki write is `wiki/proof-first-local-business-website-loop.md` (2026-09-30). `wiki/` holds 38 markdown files. `wiki/e-com/` is an empty folder. Each of the 11 raw files is already cited from at least one wiki note. Nothing was created or extended tonight. Dreaming-only night.
+
+## CROSS-CONNECTIONS
+
+1. **The line called bait is the line the unpark test is written to confirm.** [[treg-mcp-clearinghouse]] says the product is not a scam and that the lead-price headline is the bait, and it points the price lines at [[treg-headline-claims-unverified]]. That note says the $0.0089 line is likely the people-search use case, not a rate for every tool, and that how the figure is built up still needs a check. [[treg-park-until-verified]] implement-if item 1 is an API test that confirms $0.0089 per lead. No one of those notes says the test confirms the bait, or says "per lead" is the people-search use case already named on the headline note.
+
+2. **"No training" sits on the tool the operator note would learn beside.** [[treg-mcp-clearinghouse]] records the privacy scrape as "no training and no selling of user data." [[hermes-learning-loop]] says that after a complex task the operator generates a reusable skill and stores it. [[treg-park-until-verified]] wants the clearinghouse configured as an MCP server in Hermes/WSL. No one of those notes places "no training" next to the skill written from completed work.
+
+3. **Four missing procedures are missing for three different reasons.** [[proof-first-local-business-website-loop]] says the page has copy-paste prompts and that they are not copied into the note. [[whop-ads]] says the source omitted the ads launch prompt. [[whop-hermes-cli]] says the source omitted the permission list and the schedule body. [[google-shopping-ads-vs-classic-search]] says the PMax build steps are behind ZenoX Media's course and are not yet captured. No one of those notes sorts "not copied" from "source omitted" from "behind a course."
+
+4. **Maintenance is a vault habit on one note and a post-sale service on another.** [[trinity-failure-modes]] says the stack fails when someone skips the boring maintenance that keeps each layer healthy, and its fix for the raw pile is to run ingestion even once a week. [[proof-first-local-business-website-loop]] says domain, SSL, Google profile, and ongoing maintenance are post-sale operations, not the first deliverable. No one of those notes says the two uses of the word are different chores.
+
+5. **The free path makes a course redundant. The course's scale sentence needs a budget the free path does not grant.** [[google-commerce-doctrine-only]] says one unblock is to consume the free curriculum and produce a GMC draft, and that the paid course is then a redundant upgrade. A separate unblock on the same list is Jeremy setting a budget and a deadline. [[google-commerce-playbook]] says the system scales by adding offer breadth (catalog) and budget, not by adding new creative. The hold forbids opening an ad account. No one of those notes places "redundant upgrade" next to "offer breadth (catalog) and budget."
+
+## CONTRADICTIONS OR GAPS
+
+- **The home tag list stops before the 2026-09-24 clusters.** [[00 Home]] lists tags in play as #skill #agent #persona #role #rule #workflow #guide #moc #trinity #whop #ugc #youtube #decision. [[google-commerce-doctrine-only]] uses `ecom`, `google`, `ads`, and `decision`. [[google-commerce-playbook]] uses `ecom` and `google-commerce`. [[proof-first-local-business-website-loop]] uses `websites`, `proof-first`, `local-business`, and `doctrine`. None of those later words are on the home list.
+- **The free proxy has a person on one note.** [[google-commerce-playbook]] names Christopher Krassnig / ZenoX Media. [[google-commerce-doctrine-only]] says to consume ZenoX Media's free curriculum and does not name Krassnig. [[treg-mcp-clearinghouse]] says no person is named for Superdesign.
+- **The privacy date lost its day on the verified list.** [[treg-mcp-clearinghouse]] says the policy was updated 22 July 2026. [[treg-headline-claims-unverified]] says the privacy policy date is July 2026 and lists that date among what the scrape reading marked verified.
+- **The 30-day reference window is one day further outside the rule.** [[youtube-slideshow-pattern-mine]] step 1 asks for slideshows from the last 30 days. As of 2026-10-26 the index rows are 48 days old (house S01 and S02, 2026-09-08) and 46 days old (the Voxyz_ai thread, 2026-09-10).
+- **"Before Q4" still has no date.** [[google-commerce-playbook]] says a 60-day warm-up before Q4. [[google-pmc-approval-pattern]] says both stores spend small and learn before Q4. Both notes are dated 2026-09-24. Neither dates the quarter. Today is 2026-10-26.
+- **The weekly ingestion habit is another day older, and the board still says it is running.** [[trinity-failure-modes]] says to run ingestion even once a week. The newest raw file is 2026-09-24 (32 days). The newest wiki write is 2026-09-30 (26 days). [[threads-in-motion]] still says ingestion is running. Its Done table is still "this vault, 2026-09-05" and still lists only the Grok skills dump.
+- **Still open.** $5.84 has no measurement file ([[youtube-politics-niche-skip]]). The video publish actor is unnamed ([[youtube-zero-dollar-protocol]]). The kill-metric heading has no body ([[whop-outreach-then-ads]]). The ads launch prompt is omitted ([[whop-ads]]). The CLI permission list is omitted ([[whop-hermes-cli]]). treg.to headlines are unchecked and no signup was run ([[treg-park-until-verified]]). Demonetization-safe script rules still have no note ([[youtube-politics-niche-skip]]). [[treg-park-until-verified]] still has `date: 2026-09-24` and `#decision · 2026-09-30`. [[google-shopping-ads-vs-classic-search]] is still tagged `ecs` while the other Google leaves use `ecom`. The five Google leaves still end on an unclosed `[[00 Home|Home]`. `wiki/e-com/` is still empty. No reasoning digest for 2026-10-12 or 2026-10-15. `insights/2026-10-02.md` through `insights/2026-10-06.md`, and `insights/2026-10-18.md`, are auth-failure stubs.
+
+## TOMORROW'S SUGGESTED ACTION
+
+- On [[treg-mcp-clearinghouse]], put "the lead-price headline is the bait" next to implement-if item 1 on [[treg-park-until-verified]] and the people-search narrowing on [[treg-headline-claims-unverified]].
+- On [[treg-mcp-clearinghouse]], put "no training" next to the stored skill on [[hermes-learning-loop]], beside the Hermes/WSL plug-in on [[treg-park-until-verified]].
+- On [[proof-first-local-business-website-loop]], mark the uncopied prompts as "not copied," beside "source omitted" on [[whop-ads]] and [[whop-hermes-cli]], and "behind the course" on [[google-shopping-ads-vs-classic-search]].
+- On [[trinity-failure-modes]], put "boring maintenance" next to "ongoing maintenance" on [[proof-first-local-business-website-loop]].
+- On [[google-commerce-doctrine-only]], put "redundant upgrade" next to "offer breadth (catalog) and budget" on [[google-commerce-playbook]].
+
+Processed: no new raw files. Notes created: none. Notes extended: none. Digest: `insights/2026-10-26.md`.

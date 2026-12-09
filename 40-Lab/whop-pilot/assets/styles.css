@@ -1,0 +1,31 @@
+:root{
+  --bg:#0d1117; --card:#161b22; --fg:#e6edf3; --mut:#8b949e;
+  --acc:#f78166; --ok:#3fb950; --warn:#d29922; --bd:#30363d;
+  --okbg:#121a12; --maxw:900px;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;margin:0}
+a{color:var(--acc)}
+.site-head{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:1px solid var(--bd)}
+.brand{font-weight:800;font-size:20px;color:var(--fg);text-decoration:none}
+.site-head nav a{margin-left:18px;color:var(--mut);text-decoration:none;font-size:14px}
+.site-head nav a:hover{color:var(--fg)}
+main{max-width:var(--maxw);margin:0 auto;padding:32px 20px 80px}
+h1{font-size:34px;line-height:1.2;margin:8px 0 8px}
+h2{font-size:22px;margin-top:40px;border-bottom:1px solid var(--bd);padding-bottom:6px}
+.sub{color:var(--mut);font-size:18px;margin-top:0}
+.small{font-size:13px;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:20px 24px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.price{font-size:28px;font-weight:800;color:var(--ok)}
+.tbl-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:14px 0}
+th,td{border:1px solid var(--bd);padding:8px 12px;text-align:left;font-size:14px}
+th{background:var(--card)}
+.btn{display:inline-block;background:var(--acc);color:#0d1117;font-weight:700;padding:12px 24px;border-radius:8px;text-decoration:none;border:none;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.tag{display:inline-block;background:var(--okbg);color:var(--ok);border:1px solid var(--ok);border-radius:20px;font-size:12px;padding:2px 12px;margin-bottom:10px}
+form{margin:0}
+label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+input,textarea{width:100%;background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:10px;font-size:15px}
+footer{border-top:1px solid var(--bd);color:var(--mut);font-size:13px;padding:20px 24px;text-align:center}

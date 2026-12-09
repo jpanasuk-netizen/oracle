@@ -1,0 +1,98 @@
+[
+ {
+  "idx": 0,
+  "start": 0.0,
+  "dur": 42.36,
+  "text": "On a Friday morning in late March 2021, one man woke up as one of the richest private investors on Earth \u2014 and by Friday night, he had lost more money, faster, than any single person in recorded history. Not over a decade. Not over a year. Over roughly thirty-six hours, roughly twenty billion dollars simply ceased to exist. To put that in perspective: it is the entire annual budget of NASA, erased before the weekend was over. And for years afterward, nobody went to jail. This is the story of Bill Hwang and the Archegos family office \u2014 how the fortune was built, how it died, and why the people who fed the machine walked away almost untouched."
+ },
+ {
+  "idx": 1,
+  "start": 42.71,
+  "dur": 51.72,
+  "text": "But to understand the fall, you first have to understand how a fortune that big even existed \u2014 because by every normal rule of finance, it shouldn't have.  Bill Hwang was not a hedge fund manager in any way you'd recognize. He didn't run other people's money. He didn't have investors. Archegos was a \"family office\" \u2014 a private firm that manages one man's own wealth, in this case a fortune built over nearly a decade of extraordinary trading returns. Hwang was a Korean-born immigrant, a former employee of the legendary investor Julian Robertson at Tiger Management, and a devout Christian who opened meetings with prayer and gave millions to charity. And between roughly 2013 and 2021, he turned a few hundred million dollars into something north of ten billion \u2014 quietly, off the books, and almost completely invisible to regulators."
+ },
+ {
+  "idx": 2,
+  "start": 94.78,
+  "dur": 70.224,
+  "text": "How? Not with luck. With leverage \u2014 and with a trick that let him own enormous amounts of stock without ever appearing to own it. Instead of buying shares outright, Archegos used instruments called total return swaps. In a swap, a bank \u2014 Goldman Sachs, Morgan Stanley, Credit Suisse, Nomura, and others \u2014 holds the stock on Archegos's behalf, and Archegos simply receives the profits and pays for the losses. The stock shows up on the bank's books, not his. So from the outside, Bill Hwang looked like a modest religious investor running a mid-sized fund. From the inside, he had built concentrated, explosive positions in companies like ViacomCBS and Discovery \u2014 in some cases controlling more of a company's shares than anyone realized. And here's the part that should stop you: the same handful of banks were each lending him money against the same positions, and none of them could see the full picture. Each bank knew its own exposure. None of them knew that four of their competitors were making the exact same bet with the exact same man. Everyone thought the margin they required was safe \u2014 because everyone was blind to the total."
+ },
+ {
+  "idx": 3,
+  "start": 165.35399999999998,
+  "dur": 29.592,
+  "text": "Now, leverage is a promise about the future. A swap position worth ten billion might be controlled with one billion of actual money \u2014 a ten-to-one bet. As long as the stocks go up, everyone's happy. But if the stocks fall even slightly, the banks demand more cash to cover the gap. That's called a margin call, and the entire modern financial system depends on a single assumption: when that call comes, the client can pay it, or at least can be forced to sell to cover it."
+ },
+ {
+  "idx": 4,
+  "start": 195.296,
+  "dur": 31.176,
+  "text": "On Monday, March 22nd, 2021, ViacomCBS \u2014 one of Archegos's largest positions \u2014 announced a plan to sell three billion dollars of new stock. The offering priced on Wednesday. Then, for the first time in the entire run, Viacom stock started to fall. And it kept falling. Every point it dropped, Bill Hwang's entire empire dropped with it \u2014 multiplied by leverage. The stock that had powered his fortune for a year was now the weight dragging it underwater."
+ },
+ {
+  "idx": 5,
+  "start": 226.822,
+  "dur": 46.368,
+  "text": "By Thursday, March 25th, his brokers were quietly asking for more cash. And here is the phone call that sealed everything. That evening, the major banks held a meeting \u2014 the kind of behind-closed-doors negotiation that almost never becomes public. Their plan was orderly: agree to a standstill, give Hwang a day or two to sell positions gradually, let everyone exit without torching the market. Morgan Stanley, Goldman Sachs, and others agreed \u2014 then immediately broke the agreement and began dumping their Archegos collateral into the market that same night, through block trades so massive that entire companies' shares changed hands in single transactions. Goldman sold billions first and lost almost nothing. The banks that kept their word were the ones that got destroyed."
+ },
+ {
+  "idx": 6,
+  "start": 273.54,
+  "dur": 43.032,
+  "text": "Friday, March 26th, 2021, was the single worst trading day in human history for one individual. When it became clear Bill Hwang could not meet the margin calls, his brokers didn't ask anymore \u2014 they simply seized everything he had and sold it, all at once, at whatever price the market would take. Roughly twenty billion dollars of his personal wealth \u2014 gone in two trading sessions. The block sales that day were so enormous that they were visible in the stock charts like a cliff: Viacom fell nearly thirty percent in days. Discovery, the same. And the losses didn't stop with him. Because the banks had lent against his positions, his private collapse became their public problem."
+ },
+ {
+  "idx": 7,
+  "start": 316.922,
+  "dur": 50.544,
+  "text": "Credit Suisse was the bank that believed him longest \u2014 and it paid the ultimate price. When the dust settled, Credit Suisse had lost over five and a half billion dollars, the largest loss from a single client in its 165-year history. Within two years, that loss \u2014 combined with earlier scandals \u2014 helped push one of the world's oldest and most prestigious banks into the arms of its historic rival: in 2023, UBS absorbed Credit Suisse, and a 166-year-old institution effectively ceased to exist. Nomura, Japan's largest brokerage, lost nearly three billion. Mitsubishi lost hundreds of millions more. Even the quick-footed banks took hits. Total bank losses ran to roughly ten billion dollars \u2014 the entire wealth of the client, vaporized, plus another ten billion on top."
+ },
+ {
+  "idx": 8,
+  "start": 367.81600000000003,
+  "dur": 6.432,
+  "text": "And then came the question everyone asked: who goes to jail for losing twenty billion dollars in two days?"
+ },
+ {
+  "idx": 9,
+  "start": 374.598,
+  "dur": 54.144,
+  "text": "The answer, for a very long time, was nobody. No emergency hearings that summer. No handcuffs on camera. The mechanism that made it all possible \u2014 total return swaps, the same instruments that keep a fortune invisible \u2014 also kept it out of most reporting rules. Family offices like Archegos controlled hundreds of billions of dollars across the industry while sitting in a regulatory blind spot. And here's the detail that tells you everything: Bill Hwang had already been through this before. A decade earlier, his previous fund, Tiger Asia, had been sanctioned and ultimately banned from trading in Hong Kong after pleading guilty in the United States to insider trading. That was public information. The banks knew. And knowing, they lined up anyway to hand him more leverage \u2014 because the fees on a client that big were simply too good to walk away from."
+ },
+ {
+  "idx": 10,
+  "start": 429.092,
+  "dur": 40.872,
+  "text": "Justice did eventually arrive \u2014 slowly, and only for the man at the center. In April 2022, federal prosecutors charged Bill Hwang with racketeering, securities fraud, wire fraud, and market manipulation. In 2024, he was convicted on multiple counts; he was ultimately sentenced to years in federal prison. But not a single bank executive who approved the loans, ignored the red flags, and broke the standstill agreement faced criminal charges. Not one. The institutions ate the losses, their shareholders paid the bill, and in Credit Suisse's case, tens of thousands of employees lost their employer entirely."
+ },
+ {
+  "idx": 11,
+  "start": 470.31399999999996,
+  "dur": 5.424,
+  "text": "So what does the machine teach us? Three lessons worth keeping."
+ },
+ {
+  "idx": 12,
+  "start": 476.08799999999997,
+  "dur": 20.448,
+  "text": "One: invisibility is the real leverage. Hwang didn't beat the market \u2014 he hid from it. Anything that big, that concentrated, and that hidden is one phone call away from ending. In your own finances, the dangerous risks are the ones that compound quietly where no one, including you, can see the total."
+ },
+ {
+  "idx": 13,
+  "start": 496.88599999999997,
+  "dur": 23.064,
+  "text": "Two: everyone knew, and everyone did it anyway. The most expensive words in finance are \"the fees were too good.\" Every risk manager at every bank on that call had a piece of information that, combined, would have stopped this. The system didn't fail because information was missing. It failed because nobody was paid to look at the whole picture."
+ },
+ {
+  "idx": 14,
+  "start": 520.3,
+  "dur": 18.336,
+  "text": "Three: the people who get hurt last are the people who were never at the table. Credit Suisse's shareholders, its employees, the pension funds behind them \u2014 they paid for a bet they never placed. That's not a historical curiosity. It's the permanent structure of the machine."
+ },
+ {
+  "idx": 15,
+  "start": 538.986,
+  "dur": 20.28,
+  "text": "I'm the Machine Room. We take the numbers behind the world's biggest money stories and we show you the gears. If this one moved for you, subscribe \u2014 next week, the story of the fund that shorted the unshortable. Until then: watch the leverage, and never trust a fortune you can't see. Salute."
+ }
+]

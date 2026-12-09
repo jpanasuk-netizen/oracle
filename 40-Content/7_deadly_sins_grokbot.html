@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The 7 Deadly Sins of Grok Bot — IG Slideshow</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#111;font-family:'Segoe UI',Arial,sans-serif;display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;padding:90px;page-break-after:always}
+.slide.dark{background:radial-gradient(circle at 30% 20%,#1a1a2e 0%,#0a0a12 70%);color:#f5f0e8}
+.slide.sin{background:linear-gradient(160deg,#1c0a0a 0%,#0d0505 80%);color:#f5f0e8}
+.slide.pale{background:linear-gradient(160deg,#f5f0e8 0%,#e8e0d0 100%);color:#1a1410}
+.num{position:absolute;top:60px;right:70px;font-size:44px;font-weight:800;opacity:.35;letter-spacing:2px}
+.kicker{font-size:26px;font-weight:700;letter-spacing:6px;text-transform:uppercase;margin-bottom:28px}
+.slide.dark .kicker,.slide.sin .kicker{color:#d4a017}
+.slide.pale .kicker{color:#8b2020}
+h1{font-size:110px;line-height:1.02;font-weight:900;letter-spacing:-2px}
+h2{font-size:76px;line-height:1.05;font-weight:900;letter-spacing:-1px;margin-bottom:36px}
+.red{color:#e33b3b}
+.gold{color:#d4a017}
+.sub{font-size:34px;line-height:1.45;margin-top:36px;opacity:.85;max-width:860px}
+.sinlabel{display:inline-block;background:#e33b3b;color:#fff;font-size:24px;font-weight:800;letter-spacing:4px;padding:10px 22px;border-radius:6px;margin-bottom:30px;text-transform:uppercase}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:30px 34px;margin-top:26px}
+.card b{font-size:30px}
+.card p{font-size:26px;opacity:.75;margin-top:8px;line-height:1.4}
+.fix{border-left:6px solid #2ea86f;background:rgba(46,168,111,.08)}
+.fix b{color:#2ea86f}
+.stat{font-size:26px;opacity:.6;margin-top:30px;font-style:italic}
+.footer{position:absolute;bottom:50px;left:90px;right:90px;display:flex;justify-content:space-between;font-size:20px;opacity:.45;letter-spacing:1px}
+.list{font-size:32px;line-height:2;margin-top:20px}
+.list span{color:#e33b3b;font-weight:800}
+.pagenum{position:absolute;bottom:110px;right:70px;font-size:22px;opacity:.4}
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1 — HOOK -->
+<div class="slide dark">
+  <div class="kicker">Most founders waste their AI agent</div>
+  <h1>The <span class="red">7 Deadly</span><br>Sins of<br><span class="gold">Grok Bot</span></h1>
+  <div class="sub">You're already paying for a 24/7 AI teammate.<br>These seven mistakes are why it feels like a $200/month chat box.</div>
+  <div class="footer"><span>@jpanasuk</span><span>swipe →</span></div>
+</div>
+
+<!-- SIN 1 -->
+<div class="slide sin">
+  <div class="num">I</div>
+  <div class="sinlabel">Sin 1 of 7</div>
+  <h2>Treating it like a <span class="red">chat box</span></h2>
+  <div class="sub">If you're copy-pasting answers out of it, you hired a genius and gave them a notepad instead of a desk.</div>
+  <div class="card fix"><b>THE FIX →</b><p>Stop asking questions. Give it logins, tools, and a job it finishes while you sleep. A bot signs in, does the work, and comes back with it done.</p></div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>2/9</span></div>
+</div>
+
+<!-- SIN 2 -->
+<div class="slide sin">
+  <div class="num">II</div>
+  <div class="sinlabel">Sin 2 of 7</div>
+  <h2>One bot, <span class="red">ten jobs</span></h2>
+  <div class="sub">Stack ten workflows into one agent and everything degrades together — context, memory, tool calls. The agent didn't fail. Your setup did.</div>
+  <div class="card fix"><b>THE FIX →</b><p>One bot, one job, one lane you can see. "Handle my marketing" rots. "Draft outbound from the vault every morning, queue for approval" holds.</p></div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>3/9</span></div>
+</div>
+
+<!-- SIN 3 -->
+<div class="slide sin">
+  <div class="num">III</div>
+  <div class="sinlabel">Sin 3 of 7</div>
+  <h2>Vague outcomes</h2>
+  <div class="sub">"Make me money" is not an outcome — it's a wish. The bot decides what "done" means, and it will decide wrong.</div>
+  <div class="card fix"><b>THE FIX →</b><p>Define done before you delegate: what gets produced, where it lands, what "good" looks like. Say what done means — or the bot decides for you.</p></div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>4/9</span></div>
+</div>
+
+<!-- SIN 4 -->
+<div class="slide sin">
+  <div class="num">IV</div>
+  <div class="sinlabel">Sin 4 of 7</div>
+  <h2>Feeding it <span class="red">nothing</span></h2>
+  <div class="sub">Bot memory is not a source of truth. A new agent with a blank slate starts from zero every single session — and so do you.</div>
+  <div class="card fix"><b>THE FIX →</b><p>One shared vault: your offers, ICP, voice, pricing, checkout links. Every bot reads it. Reverse-prompt it once — let the agent interview YOU — and every bot starts with months of context.</p></div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>5/9</span></div>
+</div>
+
+<!-- SIN 5 -->
+<div class="slide sin">
+  <div class="num">V</div>
+  <div class="sinlabel">Sin 5 of 7</div>
+  <h2>Trusting <span class="red">"done"</span> unverified</h2>
+  <div class="sub">A bot that says done without checking is worse than no bot — because now you trust a thing that lied to you once.</div>
+  <div class="card fix"><b>THE FIX →</b><p>Make every bot verify before reporting back. Read-and-prepare first week. Approved actions one at a time. Routines last.</p></div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>6/9</span></div>
+</div>
+
+<!-- SIN 6 -->
+<div class="slide sin">
+  <div class="num">VI</div>
+  <div class="sinlabel">Sin 6 of 7</div>
+  <h2>Letting it touch <span class="red">money</span> on day one</h2>
+  <div class="sub">Sends, spends, payouts, deletes — automated on day one is how an agent burns your sender reputation and your bank account in the same afternoon.</div>
+  <div class="card fix"><b>THE FIX →</b><p>Approval gates on every money move. Drafting is the bot's job; sending is yours until it earns trust. The gate is you.</p></div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>7/9</span></div>
+</div>
+
+<!-- SIN 7 -->
+<div class="slide sin">
+  <div class="num">VII</div>
+  <div class="sinlabel">Sin 7 of 7</div>
+  <h2>Building no <span class="red">loop</span></h2>
+  <div class="sub">Campaign without a flywheel = resetting to zero every month. Most people never build the loop — that's why their agent stays a toy.</div>
+  <div class="card fix"><b>THE FIX →</b><p>Every closed deal feeds back: what closed it, what language landed, what objections died. Sharper ICP → better campaigns → more deals. Run the loop and it compounds.</p></div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>8/9</span></div>
+</div>
+
+<!-- CTA -->
+<div class="slide dark">
+  <div class="kicker">Absolution</div>
+  <h2>Confess your sins.<br><span class="gold">Then run the loop.</span></h2>
+  <div class="list">
+    <span>✗</span> chat box → <b style="color:#2ea86f">✓ teammate</b><br>
+    <span>✗</span> ten jobs → <b style="color:#2ea86f">✓ one bot, one lane</b><br>
+    <span>✗</span> vague wishes → <b style="color:#2ea86f">✓ defined done</b><br>
+    <span>✗</span> blank slate → <b style="color:#2ea86f">✓ shared vault</b><br>
+    <span>✗</span> blind trust → <b style="color:#2ea86f">✓ verify, then approve</b><br>
+    <span>✗</span> day-one spending → <b style="color:#2ea86f">✓ gates on money</b><br>
+    <span>✗</span> no loop → <b style="color:#2ea86f">✓ flywheel</b>
+  </div>
+  <div class="sub" style="margin-top:44px">I connect founders to agent teams that actually run — <b>$99.99 to start, everything included.</b><br>Link in bio · @jpanasuk</div>
+  <div class="footer"><span>The 7 Deadly Sins of Grok Bot</span><span>9/9</span></div>
+</div>
+
+</body>
+</html>

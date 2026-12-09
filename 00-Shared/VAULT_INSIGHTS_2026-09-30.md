@@ -1,0 +1,44 @@
+# Vault insights — 2026-09-30
+
+I'll start by reading the vault rules in `GROK.md`, then ingest any new `raw/` notes and write today's cross-wiki digest.Vault rules are loaded. Next I’ll compare `raw/` against the wiki and yesterday’s digest so only unprocessed captures get ingested.Yesterday’s digest failed on auth, so I’m checking which `raw/` files never made it into the wiki. The two Vadim captures look unprocessed.Dreaming has been down since the 23rd. Two 2026-09-24 Vadim captures are still only in `raw/`. I’ll read them against the wiki before writing notes.The two Vadim captures never reached the wiki, and the local-business websites note is missing mechanics that are still only in `raw/`. I’ll file those, then write the cross-wiki digest.# Vault insights — 2026-09-30
+
+## NEW NOTES PROCESSED
+
+- `raw/2026-09-24-vadimstrizheus-x-post.md` and `raw/2026-09-24-vadim-treg-analysis.md` → created [[treg-mcp-clearinghouse]], [[treg-headline-claims-unverified]], and [[treg-park-until-verified]] (`#decision` 2026-09-30). Extended [[judgment-stays-human]], [[threads-in-motion]] (Monitor row), [[Trinity MOC]], [[E-commerce MOC]], [[00 Home]]. No signup, no API call.
+- `raw/2026-09-24-everestchris-websites.md` already had [[proof-first-local-business-website-loop]]. Extended it with the capture's mechanics (Places API, Place ID, 6×9 card, Lob / PostGrid / Stannp, hard budget cap, three-day one text, skill-after-steps). Checked the live page the capture cites: the send list is "around 50 to 150" businesses per city, and the page estimates about $1 to $2 per card. Those stay page estimates. The build prompt's under-3-photos stock-photo line is now in the note.
+- `raw/2026-09-24-theecomdaddy-google-commerce.md` was already the [[E-commerce MOC]] cluster. It was not on [[00 Home]]. Linked tonight. No new leaf.
+- [[threads-in-motion]] parked row "UGC preview/supply chain" pointed at the website loop. Retitled to "Local-business website preview." UGC stays the separate parked row.
+
+## CROSS-CONNECTIONS
+
+1. **"Extends method two" pairs two opposite buyers.** [[proof-first-local-business-website-loop]] says it extends [[whop-method-two-onboarding]]. Method two's example is a niche of businesses that already have bad sites and phone bookings, and the pitch is their own site, with their own prices, asking them to click deploy. Proof-first's filter is no website listed, and domain, SSL, and the Google profile happen only after a human yes. The extend sentence does not say the ICP flipped or that one end state is a deploy click and the other is a conversation about going live.
+
+2. **Whop's future Google and a house GMC are opposite account shapes.** [[whop-ads]] lists Google as coming, on Whop's agency accounts, and the stated point of those accounts is that you are not running your own Meta account. [[google-merchant-center-gating]] says no shopping ad serves without your own domain, legal entity, tax info, and payment processor. [[google-shopping-ads-vs-classic-search]] calls Google Shopping the same model as Whop ads (account standing, feed/pixel, faster funding) and does not mention that Whop's Google line is still "coming," or that a GMC is the account Whop ads is built to avoid owning.
+
+3. **The ad unit UGC exists to make is the unit the shopping playbook forbids.** [[google-commerce-playbook]] says no creatives, no influencers, no face on camera; the product image, title, and price are the ad. [[ugc-parked-until-paid]] defines Omni as the on-camera ads, organic shorts, and VSL lane. [[E-commerce MOC]] links that hold only as the same "do not spend yet" posture. Lifting the UGC hold would produce the creative the playbook says not to run.
+
+4. **Two entities is two first times, and a stuck rejection is not "publish badly."** [[google-pmc-approval-pattern]] is two stores under two entities, each with its own GMC, and it says the author does not say how to handle Google "related accounts." [[google-merchant-center-gating]] and [[judgment-stays-human]] leave entity, tax, and the payment processor with the human. [[trinity-build-order]] step 3 hands the operator only a task already done the same way every time. This vault has not done one entity registration. [[google-commerce-playbook]] already says a rejected GMC sticks and that [[youtube-zero-dollar-protocol]] is the wrong shape for a store. It does not cite [[youtube-xiaobai-correspondence]] (verify the render, max two reworks, never overwrite), which is the rule this vault already has for a binary output you do not republish over.
+
+5. **One set of lane names is doing three jobs, under three signup rules, from the same day.** [[proof-first-local-business-website-loop]] uses CONNECT / ProposalCloser, MoneyBot, Ret Paladin, and Leo as homes for a proof artifact, and parks Places API spend. [[treg-park-until-verified]] uses those same names as a tool gateway: the analysis prices CONNECT at $99.99, wants people-search on ProposalCloser, and wants one credential store for Leo. [[youtube-slideshow-pattern-mine]] says Ret Paladin, @3jsa7, and CONNECT stay out of Machine Room and CONNECT copy, and that they are not threads on the board. Signup rules written the same day do not match: [[google-commerce-doctrine-only]] forbids signing up for a paid Skool; the websites capture forbids account creation; the treg decision forbids a paid plan and leaves a free email signup as a test this processor did not run.
+
+## CONTRADICTIONS OR GAPS
+
+- **Stock photos inside one note.** The websites page says to use clean niche stock photos when a business has fewer than 3 photos. [[proof-first-local-business-website-loop]] also says not to present stock photos as the business's work. The under-3 case has no winner.
+- **Postcard unit price is a page estimate.** About $1 to $2 per card, and about 50 to 150 fitting businesses per city. The raw file recorded that those estimates existed and did not copy them. They are not a measured house cost.
+- **treg.to headlines are still unchecked.** 85% cheaper than Clay, "#1" people-search bench (no bench named), $0.0089 per lead, and the open-source repo URL. The analysis's "verified" list is a reading of the page meta tags, not an API test. Superdesign is the named data controller; no person is named. Proposed archive path `90-Archive/vault-tools-evaluation/` and "document in HermesVault raw/" are outside this vault.
+- **Ingestion stall.** [[trinity-failure-modes]] says to run ingestion at least weekly so raw does not pile up. `insights/2026-09-23.md` through `insights/2026-09-29.md` are auth or balance stubs. The Vadim files are dated 2026-09-24 and had no wiki leaf until this pass. [[E-commerce MOC]] existed and was off [[00 Home]] until tonight.
+- **Canvas is behind the board.** `Threads in Motion.canvas` has the politics-skip monitor node and the UGC parked node. It has no node for [[proof-first-local-business-website-loop]], [[treg-park-until-verified]], or [[E-commerce MOC]].
+- **Still open from earlier nights:** $5.84 measurement missing ([[youtube-politics-niche-skip]]); video publish actor unnamed ([[youtube-zero-dollar-protocol]]); kill-metric body empty ([[whop-outreach-then-ads]]); ads launch prompt omitted ([[whop-ads]]); drafting leaf missing ([[processor-compounding]]); `faceless-video-engine` absent from [[Skills MOC]].
+
+## TOMORROW'S SUGGESTED ACTION
+
+- Write onto [[proof-first-local-business-website-loop]] whether "extends [[whop-method-two-onboarding]]" still holds for a no-website buyer whose domain is post-sale, against method two's bad-site niche and deploy click.
+- Write onto [[proof-first-local-business-website-loop]] which line wins when a business has fewer than 3 photos: the page's niche stock photos, or the ban on presenting stock as their work.
+- Write onto [[google-shopping-ads-vs-classic-search]] that [[whop-ads]] still lists Google as coming on an agency account, and that a house GMC is your own entity.
+- Write onto [[google-commerce-playbook]] that lifting [[ugc-parked-until-paid]] would make on-camera ads, which this playbook's no-face line still forbids.
+- Write onto [[google-pmc-approval-pattern]] that two entity registrations are not a [[trinity-build-order]] step-3 handoff until one has been done by hand, and point a stuck GMC rejection at [[youtube-xiaobai-correspondence]].
+- Leave [[treg-park-until-verified]] on Monitor. Do not sign up. If a check is actually run, drop the Clay comparison, the bench name, the $0.0089 breakdown, or the repo URL into `raw/`.
+
+---
+
+Processed: 2 new raw files into 3 notes; 1 raw file extended an existing note; Google cluster map-linked. Notes created: [[treg-mcp-clearinghouse]], [[treg-headline-claims-unverified]], [[treg-park-until-verified]]. Extended: [[proof-first-local-business-website-loop]], [[judgment-stays-human]], [[threads-in-motion]], [[Trinity MOC]], [[E-commerce MOC]], [[00 Home]]. Digest: `insights/2026-09-30.md`.

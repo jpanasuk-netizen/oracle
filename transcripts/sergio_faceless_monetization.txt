@@ -1,0 +1,1024 @@
+[0.0s] So what you're seeing in front of you right now is a faceless YouTube channel that is 100% created by AI.
+[6.0s] However, it is not the standard YouTube channel that is making, you know, 20, 30 grand per month.
+[11.0s] Like most people try to just push up in your face.
+[14.0s] This is something completely different.
+[16.0s] So I've already done breakdowns of, you know, channels making absurd amounts of money on YouTube.
+[20.0s] But I really wanted to break down a more fair example of how a faceless YouTube journey could look like.
+[26.0s] So this channel called Sleepy Time History.
+[29.0s] It is started within the latest month, if we take a look here.
+[33.0s] Now this Thailand video is something completely else that I'll get into why they have actually posted this later on in the video.
+[38.0s] But they posted their first AI created history video one month ago.
+[43.0s] And since they posted that first video, they've already gone viral a few times, you know, 140,000 views in just five days.
+[51.0s] That is quite good. 125k views in three weeks.
+[55.0s] Also amazing.
+[56.0s] If we take a look at the analytics here, we can kind of estimate what they've been able to earn in the first month of launching their real content.
+[64.0s] The channel revenue will be wrong here.
+[66.0s] It is not 1.3k.
+[68.0s] If we actually take a look at the views, which is approximately 660,000.
+[73.0s] And let's estimate the RPM for this channel as well.
+[76.0s] Since they're making super, super long content of two hours.
+[80.0s] I would estimate this RPM to be around five to six dollars.
+[84.0s] It could even be much higher, but let's just do a conservative RPM of five dollars.
+[89.0s] So 660 times five, that would mean approximately 3,300 US dollars that they've been able to make from this one channel within a single month.
+[99.0s] Now those numbers themselves might not sound super impressive if you compare it with what everyone else on YouTube is just flaunting around with.
+[106.0s] But if we're considering that they literally started 30 days ago with their first upload and they're already monetized and earning over 3k within a single month.
+[115.0s] Then that's quite impressive for a beginner just trying to get into YouTube.
+[119.0s] So the interesting part with this is that the content is 100% made with AI.
+[124.0s] Let's just take a quick look at one of the videos so that you can get a feel for what they're actually creating.
+[129.0s] There's a gap in time that nobody talks about.
+[132.0s] A stretch of Earth's history, so vast, so ink.
+[137.0s] As you can see, literally just AI images or images taken from online.
+[143.0s] Some captions and AI voiceover and AI script.
+[146.0s] And that is everything that they've done to put together this video, which got over 140,000 views.
+[153.0s] So the content is obviously going to be very, very cheap to create.
+[157.0s] It's not going to run you back more than, let's say, if you use the right tools, which I'm going to show you.
+[162.0s] Let's say you're going to be ran back $20 to create a video like this.
+[166.0s] And if you just run up a comparison with their most popular video here, which has got 140k views.
+[171.0s] $20 is the cost for making the video.
+[174.0s] And 140k views with a $5 RPM would be approximately $700.
+[179.0s] So they made a $680 profit from this one video that is most likely just 100% outsourced to some kind of virtual assistant as well.
+[187.0s] Now I'm going to show you how you can create a channel like this for yourself.
+[191.0s] You can either enter the history niche with this knowledge or literally any kind of AI image niche that you want to.
+[197.0s] But I'm going to show you the entire workflow on how to generate scripts, voiceovers, images, sound effects, everything that you need to know, putting it all together in terms of the editing, best practices, everything.
+[208.0s] And you might be wondering who the hell I am and why I claim to have the credibility to tell you what is right and what is wrong in terms of YouTube automation.
+[215.0s] To give you the very quick rundown, if you haven't been on my channel before, my name is Leo.
+[219.0s] I've earned over $3 million with YouTube automation within just three years of getting started.
+[224.0s] I am yet to turn 22.
+[226.0s] And not only that, I've also taught hundreds of people how to start YouTube channels like this, getting some pretty sick results.
+[232.0s] And one of these examples are like Gus here in my community.
+[235.0s] Like this is literally from five hours ago, this update, and he started his first channel.
+[241.0s] What is it like 20 days ago?
+[243.0s] And he's already made $12,000 with his AI channel.
+[247.0s] Of course, big disclaimer for anyone watching this video.
+[250.0s] This does not mean that as soon as you post a video on YouTube, you're going to get rich or that you're going to make any money at all.
+[256.0s] YouTube is a very time consuming and quite hard business model to succeed with.
+[262.0s] But if you do have the right systems and the right kind of guidance, then that makes it a whole lot easier.
+[267.0s] You have to stay super consistent for potentially months or even years before you get monetized.
+[273.0s] I would rather just stay transparent to everyone watching my channel here.
+[276.0s] All right, stop.
+[277.0s] So this is me from the future.
+[279.0s] You can also tell by the different background.
+[281.0s] So I'm celebrating Christmas with my family.
+[283.0s] Now I'm hosting a free live masterclass for anyone interested in getting into Faceless YouTube.
+[289.0s] January 3rd, as you can see here, the timer will probably be different when you click on the link as this gets uploaded.
+[296.0s] But we will be going over everything that my students in the program are using to get crazy results like this over 2K in a single day.
+[305.0s] Zero to 12K dollars in 20 days of monetization. Absolutely crazy.
+[310.0s] And all of the other results, you know, getting monetized on Christmas morning, quite a good feeling.
+[315.0s] But the point is I'll be showing everything for free live.
+[320.0s] So I'll be there to answer anyone's questions as well if you do have any for me about live, YouTube, business, whatever you want to ask me about.
+[327.0s] We'll do a Q&A as well.
+[328.0s] And while there are still free tickets available, I highly encourage you to sign up for one.
+[334.0s] Since I don't do this often. I do this like once per, like four times per year.
+[339.0s] So once every three months or so.
+[342.0s] And it's going to be very amazing.
+[345.0s] The last masterclass that we had, some people are the people that you see here getting these results.
+[350.0s] They attended the masterclass, tried to learn as much as possible.
+[354.0s] And it turned out to be the best decision in their life.
+[357.0s] So I can only encourage you guys to do the same since I'm not asking for anything in return.
+[362.0s] You can join for free, watch everything, learn as much as you want to, then just take this information, apply this for yourself.
+[368.0s] And it's going to be amazing.
+[371.0s] So yeah, if you're watching this video and the masterclass still hasn't taken place yet, just sign up for a free ticket if there are any left.
+[379.0s] If you're watching this after the masterclass has happened, then there are other links in the description where you can still work with us.
+[387.0s] However, you will not get the same bonuses that people get during the masterclass since yeah, I'm also of course making it possible to get a very good offer for Faceless Launchpad too.
+[398.0s] For everyone that turns up since that must surely be serious people that genuinely want to learn YouTube automation.
+[405.0s] So yeah, you also get a six-figure niche list for free if you do sign up. Kind of cool.
+[410.0s] But that is all. Let's get back to the video.
+[413.0s] So let's see here, sleep time history. We also have another channel that is very similar just because I wanted to show you guys multiple examples.
+[420.0s] It's called The World Before Dawn. You can check this out on your own. It's basically the exact same style kind of content.
+[427.0s] You see here AI images just zooming back in and out, some sparkle effect.
+[432.0s] There's an AI voiceover, AI script, all that kind of stuff. It was started also three weeks ago, but they've already amassed probably like 300k views in total
+[442.0s] which would translate to 2k, 1.5k, which is just a great example of people actually succeeding with this.
+[448.0s] As we speak, as you're watching this video people are out there creating their channels and getting these kinds of results.
+[454.0s] Now the first and one of the most important things that you have to keep in mind if you're going to start a Faceless YouTube channel
+[460.0s] is to take all of the possible precautions to not get shadowbent.
+[464.0s] And this is why the Thailand video here is quite relevant and why they've actually done this.
+[469.0s] They've more used this one specific channel. It is due to the fact that with pre-existing channels,
+[475.0s] meaning channels that have been on YouTube for a long time, maybe a channel that you're watching YouTube videos privately with,
+[481.0s] whether you would be watching Mr. Beast, whatever your favorite creator.
+[485.0s] Those channels that already have a bunch of watch history and have been used as a normal user for a long time,
+[492.0s] they have a much lower risk of actually being shadowbent.
+[496.0s] So the reason why this creator have probably used this channel is because he had a channel with a video from a year back.
+[504.0s] He's also used it personally and that obviously worked really well for him as, as you can tell he wasn't shadowbent.
+[510.0s] His third video got 34k views and that is just a very clear sign that this channel is not shadowbent.
+[515.0s] If you think about it, YouTube they want to kind of keep the bots and spammers of the platform.
+[521.0s] So they will restrict the impressions of anyone that they think is a bot.
+[525.0s] But if you have been on the platform for a very long time and you have previous uploads maybe even from a long time ago,
+[531.0s] then that will help you a lot in not being shadowbent.
+[534.0s] If you are shadowbent, however, it looks something like this.
+[537.0s] Many beginners have met this problem and so many people in that join my program have also faced this.
+[543.0s] And it's kind of the reason why many people stop YouTube before they're actually seeing any success.
+[548.0s] So you can see I posted a video here.
+[550.0s] It's got 11 impressions, which first of all that just tells me that the channel might be cooked.
+[555.0s] All of the impressions are from YouTube search.
+[558.0s] If we go over to views, it's got one view.
+[561.0s] And why I can tell that this channel is shadowbent just based on this one upload.
+[566.0s] Of course, having multiple uploads showing a similar trend like this will help you really verify that it's shadowbent.
+[573.0s] But just based on this one video to paint you the example.
+[576.0s] If you got 11 impressions and all of them are from YouTube search,
+[580.0s] then that means that your videos are not popping up on the YouTube homepage like this.
+[586.0s] YouTube is not pushing your uploads to new viewers that might not have seen your niche or channel before.
+[593.0s] They are only pushing your uploads to people that search for your precise title in the search bar.
+[600.0s] And that means that you are shadowbent.
+[602.0s] They're not wanting you to get new viewers. They're restricting your content from being shown.
+[606.0s] So even if you're posting the best content in the world, if your channel is shadowbent,
+[611.0s] you will still not get any views and it will be a super frustrating time.
+[615.0s] So I'm not gonna talk about this forever, but if you do have a pre-existing channel like this guy
+[620.0s] or just a channel you've been using to watch YouTube for a very long time using it privately,
+[624.0s] then definitely use that channel as your first faceless one since it's gonna benefit you a lot in the long term.
+[630.0s] If for any reason you don't have a channel like this, you can either start a fresh channel,
+[635.0s] just make sure to start it on an old Gmail address that you have.
+[638.0s] Do not create a new Gmail for the channel or you can always go over to sites like this
+[643.0s] and get its YouTube channels for a price.
+[646.0s] This one is the most credible one that I've used many times before.
+[649.0s] However, there are of course many sites like this where you can just get either age one
+[654.0s] or monetize once depending on your budget. It doesn't really matter that much.
+[659.0s] Also a very good thing to keep in mind if you are starting a new channel is to not change the branding,
+[665.0s] meaning the profile picture, the name, the banner, all of that stuff.
+[670.0s] Do not customize it until you are seeing traction on the channel.
+[674.0s] I've seen this happen hundreds of times. People are posting one or two, three videos.
+[680.0s] They're seeing some traction coming in and after the first video getting a bunch of views,
+[685.0s] they change the profile picture, they change the name, they change everything
+[689.0s] and the channel just completely dies.
+[691.0s] This is not something that I can verify but having seen it happen many times and also for myself,
+[697.0s] I would like to think that it's a correlation between being a shadow band
+[701.0s] and just completely switching your name, profile picture, everything at once.
+[705.0s] So until you are seeing consistent traffic from your fourth or fifth upload,
+[710.0s] then do not change the name. I know it's super tempting, don't get me wrong
+[714.0s] but definitely do not do it. But perfect now that we have the boring stuff out of the way.
+[718.0s] So in order to create a video like this, you first need to start off with a script, right?
+[723.0s] And what I would recommend everyone to do if you are a beginner,
+[726.0s] you have your niche in front of you, you have your reference channel,
+[729.0s] meaning a competitor that is doing really well.
+[732.0s] You simply take their most viral video.
+[735.0s] You want to make a video about the same topic with a little bit of a twist.
+[740.0s] However, to create a very, very good script with AI, first of all, we are going to use Claude.
+[745.0s] This is the best AI copywriting tool that you can possibly find.
+[749.0s] ChagipT is great but it is not as good as Claude.
+[752.0s] Simply due to the fact that for these AI channels, you make super, super long content,
+[757.0s] due to getting a higher RPM, YouTube likes your content more as well.
+[761.0s] And with ChagipT, it's going to be a big pin in the ass for you to generate 30 minute long scripts,
+[766.0s] 1 hour minute long scripts but Claude can do this very, very easily.
+[770.0s] So first thing that you want to do is just get the most popular video on your reference channel.
+[775.0s] You know, extract the transcript through either YouTube's own transcript tool
+[780.0s] or there are of course sites online.
+[782.0s] And once you have the transcript copied, you just head over to Claude,
+[785.0s] open a new chat like this and paste in the transcript first of all.
+[789.0s] It will look something like this and then you just write a prompt, something like this.
+[792.0s] I'll just skip to when I'm done writing it.
+[794.0s] So I finalized the prompt here.
+[796.0s] It says, I'm starting a history channel and I've attached a script to a very successful history script
+[801.0s] that I want to emulate for my own channel.
+[803.0s] Analyze the structure, facts, language and write me a similar script on the same topic.
+[808.0s] Do not copy any sentences one-on-one and keep everything original
+[812.0s] but with the same structure and information.
+[815.0s] Now the part here, do not copy any sentences one-on-one.
+[819.0s] If you do not include this part, Claude is very likely to still write a very original script
+[824.0s] but it's going to take exact copies of some sentences
+[828.0s] and since we just want to say noble and we don't want to copy anything from our competitors,
+[833.0s] I just like to include that there because what can happen if Claude for some reason
+[839.0s] would copy a very large segment of the reference script
+[844.0s] since we're dealing with AI, this can happen
+[846.0s] and then the competitor could in reality actually, if they found out,
+[850.0s] they could strike down your video for copyright infringement
+[853.0s] since a script is copyright material but rewriting a script with AI
+[858.0s] does not make you vulnerable to any copyright strikes
+[861.0s] unless you actually copy the sentences one-on-one.
+[864.0s] Also specify the length, make the script 5000 words in length.
+[869.0s] I'm just making it 5000 words which is approximately a 30-minute video
+[873.0s] for the sake of the example, you can make this as long as you want to.
+[876.0s] Claude supports outputs for a little bit more than 5000 words, probably a few thousand more
+[883.0s] but then you will have to prompt multiple times to get the entire script on
+[887.0s] if you are making two hour long videos.
+[890.0s] I don't want to generate the script forever so I'll just go with 5000 words here for the example.
+[895.0s] So then you would just send the prompt, it's going to start generating you the script.
+[899.0s] You might have to do this again if you reworded your prompt weirdly,
+[903.0s] it's going to say like, oh I can't copy someone else's script,
+[905.0s] then you just have to reword your prompt kinda, but something like this should work.
+[910.0s] Now while it is actually generating the script, you can utilize Claude projects,
+[916.0s] it's up here in the top left corner, it is kind of the next level of Claude usage.
+[921.0s] I can definitely make you guys a full tutorial on how to set up your Claude projects, all that kind of stuff
+[926.0s] but what that is, it's basically a custom coded or not coded but custom made script writing bot
+[932.0s] that is specific for your channel.
+[934.0s] So you don't have to always tell Claude what length you want,
+[939.0s] you don't have to tell it what kind of style you want,
+[941.0s] you simply just customize it with a bunch of scripts from your reference channel
+[946.0s] and then it will write perfect scripts every single time.
+[950.0s] I usually use it for all of my projects but it takes a few minutes to set up
+[953.0s] so I don't want to bore you guys out with that.
+[955.0s] I can make a full video about it, just leave a comment down below
+[960.0s] and I will make sure to do so if I see enough demand for it.
+[963.0s] But anyways, this is taking a bit long so I'm gonna skip to when the script is actually done
+[968.0s] and I'm gonna show you guys the results.
+[970.0s] And as you can see, I know how a script here,
+[972.0s] now I did have to change up the prompt a little bit of Cam since Claude was stuck
+[976.0s] in some infinite loop of just loading, I tried just decreasing the length of the script
+[982.0s] and also removing the line that I want to create a history YouTube channel.
+[986.0s] It eventually worked, pretty much the exact same prompt,
+[989.0s] you can play around with the length, I'm not sure if that was the issue
+[992.0s] but I have generated scripts that are 6,000, 7,000 words in length
+[997.0s] for some reason just now when I was recording of course it met some kind of issue.
+[1001.0s] But we have the script here, as you can see, it's a full script quite long.
+[1006.0s] Let's just look at the hook real quick.
+[1009.0s] There's a span of time that gets overlooked a period in our plan has passed
+[1013.0s] so monumentally long that it dwarfs everything humans have ever accomplished.
+[1018.0s] So what you would want to do with an AS script like this is generally the whole script is good,
+[1024.0s] you don't have to super proof read through it and make big changes.
+[1028.0s] It is just the hook that you need to improve.
+[1031.0s] So the first two or three sentences are the most important,
+[1035.0s] they're the most important part of your video essentially.
+[1038.0s] So if you can improve them of course do since it's quite a high leverage task
+[1043.0s] considering it can make or break your video.
+[1046.0s] So always use a hook that is very similar to your reference video.
+[1051.0s] If we take a look at the transcript that we used here,
+[1054.0s] it says that there's a gap in time that nobody talks about
+[1057.0s] and our hook was, let's actually see here what we, I think is this one,
+[1063.0s] there's a span of time that gets overlooked.
+[1065.0s] So that is very similar, that is perfect.
+[1067.0s] And we can simply move on now to the next part of the tutorial.
+[1071.0s] And the next part would be to generate the AI voiceover.
+[1075.0s] Now usually you would use a site like 11 Labs,
+[1078.0s] it is the website that everyone on YouTube talks about
+[1081.0s] and to be frank, it is the best voiceover platform that there is.
+[1085.0s] But what many people who aren't actually doing YouTube automation themselves
+[1089.0s] don't know is that there are some lesser known sites
+[1093.0s] where you can save in on a lot of money.
+[1095.0s] So for example, if we look at the pricing of 11 Labs here,
+[1098.0s] I can just find that somehow.
+[1100.0s] Here it is, you get 500,000 credits for $99 per month.
+[1106.0s] You get here 11 million credits for $1,320 per month.
+[1113.0s] Now however, there is a separate site here
+[1116.0s] where you can get 9 million voice credits and keep in mind
+[1119.0s] this is the exact same quality as 11 Labs
+[1122.0s] if not the same voices, I'm actually not sure.
+[1125.0s] But you get it for $39.
+[1127.0s] So you're saving over $1,200 just by using this site.
+[1131.0s] And I'm not gonna reveal it publicly here on YouTube
+[1134.0s] since I don't know for how long this will be available
+[1137.0s] and I would rather make sure that it's available
+[1139.0s] for everyone in my program.
+[1141.0s] But if you really do want access to the site,
+[1144.0s] just leave a comment on this video
+[1146.0s] if you haven't got it yet.
+[1148.0s] Also leave a thumbs up.
+[1149.0s] Then just take a screenshot of this as proof
+[1151.0s] and just direct message me on Instagram
+[1154.0s] and I will let you know what the site is called.
+[1157.0s] But yeah, the way that this would work
+[1159.0s] is that you just access the Labs after you have loaded up
+[1162.0s] a few credits into your account.
+[1164.0s] You can see that I have some credits here.
+[1166.0s] You would choose your voice of course here.
+[1169.0s] And I bet you that we can find the same voice
+[1172.0s] as the reference channel use.
+[1174.0s] Let's just take a quick look at what voice they used once more.
+[1177.0s] This all took its final breath
+[1179.0s] and the moment our ancestors started looking remotely huge.
+[1183.0s] So this voice, if you are unfamiliar with the Sleepy History niche,
+[1187.0s] is the most used voice ever.
+[1189.0s] If we just go for Sleep Less Historian here,
+[1193.0s] this is one of the super big channels in this niche.
+[1196.0s] One of the first ones as well.
+[1198.0s] Let's listen to the voice that they're using.
+[1201.0s] Right, we're heading into the Middle Ages, a time when people saw...
+[1204.0s] As you can see, exacts and voice,
+[1206.0s] they're all just using the same AI platform.
+[1209.0s] Let's try to find the exacts and voice here that they're using.
+[1212.0s] So it is kind of middle-aged, I would suppose.
+[1215.0s] Let's use the filters here.
+[1217.0s] It's male, it's middle-aged.
+[1220.0s] It is English, of course.
+[1223.0s] Accent, I would say it's kind of British in some way.
+[1227.0s] Let's just keep it British.
+[1228.0s] Let's see if we can actually find this voice.
+[1231.0s] So I found this one called Christopher here.
+[1234.0s] It sounds very similar.
+[1236.0s] It's not the exact same, I don't think, but it sounds very good.
+[1239.0s] Let's listen to it.
+[1240.0s] I wondered, lonely as a cloud that floats on high or veils and hills.
+[1244.0s] Definitely fits the vibe of the video that we're trying to create.
+[1248.0s] So I would just choose that one.
+[1250.0s] Clicking it like this.
+[1251.0s] There we have Christopher.
+[1253.0s] It kind of looks the same as the 11 Labs this as well.
+[1255.0s] So you would just don't play around with any of these things.
+[1258.0s] Definitely don't do so.
+[1259.0s] Make sure that you're using the multilingual V2
+[1262.0s] or the latest model that they have.
+[1264.0s] And then you can simply go back over to your script.
+[1267.0s] Copy a big part of the script.
+[1270.0s] I wouldn't copy all of it, rather generate it in parts
+[1273.0s] since if there's some very big mistake or the AI breaks
+[1277.0s] then you don't want to burn through a lot of credits, of course.
+[1281.0s] For example, let's just do this one.
+[1284.0s] Head back over to the website.
+[1286.0s] Paste it in.
+[1287.0s] Create voice.
+[1288.0s] Confirm.
+[1289.0s] And you'll just see that it gets added to your timeline
+[1292.0s] kind of like this.
+[1293.0s] I'll get back to when it's done so that we can listen to the results.
+[1296.0s] And perfect.
+[1297.0s] The voice over here is now done.
+[1298.0s] Let's just play it out.
+[1299.0s] There's a span of time that gets overlooked.
+[1302.0s] A period in our planet's past so monumentally long
+[1305.0s] that it dwarfs everything humans have ever accomplished.
+[1309.0s] This might even be the exact same voice
+[1311.0s] I'm not sure.
+[1312.0s] But it sounds very good.
+[1313.0s] You can see that the quality is great.
+[1315.0s] The cadence is great.
+[1316.0s] The flow is great.
+[1317.0s] Everything is good.
+[1318.0s] And it's exactly as we wanted for our video.
+[1320.0s] So we would just go ahead and download this in the bottom right corner
+[1324.0s] like this.
+[1325.0s] See that is downloaded as the mp3 file.
+[1327.0s] And this means that we now can move on to the next part
+[1330.0s] which would be gathering the different visuals.
+[1333.0s] And as you can see the reference channel they just have
+[1336.0s] they just kind of go between these two.
+[1339.0s] They just kind of go between these different images.
+[1342.0s] They have some kind of fire sparkle overlay.
+[1345.0s] They have the captions in yellow.
+[1347.0s] And that is all they have for the entire video.
+[1351.0s] So the images we would of course create with AI.
+[1354.0s] Now a big disclaimer if you're completely broke
+[1357.0s] you could potentially find these images online one by one.
+[1361.0s] But if you have budget for it or you want unique images
+[1364.0s] then you can create them with AI to tailor them more
+[1367.0s] to make your content look more and become more engaging.
+[1371.0s] So I'm going to show you the way of things.
+[1373.0s] But if you do want to find them manually
+[1376.0s] you can use a site called Pixabay
+[1378.0s] and just search up the different images that you want to.
+[1382.0s] It's going to take you longer searching for them.
+[1384.0s] But of course it's free.
+[1386.0s] There's no copyright to these images since they are on Pixabay
+[1390.0s] which is a copyright free website.
+[1392.0s] I just wanted to give you guys both of the options.
+[1395.0s] Right, so before we move on I had to switch up the location here.
+[1398.0s] I very quickly traveled to my family for the whole days.
+[1401.0s] But the way that you want to generate the AI images
+[1405.0s] and keep the same style for your entire channel
+[1408.0s] and get some kind of branded feeling
+[1411.0s] or at least maintain a very distinct style for your images.
+[1416.0s] And let's also use the reference channel as an example here.
+[1420.0s] So we're going to use ChatGypt to generate the image prompts here.
+[1424.0s] It's going to make our life a lot easier.
+[1426.0s] But since we want the style to match whatever these guys have used
+[1431.0s] kind of the illustrated style almost
+[1434.0s] we are just going to take a screenshot from the YouTube like this.
+[1438.0s] Boom.
+[1439.0s] Then head back over to ChatGypt and enter a prompt that looks something like this.
+[1444.0s] So I'm creating images as visuals for my history channel
+[1447.0s] and I need you to turn my script into prompts
+[1449.0s] that can be used to generate relevant images in Leonardo AI
+[1453.0s] which is the tool that we're going to use.
+[1455.0s] I will also upload an image of the style that I want my own generations to follow
+[1459.0s] so describe it in the prompt itself.
+[1462.0s] Then simply just add the photo that you just took like this.
+[1466.0s] Boom.
+[1467.0s] And also paste in the script from Cloud.
+[1470.0s] So this is just the intro that I got from Cloud.
+[1473.0s] That should be enough.
+[1475.0s] And we're going to get a bunch of image prompts.
+[1477.0s] Now I said previously that this will be faster than finding images on Pixabay.
+[1483.0s] It kind of depends how you set up your workflow
+[1486.0s] but usually this might actually take longer than finding images on Pixabay
+[1493.0s] but it does give your channel the more unique vibe to it.
+[1496.0s] It feels higher effort than just taking a bunch of stock footage from Pixabay.
+[1501.0s] So you can completely choose yourself if you want to spend a little bit more money
+[1505.0s] to get custom images that fits your story
+[1509.0s] or if you just want to use Pixabay as we talked about earlier
+[1512.0s] to get all of the content for free.
+[1514.0s] Of course you do have to sit there and gather all of the content.
+[1518.0s] But you see here, Chess TV is going to generate a bunch of image prompts right here
+[1523.0s] that we can then use in Leonardo.
+[1526.0s] So let's just take the first one.
+[1528.0s] A vast prehistoric landscape, blah blah blah blah blah.
+[1531.0s] Copy that.
+[1532.0s] Then you're just going to head over to Leonardo that looks like this.
+[1535.0s] This is the kind of app itself when you have logged in.
+[1538.0s] Press on Image.
+[1539.0s] You're going to be taken to this kind of view.
+[1543.0s] This is where you paste in your prompt in the top middle.
+[1546.0s] And here you have some settings to the left.
+[1549.0s] And you want to make sure that these are correct in the 16-9 aspect ratio
+[1553.0s] so that you get images that are made for YouTube.
+[1557.0s] The landscape kind of frame.
+[1560.0s] Make them large.
+[1561.0s] You can really choose yourself.
+[1563.0s] But if you make them large, you will have more pixels.
+[1565.0s] It will come out as more sharp and more detailed images.
+[1570.0s] The number of images you can completely choose yourself.
+[1572.0s] This will drain more credits.
+[1574.0s] So if I do paste this generation now and press on Generate,
+[1578.0s] it will generate four images instead of just one.
+[1582.0s] So let's just keep it at four.
+[1584.0s] And then Style.
+[1586.0s] You can choose this whatever fits your style the best.
+[1589.0s] We don't want cinematic.
+[1590.0s] We want kind of...
+[1592.0s] Let's see here.
+[1594.0s] What styles we can use.
+[1596.0s] Let's just use none for this example.
+[1601.0s] And then we can just go ahead and generate the prompt.
+[1605.0s] We can also here to even go the extra mile.
+[1608.0s] Also here upload the screenshot that we took earlier
+[1612.0s] as a style reference as that will really ensure that this style is correct.
+[1617.0s] So let's just do that like this.
+[1620.0s] Press on Generate and I'll be back once the images are completed.
+[1625.0s] So the first few generations got done here.
+[1628.0s] This is how it turned out.
+[1629.0s] So this style looks similar but it has its own unique feeling.
+[1634.0s] This is completely up to you how you want this style to look
+[1637.0s] and how you want to brand your channel.
+[1640.0s] I would just go with this.
+[1642.0s] I also even generated the next prompt in this series as well
+[1645.0s] which is focusing on dinosaurs.
+[1647.0s] This is the same style as this one.
+[1649.0s] Can be used.
+[1651.0s] But you can really change the prompt however you want to
+[1654.0s] in order to change the colors,
+[1656.0s] change whatever the focus in the style is.
+[1658.0s] You can even use a different reference image here
+[1661.0s] if you want to have it look different.
+[1663.0s] Then you just go back to chapter 2.
+[1665.0s] Copy the next prompt.
+[1666.0s] Paste it in like this.
+[1670.0s] Sorry, like this.
+[1671.0s] Press on Generate and just go back.
+[1673.0s] Take the next one and then you just repeat this process
+[1676.0s] until you have generated all of the prompts
+[1680.0s] and you have images for your entire script.
+[1682.0s] So you see this is very similar to the actually referenced image
+[1687.0s] that we have.
+[1688.0s] Let's take a look at that one here.
+[1689.0s] You can see here that it's quite similar.
+[1691.0s] So they've just done it like this
+[1693.0s] and maybe a more kind of cartoonish feeling
+[1695.0s] instead of an illustration
+[1697.0s] and then they just added the captions
+[1699.0s] in their editing software.
+[1701.0s] So this is how you would generate the images.
+[1703.0s] You then just go ahead and download each and every one of them.
+[1707.0s] Now an extra tip.
+[1708.0s] If you do have the credits that you want to burn,
+[1711.0s] many channels what they do is that in the beginning
+[1713.0s] they have an animated image
+[1715.0s] instead of only the still image
+[1719.0s] to just make the content more engaging
+[1721.0s] and actually hook people in better.
+[1723.0s] So what you can do in Leonardo
+[1725.0s] and why this is so great,
+[1726.0s] press on the little icon here, Generate Video.
+[1729.0s] Then you can see here you just have the prompt
+[1731.0s] make a video of this image, Generate
+[1734.0s] and it will take the image that you just generated
+[1737.0s] with Leonardo previously, the image
+[1740.0s] and it will turn it into a video
+[1743.0s] which can look quite well.
+[1745.0s] You can see I've done it before here
+[1747.0s] and it looks very realistic.
+[1749.0s] It looks amazing.
+[1750.0s] This was for another video tutorial
+[1752.0s] that I posted on the channel.
+[1754.0s] So let's see what happens here.
+[1756.0s] You can see that it kind of just moves forward.
+[1758.0s] Looks kind of weird since we have an illustration here.
+[1761.0s] It wasn't really an realistic image
+[1764.0s] but you're free to play around with this
+[1766.0s] as you want to of course.
+[1769.0s] So you would just go ahead and download
+[1771.0s] each and every one of these images
+[1773.0s] like this.
+[1774.0s] I think this is the best one.
+[1775.0s] Press on Download.
+[1777.0s] Then I think that this is the best one.
+[1780.0s] Moving on I think that
+[1783.0s] I think that this is the best one
+[1785.0s] and then it just keeps going
+[1788.0s] and you just download all of the images.
+[1790.0s] Now, I mentioned this before
+[1792.0s] you can also use Pixabay.
+[1794.0s] Let's just see here.
+[1796.0s] Search for like a dinosaur
+[1798.0s] and you can actually mix in
+[1800.0s] either images or videos
+[1803.0s] from Pixabay.
+[1804.0s] You can see that these are looking very modern
+[1807.0s] but if we actually go back and press on videos instead
+[1810.0s] and search for whole dinosaur for example
+[1814.0s] then you will get a bunch of different videos
+[1816.0s] that you could potentially use
+[1818.0s] for your own content.
+[1822.0s] And this will save you money
+[1824.0s] but it will also if you do it the right way
+[1826.0s] make your content way more engaging
+[1829.0s] if you actually pay attention to the videos
+[1831.0s] that you add to your content.
+[1834.0s] If we even quickly go back to the reference channel here
+[1836.0s] we will see that they have some
+[1838.0s] unifier particle effects here.
+[1840.0s] Disaster.
+[1842.0s] Massive tsunamis that scoured coastline.
+[1845.0s] You can see that there is some kind of fire particle effect
+[1847.0s] even to make it better
+[1849.0s] than your competitors
+[1850.0s] and what many people do
+[1851.0s] is that they add some kind of campfire sound
+[1853.0s] it makes a lot of sense
+[1855.0s] to this kind of fire particle effect as well.
+[1858.0s] And for this we can actually utilize Pixabay
+[1861.0s] since they have everything
+[1862.0s] they have music sound effects
+[1863.0s] everything that you can ever want.
+[1866.0s] Music for example
+[1867.0s] Let's just search for
+[1869.0s] fireplace cracking
+[1872.0s] for example crackling
+[1874.0s] and see what we get.
+[1878.0s] That is not a fireplace crackling.
+[1884.0s] Not really what we're looking for.
+[1885.0s] Alright so actually switch over to the sound effects category
+[1888.0s] and search for fireplace once again
+[1890.0s] and I found this one at the top.
+[1895.0s] It sounds like a cozy campfire
+[1898.0s] so we'll just go ahead and download that as well
+[1900.0s] which we'll be able to loop across the entire video
+[1903.0s] it's a 5 minute long audio file as well
+[1905.0s] so that's quite good.
+[1906.0s] Then now for the last part
+[1907.0s] we need the fire particles also
+[1910.0s] for that you go over to videos
+[1912.0s] if it should be
+[1913.0s] then just enter something like
+[1915.0s] fire particles like this
+[1918.0s] and when you search for this
+[1919.0s] you should be getting a bunch of different results
+[1922.0s] I'll just scroll through a bunch of these
+[1924.0s] and see when we can find something that can be used.
+[1928.0s] Alright so I found this one
+[1929.0s] and honestly this will be good enough
+[1931.0s] it does have a black background
+[1933.0s] but you can just drag down the opacity a lot
+[1936.0s] and you will see only a glimpse of the particles
+[1939.0s] and there are of course better ways to solve this
+[1941.0s] and if you have an editor
+[1942.0s] they can make it way better
+[1944.0s] but for a kind of DIY solution
+[1946.0s] this will be just fine
+[1948.0s] so just go ahead and download this one
+[1951.0s] this will do
+[1952.0s] and now at this point
+[1954.0s] if you followed all of the steps
+[1955.0s] you got the overlay
+[1956.0s] you got the music
+[1958.0s] okay the fire cracking sounds
+[1961.0s] to make it cozy
+[1962.0s] you got all of the images from Leonardo AI
+[1965.0s] maybe even videos
+[1966.0s] if you've animated them
+[1967.0s] so now you should be able to put together
+[1970.0s] all of this content into a video
+[1972.0s] that you then can post on YouTube
+[1975.0s] and it really isn't harder than this
+[1977.0s] to start your first channel
+[1978.0s] now what many people do
+[1980.0s] who run these big big operations
+[1982.0s] is that they create systems
+[1984.0s] with for example N8M
+[1985.0s] that can generate these images automatically
+[1988.0s] it generates the script automatically
+[1990.0s] the voiceover, everything
+[1992.0s] I could show that in a separate video
+[1994.0s] if you guys want
+[1995.0s] make sure to comment and let me know
+[1997.0s] it's quite an in-depth process
+[2000.0s] it will take a lot of time to create
+[2002.0s] so I'll only do it
+[2003.0s] if a bunch of you guys want to see it
+[2005.0s] but let me show you how you put
+[2007.0s] all of this together manually
+[2009.0s] in a video
+[2010.0s] and once you've learned this process
+[2011.0s] you can actually just outsource this
+[2013.0s] to a virtual assistant as well
+[2015.0s] which I'll get to in a few minutes
+[2016.0s] so in order to put all of this together
+[2018.0s] and do it the free and easy way
+[2020.0s] you just head over to CapCut
+[2022.0s] it's a web based editing software
+[2024.0s] press on create new in the top left corner
+[2026.0s] 16 to 9 aspect ratio as always
+[2028.0s] and here you just click to upload
+[2030.0s] all of the assets that you've generated
+[2032.0s] the images, sound effects
+[2033.0s] also the voiceover
+[2035.0s] but I'll just do so
+[2036.0s] and get back to you
+[2037.0s] as you can see that I've added
+[2038.0s] all of the assets here now
+[2040.0s] so first of all
+[2041.0s] just press on the voiceover
+[2043.0s] add it like a track here
+[2045.0s] then of course take your fire particles
+[2048.0s] you can add it as a separate track as well
+[2050.0s] like this
+[2052.0s] and then you can take the
+[2054.0s] actual images
+[2056.0s] that you want to add to the footage
+[2058.0s] I think this one was first in line
+[2060.0s] then just add the next one
+[2062.0s] then you add the next one
+[2064.0s] and you basically just repeat this process
+[2066.0s] with adding all of the images
+[2068.0s] in the correct order
+[2069.0s] now
+[2070.0s] if you want to make this even better
+[2072.0s] you have a little little add a transition
+[2074.0s] button here that you can see
+[2076.0s] just press on that one
+[2077.0s] and then if you go into classic
+[2078.0s] you should be able to find
+[2080.0s] black fit
+[2081.0s] and then if you press on it
+[2082.0s] you'll see that it gets added between the clips
+[2084.0s] then press on basic
+[2085.0s] and just press on apply to all
+[2087.0s] so that will apply the same transition effect
+[2089.0s] between every single image
+[2091.0s] it will save you a bunch of time
+[2093.0s] now our screen is obviously black
+[2095.0s] that's what we want because this overlay thing
+[2097.0s] is just covering everything
+[2099.0s] so just press on that one as well
+[2101.0s] press on basic here in the top right corner
+[2103.0s] and then drag down the opacity
+[2105.0s] and you'll see that suddenly you have
+[2107.0s] let's say your video like this
+[2110.0s] something like this
+[2112.0s] and if we play it you'll see that the fire particles
+[2114.0s] will be on the screen
+[2115.0s] there's a span of time that gets overlooked
+[2117.0s] a period in our planet's past
+[2119.0s] so monumentally long that it won't
+[2121.0s] so that is how simple
+[2124.0s] video creation really is
+[2125.0s] now this is obviously just a kind of
+[2127.0s] fast track version
+[2128.0s] showing you how everything is made
+[2130.0s] then you can do each one of these steps
+[2132.0s] higher quality or worse quality if you want to
+[2134.0s] by animating the images as we mentioned
+[2136.0s] or adding you know
+[2138.0s] pixabay stock footage clips
+[2140.0s] also works really well
+[2141.0s] then the last that would be to add also
+[2143.0s] the fireplace loop
+[2145.0s] kind of crackling sound
+[2147.0s] we should also drag down the volume of that slightly
+[2149.0s] let's do it like this
+[2151.0s] so it's in the background only
+[2152.0s] and let's play it out and see how it sounds
+[2154.0s] there's a span of time that gets overlooked
+[2156.0s] a period in
+[2158.0s] okay so it was not loud enough
+[2160.0s] let's just drag it like this
+[2162.0s] we'll see
+[2163.0s] now planets past so monumentally long
+[2165.0s] that it dwarfs everything humans have
+[2167.0s] ever accomplished
+[2169.0s] 300 million years
+[2171.0s] and you see it feels like a campfire story
+[2173.0s] and then if you want to do the last thing
+[2175.0s] that will be kind of the sherry on top of the cake
+[2177.0s] you just press on captions here to the left
+[2179.0s] and then auto captions
+[2181.0s] and here you'll be able to generate the auto captions
+[2183.0s] for the entire video
+[2185.0s] which you'll see here what happens
+[2187.0s] so you'll get all of the text on screen
+[2189.0s] throughout the entire video
+[2191.0s] and boom you are done
+[2192.0s] you can also even change the
+[2194.0s] way that this text looks
+[2196.0s] by pressing on basic up here in the top
+[2198.0s] or actually presets it might be yeah
+[2200.0s] presets and then you can choose either one of these
+[2202.0s] if you want to
+[2203.0s] or you can even customize the text
+[2205.0s] as you want to yourself
+[2207.0s] in the basic tab here
+[2209.0s] and when you want to set down the project
+[2210.0s] you just press on export
+[2212.0s] download
+[2213.0s] and make sure that the settings
+[2215.0s] are the highest they possibly can be
+[2217.0s] and before then just export
+[2219.0s] and that's done
+[2220.0s] now the reason why I'm not doing a super in-depth
+[2222.0s] video for the tutorial is because I really
+[2224.0s] want you guys to understand
+[2226.0s] that your job is not to sit there
+[2228.0s] and make these videos yourself spending hours
+[2230.0s] on that
+[2231.0s] so you should just learn the process
+[2233.0s] and become very good at it
+[2234.0s] you know experiment with your own
+[2236.0s] unique editing touches or whatever
+[2238.0s] for your own niche
+[2239.0s] but then you should outsource this
+[2241.0s] to a virtual assistant
+[2243.0s] now with this AI channels
+[2244.0s] why they are very very cost efficient
+[2246.0s] and convenient is
+[2248.0s] first of all the process that I showed here
+[2250.0s] it costs you very very little
+[2252.0s] money if you compare it with
+[2254.0s] what you would have to do in the past
+[2255.0s] hiring freelancers
+[2256.0s] now you can do all of this with AI
+[2258.0s] very easily and it's going to cost
+[2260.0s] you basically nothing
+[2261.0s] and then when you want to automate this
+[2263.0s] and actually turn your channel into
+[2265.0s] you know something like this
+[2267.0s] where they can post very very long videos
+[2269.0s] let's see how often they post
+[2271.0s] they post one and a half hour videos
+[2273.0s] every single day
+[2274.0s] which would require you to put in a lot of work
+[2277.0s] with this stuff that I showed you in the tutorial
+[2279.0s] to make it happen
+[2280.0s] these guys are also posting
+[2282.0s] maybe even twice per day
+[2284.0s] since and they're posting over
+[2286.0s] one hour video one and a half hours
+[2288.0s] and for you to be able to actually match this
+[2290.0s] and follow the same strategy
+[2292.0s] you would need to outsource the content production
+[2294.0s] to someone else that can just sit there
+[2296.0s] with day in and day out
+[2298.0s] and to spare you guys a bunch of time and money
+[2300.0s] they are not hiring editors to
+[2302.0s] edit this content professionally
+[2304.0s] and cost you a bunch of money
+[2306.0s] what these guys are doing
+[2308.0s] and what it's working really really well
+[2310.0s] is that they are just hiring a virtual assistant
+[2312.0s] from something like Upwork
+[2314.0s] so you can see here this is a
+[2316.0s] job post that I made a month ago or two
+[2319.0s] I basically just wrote in my job post
+[2321.0s] let's see if we can see the job post itself
+[2324.0s] so we are looking for full time virtual assistants
+[2326.0s] to help with creating and posting content
+[2328.0s] on YouTube
+[2330.0s] you know what you'll do
+[2331.0s] I just mapped out all of this stuff that they will do
+[2333.0s] upload and schedule videos
+[2335.0s] create videos using our own custom tool
+[2337.0s] so there's no custom tool really
+[2339.0s] it's just the process that I just showed
+[2342.0s] and yeah I just compile
+[2344.0s] everything that I've gone through in this tutorial
+[2346.0s] or even make a tutorial like this
+[2348.0s] yourself or your freelancers
+[2350.0s] and then just provide that to the virtual assistant
+[2353.0s] that can complete this work
+[2355.0s] for five dollars
+[2357.0s] even less here, three dollars an hour
+[2359.0s] some of them will work for
+[2361.0s] and in one hour you can potentially
+[2363.0s] get done with an entire video
+[2365.0s] or half a video
+[2367.0s] so you would pay someone let's say seven dollars
+[2369.0s] if you are coming with three times two
+[2371.0s] seven, six, seven dollars
+[2374.0s] for a single video
+[2377.0s] including all of the tool costs
+[2379.0s] so you can in theory get away with
+[2381.0s] ten, fifteen dollars total
+[2383.0s] for a single one and a half hour video
+[2385.0s] and that I can tell you is very, very cheap
+[2387.0s] if you compare to what YouTube automation
+[2389.0s] used to cost just a year ago
+[2392.0s] so we've come a very long way
+[2394.0s] in terms of using AI
+[2396.0s] and they're making it super, super
+[2398.0s] cost efficient and that is why
+[2400.0s] it's working really, really well for me
+[2402.0s] for all of the people in my program
+[2404.0s] and for many other people who have been early
+[2406.0s] to just integrating AI into their strategy
+[2409.0s] now when you've hired your freelancer here
+[2412.0s] or your virtual assistant
+[2414.0s] and you're actually scaling up to multiple channels
+[2416.0s] or a bigger team
+[2418.0s] it's going to be crucial that you set up
+[2420.0s] these systems and these SOPs
+[2422.0s] in a very structured manner
+[2424.0s] and actually have a good workflow
+[2426.0s] otherwise everything will just burst into chaos
+[2428.0s] and you'll get a big headache
+[2430.0s] from having to fix all of these things
+[2432.0s] and actually be in the business
+[2435.0s] extinguishing fires all the time
+[2437.0s] so I'm not going to talk too much about this
+[2439.0s] because it's not too relevant for everyone
+[2441.0s] of you watching this content that are beginners
+[2444.0s] but this is my upcoming software
+[2446.0s] we just launched the Private Beta
+[2449.0s] so think of all of the regular tools
+[2451.0s] Trello, Discord Slack
+[2453.0s] you know, sending payments to freelancers
+[2455.0s] everything will be in one platform
+[2457.0s] so it's going to be great
+[2459.0s] I'm using this myself
+[2461.0s] and it's saving me tens of hours every single month
+[2463.0s] you can read more about it on cloudboard.com
+[2466.0s] but yeah it's not too relevant for you guys as beginners
+[2470.0s] so rather put this on your memory
+[2472.0s] and when you do scale up and have a bigger team
+[2475.0s] this can become very very interesting for you
+[2478.0s] nonetheless you can sign up to the beta waitlist
+[2480.0s] and you'll be notified when we launch either way
+[2484.0s] but I just wanted to mention it
+[2486.0s] because it genuinely will save you a bunch of time
+[2488.0s] and money if you are approved for the tool
+[2491.0s] but once again I can't promise that you guys
+[2493.0s] with small teams will be approved
+[2495.0s] as we're looking for big agencies
+[2498.0s] big teams that have for example 15 plus freelancers
+[2502.0s] those are the main clients that we're working with at the moment
+[2507.0s] now a last thing and to once again explain
+[2509.0s] why these channels are performing so so great
+[2513.0s] is like I've probably mentioned this already
+[2515.0s] but you can see that all of them are posting
+[2518.0s] one and a half hour long videos
+[2520.0s] all of them are posting very very often
+[2522.0s] and this kind of strategy actually makes a lot of sense
+[2524.0s] if you just think about it
+[2526.0s] so YouTube as a whole
+[2528.0s] they just want you as the creator
+[2530.0s] to keep the viewer on their platform for as long as possible
+[2534.0s] and psychologically if you are creating a two hour long video
+[2538.0s] or a one hour long video
+[2539.0s] in relation to if you were to be creating a seven minute video
+[2543.0s] it will be a lot easier for you to get a viewer
+[2546.0s] to stay on the platform for as many minutes as possible
+[2549.0s] with the one hour video
+[2551.0s] because someone who starts watching a video
+[2553.0s] if like they see the timeline at all times
+[2556.0s] how much they progress through it
+[2557.0s] and they're without them realizing it
+[2560.0s] they're very inclined to watch your video for longer
+[2563.0s] than if it was just a seven minute video
+[2566.0s] so by people having access to a very very cost efficient workflow
+[2571.0s] with AI
+[2572.0s] they're able to create much longer content
+[2574.0s] spending less money
+[2576.0s] than what you would need to spend
+[2578.0s] to create seven minute videos in the past
+[2580.0s] and that's why all of these channels are kind of exploiting
+[2583.0s] the fact that their competitors
+[2585.0s] haven't been able to achieve this yet
+[2587.0s] so all of these different sleep or history channels
+[2590.0s] you'll see that they're posting super super long videos
+[2593.0s] that is due to it just performing better
+[2595.0s] and also just as a bonus on top of this
+[2599.0s] it can boost your RPM by almost two Xs
+[2602.0s] so you could be creating the exact same content
+[2605.0s] but just making it longer
+[2606.0s] and that way you earn double the amount of money
+[2609.0s] even in some cases from just having a much longer video left
+[2613.0s] and lastly the reason why they are posting so so often
+[2616.0s] this is also just a byproduct of them using AI
+[2620.0s] so before posting a one and a half hour video
+[2623.0s] every single day
+[2624.0s] that would require you to have a quite a big team
+[2627.0s] which would drain you a lot of money
+[2629.0s] and resources first of all
+[2630.0s] but it's very hard for you to manage this big team
+[2633.0s] and keep sticking to this schedule
+[2635.0s] now with AI since it has become so easy
+[2638.0s] and anyone without any kind of knowledge
+[2640.0s] can create this kind of content
+[2642.0s] it's made it so much easier for everyone to stick to
+[2645.0s] a one upload per day schedule with super long content
+[2648.0s] so by uploading once per day
+[2650.0s] you first of all get so much more data
+[2653.0s] to reiterate on
+[2654.0s] so you'll much faster hit your first viral video
+[2657.0s] since you're just naturally uploading more
+[2660.0s] and it's easier for your channel to get picked up by the algorithm
+[2663.0s] as YouTube
+[2664.0s] they want you to upload as much as possible initially
+[2667.0s] as long as you're not spamming the platform
+[2669.0s] they want to see an active channel
+[2671.0s] that is just uploading all the time
+[2673.0s] so that's the kind of current meta with these AI channels
+[2676.0s] and why I'm making so much content about them
+[2678.0s] like this is the strategy that I've done myself
+[2681.0s] it is the reason why I've been very successful with YouTube automation
+[2684.0s] and I just know that it can be very feasible
+[2687.0s] for beginners to get into
+[2689.0s] since the barrier to entry is so so low
+[2692.0s] keep in mind this will not be around forever
+[2695.0s] this possibility is just the first people that learn AI
+[2699.0s] and really put their minds to it
+[2701.0s] to start channels that are successful
+[2703.0s] but for those of you guys that are watching this video
+[2705.0s] and genuinely applying this knowledge
+[2707.0s] and trying to learn more
+[2708.0s] trying to figure out how you can make it even better
+[2710.0s] for your own niche and channels
+[2712.0s] this will be invaluable
+[2714.0s] now guys I'm not gonna make this video too long
+[2716.0s] if you want me to show a full tutorial
+[2718.0s] on how you can automate all of this
+[2720.0s] with N8n
+[2721.0s] and basically just make it a
+[2723.0s] one-click automation
+[2725.0s] you enter your video topic
+[2726.0s] and everything gets created
+[2727.0s] what we've done here manually
+[2729.0s] then let me know in the comments
+[2730.0s] because I can definitely make that
+[2732.0s] it just requires a bunch of work really
+[2734.0s] to set it up
+[2735.0s] but I can do it if you guys want to see it
+[2738.0s] apart from this if you like to class yourself
+[2740.0s] as a creative person
+[2741.0s] and you think YouTube automation
+[2743.0s] and this AI opportunity is very interesting
+[2745.0s] then I would like to share with you
+[2747.0s] some very important news that are coming up
+[2749.0s] you have a very good opportunity
+[2751.0s] in front of you that is completely free
+[2753.0s] that I just want to share with you
+[2755.0s] so I have a program called Faceless Launchpad
+[2758.0s] where we basically just do everything
+[2760.0s] that I talk about here on YouTube
+[2762.0s] except we provide people with coaching
+[2764.0s] and resources needed to really guarantee
+[2766.0s] that you succeed
+[2767.0s] you know saving here
+[2768.0s] like I couldn't make this up
+[2769.0s] this is posted from saving here
+[2771.0s] got monetized on Christmas morning
+[2772.0s] that's kind of cool
+[2773.0s] you see that it results just go on and on and on
+[2775.0s] Aston here as well
+[2777.0s] interview coming out with Aston really really soon
+[2780.0s] of how he's been able to achieve these results
+[2783.0s] very fast with YouTube
+[2785.0s] I think we have more here like Gus
+[2787.0s] he made 12k in his first 20 days of monetization
+[2790.0s] pretty cool
+[2791.0s] over 2000 dollars in a single day
+[2793.0s] which is absolutely crazy
+[2795.0s] so the whole strategy that all of these students are using
+[2798.0s] and that I'm using myself
+[2800.0s] I'm actually going to be going over that
+[2802.0s] in a free masterclass
+[2804.0s] like a free training
+[2805.0s] that I'm hosting live
+[2806.0s] with me sitting there
+[2807.0s] answering everyone's questions
+[2809.0s] sharing everything with my strategy for free
+[2811.0s] in six days as of recording this right now
+[2814.0s] so it might be even shorter
+[2815.0s] it's going to be January 3
+[2817.0s] it might be even shorter when this video is coming out
+[2820.0s] or perhaps you're watching this video
+[2822.0s] after the masterclass has taken place
+[2825.0s] but if it still has not happened
+[2826.0s] while you're still watching this video
+[2828.0s] you know grab your free ticket
+[2829.0s] while they are still available
+[2831.0s] I'm going to be going over everything
+[2833.0s] you also get a you know
+[2834.0s] six-figure niche list as you're signing up to the event
+[2837.0s] for free
+[2838.0s] I don't ask for anything in return
+[2840.0s] so yeah sign up
+[2841.0s] if you want to learn more about AI channels
+[2843.0s] and how we make it work
+[2844.0s] also learn more about the Faceless Launchpad program
+[2847.0s] that I'm hosting
+[2848.0s] since on the masterclass
+[2850.0s] for everyone that is interested
+[2851.0s] I will also be giving a very very interesting offer
+[2855.0s] for the people that want to take this very seriously
+[2858.0s] and actually get into YouTube
+[2860.0s] and if it's already happened
+[2861.0s] you can just check another link in the description
+[2864.0s] you can work with us still in the program
+[2866.0s] you will not get the masterclass benefits
+[2869.0s] but that's completely fine
+[2870.0s] because it will still help you grow on YouTube nonetheless
+[2873.0s] so that is all for this video
+[2876.0s] I'll see you in the next one

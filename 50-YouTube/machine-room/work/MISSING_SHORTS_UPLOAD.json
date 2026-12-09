@@ -1,0 +1,19 @@
+{
+  "skippedAlreadyLive": {
+    "V2_short_1_hook.mp4": {
+      "id": "uI2XCo5HXQI",
+      "url": "https://youtu.be/uI2XCo5HXQI"
+    },
+    "V2_short_3_payoff.mp4": {
+      "id": "o4af4agw6RU",
+      "url": "https://youtu.be/o4af4agw6RU"
+    }
+  },
+  "pending": [
+    "V2_short_2_meat.mp4",
+    "V3_short_1_hook.mp4",
+    "V3_short_2_meat.mp4",
+    "V3_short_3_payoff.mp4"
+  ],
+  "note": "Did not re-upload live IDs. Four missing files are on disk. YouTube Data API 429 blocked the original batch; upload-post key is invalid; Chrome remote-debug session was signed out so Studio upload is waiting on a signed-in window."
+}

@@ -1,0 +1,1472 @@
+{
+ "created_at": "2026-09-05T14:17:51.000Z",
+ "modified_at": "2026-09-05T14:17:51.000Z",
+ "id": "2094863867713347584",
+ "title": "How to Use Loop and Graph Engineering to Build an Alpha Engine (The Complete Build)",
+ "preview_text": "The best systematic trading operations in the world are not built around signals. They are built around infrastructure that manages signals.\nA signal is a hypothesis. Infrastructure is what determines",
+ "cover_media": {
+  "id": "QXBpTWVkaWE6DAAFCgABHRdXZRDaMAAKAAIcHVConJqwAAAA",
+  "media_id": "2096240243150303232",
+  "media_info": {
+   "__typename": "ApiImage",
+   "color_info": {
+    "palette": [
+     {
+      "percentage": 83.12,
+      "rgb": {
+       "blue": 0,
+       "green": 0,
+       "red": 0
+      }
+     },
+     {
+      "percentage": 7.89,
+      "rgb": {
+       "blue": 111,
+       "green": 111,
+       "red": 111
+      }
+     },
+     {
+      "percentage": 1.69,
+      "rgb": {
+       "blue": 1,
+       "green": 62,
+       "red": 12
+      }
+     },
+     {
+      "percentage": 1.47,
+      "rgb": {
+       "blue": 1,
+       "green": 114,
+       "red": 22
+      }
+     },
+     {
+      "percentage": 1.13,
+      "rgb": {
+       "blue": 2,
+       "green": 211,
+       "red": 43
+      }
+     }
+    ]
+   },
+   "original_img_height": 1638,
+   "original_img_url": "https://pbs.twimg.com/media/HRdXZRDaMAAkfR5.jpg",
+   "original_img_width": 4096
+  },
+  "media_key": "3_2096240243150303232"
+ },
+ "content": {
+  "blocks": [
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "1rpd3",
+    "text": "The best systematic trading operations in the world are not built around signals. They are built around infrastructure that manages signals.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "78rlj",
+    "text": "A signal is a hypothesis. Infrastructure is what determines whether that hypothesis compounds over time or quietly loses its edge in production while the next backtest is already running. The gap between these two outcomes is not signal quality. It is systems thinking, and most practitioners never apply it to the full lifecycle of what a signal actually goes through once it enters the market.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "3cfiq",
+    "text": "That lifecycle is what an alpha engine handles.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 16,
+      "offset": 132,
+      "style": "Bold"
+     },
+     {
+      "length": 17,
+      "offset": 300,
+      "style": "Bold"
+     }
+    ],
+    "key": "blba7",
+    "text": "Building one from scratch requires two engineering disciplines I have applied to every production system I have built. The first is loop engineering, the discipline of designing autonomous systems that iterate, verify, and improve continuously without human intervention at every step. The second is graph engineering, the discipline of connecting those loops into a coordinated, constrained system where every component has exactly one job, every edge has a defined direction, and the path from research to execution is enforced architecturally rather than by policy.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "63cts",
+    "text": "This is the most complete build I have put into a single article. ",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 15,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "89rga",
+    "text": "Bookmark This - \nI'm Ruuj, a backend developer working on system design and quantitative trading systems. For collaborations and discussions, DMs are open.",
+    "type": "blockquote"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "5df00",
+    "text": "Let's build it.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 0,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "22qh9",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 58,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "39oi7",
+    "text": "Chapter 1: The Five Stages Every Alpha Signal Goes Through",
+    "type": "header-two"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "m83j",
+    "text": "Most practitioners treat alpha research as a two-stage process.\nFind the signal. Deploy the signal.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "abi7s",
+    "text": "The research lives in stage one. The returns arrive in stage two. The assumption baked into that model is that the conditions making the signal work at discovery will persist once it enters production.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "63t2e",
+    "text": "They never do for long. The systems built around that reality from the start are the ones designed to handle it continuously.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 52,
+      "offset": 67,
+      "style": "Bold"
+     }
+    ],
+    "key": "3mgd",
+    "text": "I model every alpha signal as moving through five distinct stages: Discovery, Validation, Deployment, Decay, Retirement. A backtest covers the first two. The remaining three happen in the market, continuously, without announcing themselves, and without infrastructure designed to handle them, a decaying signal runs in production long before the numbers reflect it.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "8npfa",
+    "text": "Three forces drive every deployed signal through the later stages, each operating on a different timescale.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 9,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "d3rjr",
+    "text": "Crowding. As more participants identify the same signal, its edge compresses. The signal itself has not changed. The environment around it has. What was a clear opportunity at discovery becomes contested in deployment, and eventually the compression reverses on those who held longest. None of this appears in a backtest because it happens after the backtest ends.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 14,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "64r0u",
+    "text": "Regime change. Every signal is calibrated to a statistical environment: a level of volatility, a correlation structure, a type of market behaviour. When that environment shifts, the signal's embedded assumptions shift with it. A mean reversion signal calibrated to a ranging environment carries embedded assumptions that invert in a trending regime. The mechanism it was built to exploit no longer operates the way it did at calibration time.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 20,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "3mgc0",
+    "text": "Capacity constraint. As position size grows relative to the liquidity in the signal's instruments, execution begins influencing the very prices the signal is trying to trade. The act of entering creates the adverse fill. The edge the signal is trying to capture is the edge its own scale is gradually consuming, a feedback loop invisible in a backtest run at the original size.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 1,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "e39t0",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "9c92b",
+    "text": "All three forces are knowable, watchable, and manageable. But only by a system explicitly designed to watch for them continuously. Understanding them is not enough. You need infrastructure that monitors them automatically, responds to them in real time, and never waits for you to notice something has changed.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "47m3f",
+    "text": "The alpha engine is that system. It treats the backtest as the beginning of the lifecycle, not the end, and handles all five stages with the same rigour applied to the first two.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "a2suv",
+    "text": "The quality of your signal matters. The quality of the infrastructure managing that signal across its complete lifecycle is what determines how it performs over time.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 158,
+      "offset": 105,
+      "style": "Italic"
+     }
+    ],
+    "key": "a84or",
+    "text": "Once alpha becomes a lifecycle rather than a discovery, the question changes completely. It is no longer how do I find a better signal. It is how do I build a system that handles all five stages continuously, without waiting for me to notice something has shifted. That system starts with one fundamental unit.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "2u6v3",
+    "text": "The loop.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 2,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "5hk03",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 28,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "7csuv",
+    "text": "Chapter 2: The Research Loop",
+    "type": "header-two"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 43,
+      "offset": 99,
+      "style": "Bold"
+     }
+    ],
+    "key": "3ubo5",
+    "text": "Loop engineering defines a loop as the smallest complete unit of autonomous intelligent behaviour: goal, action, observation, verify, iterate.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "ap3h7",
+    "text": "Mapped onto quant research, the pattern is exact. The goal is a validated signal that has genuinely earned its place in production. The action is the backtest. The observation is the result. The verify step determines whether that result is real. If the verifier returns FAIL, the loop iterates on a new hypothesis and runs again.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "4h224",
+    "text": "Most research processes build the action and skip the verifier. They run a backtest, observe a result that looks compelling, and treat the observation as the conclusion. This single omission turns a research loop into a system that iterates until something passes its own bar, which it will always eventually do given enough iterations on the same dataset. The result looks like discovered edge. It behaves like noise in production.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 3,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "7ho39",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 62,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "eljed",
+    "text": "The verifier is the entire loop. Everything else is iteration.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "4dafm",
+    "text": "Most practitioners never build the verifier correctly. Here is what one actually looks like. A correctly built verifier enforces four structural properties. Not guidelines, not best practices, structural requirements enforced in code.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 22,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "e7ok3",
+    "text": "Out of sample lockbox. The test window is sealed before the first iteration begins. The loop trains on the training set and never accesses the test window to improve its score. Enforced at construction time in code, not by convention. A lockbox enforced by convention breaks under the pressure of a result that almost clears the bar. A lockbox enforced architecturally cannot be opened regardless of how many iterations run.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 39,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "4uisq",
+    "text": "Deflated Sharpe Ratio as the exit gate. Raw Sharpe does not account for the number of trials run, return skewness, or kurtosis. A strategy clearing a raw Sharpe threshold after many iterations on the same dataset is a very different statistical result from one clearing it after a single trial. The Deflated Sharpe Ratio adjusts for all three simultaneously.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 12,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "4j75u",
+    "text": "The formula:",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 88,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "9d6v9",
+    "text": "DSR = Φ [ (SR_obs − SR_max) × √(T − 1) / √(1 − γ₃ × SR_obs + ((γ₄ − 1) / 4) × SR_obs²) ]",
+    "type": "blockquote"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "2lrs5",
+    "text": "SR_obs is the observed Sharpe ratio on the in-sample window. SR_max is the expected maximum Sharpe under the null of no skill, given the number of trials the loop has run. SR_max rises with every additional iteration, and this is the property that makes it work: the more the loop has searched, the harder the bar becomes. Run enough trials on the same dataset and at least one will produce a high Sharpe from pure luck alone. The expected value of that maximum grows with every iteration, and SR_max adjusts the hurdle upward automatically to account for it. T is the number of return observations. γ₃ is return skewness and γ₄ is return kurtosis. The denominator penalises strategies with negative skew and fat tails. A strategy with the same raw Sharpe as another but worse tail behaviour carries a lower DSR and a harder bar to clear. The loop exits on DSR, not on the number that feels good.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 24,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "578ig",
+    "text": "Walk forward validation. Across multiple non overlapping windows, not a single in sample and out of sample split. One passing window is a data point. Three consecutive passing windows across distinct market conditions are a pattern the loop can exit on with confidence. Three is a deliberate design floor: enough to distinguish genuine cross-regime consistency from a single fortunate window, not so many that valid signals face unnecessary delay reaching production. The validation structure is defined at construction, not chosen after results are seen.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 27,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "h61a",
+    "text": "Multiple testing correction. Every iteration costs statistical significance in a precise and calculable way. The verifier tightens its required DSR threshold cumulatively with each trial using a sequential Holm-Bonferroni correction. This controls the family-wise error rate across all trials: as the number of iterations grows, the probability of accepting a false positive by pure chance grows with it, and the correction adjusts the threshold upward automatically to keep that probability bounded. The more the loop has searched, the harder the exit condition becomes. A system that makes its own bar easier to clear the longer it searches is not a verifier. It is a selection mechanism for the most convincing false positives.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "81f8j",
+    "text": "Here is what the core of that verifier looks like:",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 4,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "crlco",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 8,
+      "offset": 25,
+      "style": "Italic"
+     },
+     {
+      "length": 10,
+      "offset": 102,
+      "style": "Italic"
+     },
+     {
+      "length": 8,
+      "offset": 25,
+      "style": "Bold"
+     },
+     {
+      "length": 10,
+      "offset": 102,
+      "style": "Bold"
+     }
+    ],
+    "key": "1djdm",
+    "text": "The lockbox is sealed in __init__ before anything runs. The DSR threshold tightens with every call to _threshold. The loop cannot game either gate because both are enforced structurally, not by agreement.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "274fp",
+    "text": "One loop built correctly is already more rigorous than most production quant systems. But a correctly built loop is still a single node operating in isolation. It has no visibility into what risk is already on the book, whether another loop just validated the same factor exposure, or whether the regime it was calibrated to still exists in the current market. To coordinate across all of that, the loop needs to be connected into something larger.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "5uhdn",
+    "text": "It needs a graph.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 5,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "c6vt6",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 27,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "8pilv",
+    "text": "Chapter 3: The Signal Graph",
+    "type": "header-two"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "9bt7d",
+    "text": "Graph engineering defines a graph as a set of nodes connected by directional edges with defined access rules. The topology is not cosmetic. The structure of the graph determines which failure modes are architecturally possible, and the alpha engine's graph is designed so that an entire class of errors becomes impossible by construction, not by policy.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "22n7g",
+    "text": "This is not theory. This is the actual structure that makes production trading systems reliable.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "3iduf",
+    "text": "In the alpha engine, each node is a loop with exactly one job.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 14,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "4hlrn",
+    "text": "Research Node: Runs the research loop. Writes candidate signals to the shared registry. Reads monitoring flags as priority inputs. Has no visibility into what is currently deployed or at what size.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 10,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "btb1",
+    "text": "Risk Node: Reads candidates and validates them for factor orthogonality against the live book and existing approved signals. Writes APPROVED or REJECTED with a reason code. Holds hard veto power. Not advisory, not a flag for review, a hard architectural stop. A signal that fails the risk gate does not advance regardless of standalone performance.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 12,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "3kcd3",
+    "text": "Sizing Node: Reads only APPROVED signals. Calibrates position size against estimation error and the portfolio's current risk budget. Writes SIZED signals to the registry. One job only.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 15,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "d9qg",
+    "text": "Execution Node: Reads only SIZED signals and deploys them. Has no access to candidates, rejections, or the research layer. It receives what the graph has fully vetted and executes it.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 16,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "fk6gl",
+    "text": "Monitoring Node: Reads all registry states simultaneously. The only node with full read access across every layer. Its output flows in one direction only, FLAG records back to the research input queue.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 6,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "563io",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 63,
+      "offset": 52,
+      "style": "Bold"
+     }
+    ],
+    "key": "32ib8",
+    "text": "The rule that gives the graph its value is precise: Research to Risk to Sizing to Execution is the only valid path. No shortcuts, no bypass, no direct line from research to execution under any circumstance. Enforced at the edge level in code. The reason is topological. The failure modes available to a system are a function of its graph structure, not its intentions. The correct graph makes an entire class of errors architecturally impossible, not guarded against by convention.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "c8kb8",
+    "text": "The shared registry enforces this through role based access per node:",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 7,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "2p9d",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "a971q",
+    "text": "Access is defined once at construction and cannot be overridden at runtime. The execution node reading CANDIDATE returns nothing, not because of a rule someone agreed to follow, but because the candidate status is not in its read permissions. The graph enforces the architecture at the data level.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 37,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "amgp7",
+    "text": "Factor orthogonality at the risk node prevents two differently constructed signals from carrying the same underlying risk. The risk node runs a cross sectional check of the candidate's return profile against all currently approved signals and known systematic risk factors. Any candidate loading significantly on the same factor as an existing approved signal is rejected regardless of standalone performance. Adding a second signal that loads on the same primary factor does not diversify the book. It concentrates the book while appearing to diversify it. The risk node enforces genuine orthogonality structurally, not by judgment.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 8,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "34k5j",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "7g7su",
+    "text": "The layer that sits above this graph, where independent signals from multiple strategies are weighted, allocated, and combined into one coherent portfolio, is something I covered in full in the previous piece. If this architecture resonates, that one is the natural next read.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "7ndtd",
+    "text": "With the graph drawn, the architecture is complete. Research generates, risk gates, sizing calibrates, execution deploys, and nothing crosses a node boundary without permission enforced in code. What the graph does not yet have is a continuous intelligence layer watching whether any of its nodes are operating on assumptions that are still valid. A risk node calibrated to a market environment that has since shifted. An execution node running a signal whose edge has evolved while the rest of the graph continues as though nothing has changed.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "e6jdp",
+    "text": "That is what the monitoring layer is built for.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 9,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "5kk86",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 31,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "fo1en",
+    "text": "Chapter 4: The Monitoring Layer",
+    "type": "header-two"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "6gt0f",
+    "text": "The monitoring node is the intelligence layer of the entire graph. It is the only node with full read access across every other node's state simultaneously, and it runs its own continuous loop watching three dimensions across every deployed signal.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "f6kpa",
+    "text": "When any dimension flags, the monitoring node writes to one place only: the research node's input queue. The graph begins building the replacement before the problem surfaces anywhere a human would routinely look.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 13,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "c1kgv",
+    "text": "Signal Decay. Rolling Sharpe over a statistically meaningful backward window as the primary signal. The critical design choice is temporal persistence as the flagging criterion. Not a single difficult period, but a sustained directional deterioration across multiple consecutive windows. Genuine decay is directional and consistent. Natural variance oscillates. The monitor is built to distinguish between the two precisely, so it flags at the right moment rather than creating noise that desensitises the research node to real signals.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 18,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "f1kbl",
+    "text": "Regime Divergence. A two state Hidden Markov Model trained on the volatility environment at the exact time of signal validation continuously estimates the current regime probability using the HMM forward algorithm, updating with each new volatility observation as it arrives. When the current regime has diverged from the training regime for a sustained period, the signal is flagged. A secondary check tracks the rolling correlation between signal returns and a broad volatility measure. A signal that was uncorrelated with market volatility at validation and has since developed meaningful correlation has changed its character. That shift is a regime flag independent of what the rolling Sharpe is still showing. The two checks together catch different types of regime shift that neither catches reliably alone.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 18,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "boh4t",
+    "text": "Capacity Pressure. Position size as a fraction of average daily volume, watched continuously. As that fraction grows toward territory where execution begins influencing the prices being traded, the loop flags it. Spread widening in the signal's instruments is the secondary signal. If execution costs have risen meaningfully from the baseline recorded at deployment, the edge verified at the original cost structure needs revalidation at the current one. A crowding proxy adds the third dimension: rolling correlation of the signal's daily returns against a known crowded factor basket. An independently constructed signal that has begun trading like a crowded strategy carries concentration risk regardless of how it was originally built.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "cqae7",
+    "text": "Here is what one monitoring check looks like in practice:",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 10,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "d6jd1",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "4papn",
+    "text": "The check does not fire on a single difficult stretch. It fires when performance has moved directionally and consistently below the validated baseline across multiple consecutive windows. The same temporal persistence logic governs the regime and capacity checks. The monitor signals at the right moment, not the first sign of variance.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 11,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "aroh3",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "9eg8m",
+    "text": "When any flag fires, the response runs immediately across all relevant nodes in sequence. Monitoring writes a FLAG record to the registry. Research queues a replacement hypothesis as the next priority. Execution reduces the flagged signal's allocation to a conservative level while the replacement is being built. Risk recalibrates portfolio level calculations to reflect the change. Every node responds in its own lane, in the correct order, with no human decision required at the centre of it.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "3rq93",
+    "text": "The monitoring layer means the graph is always a step ahead. When the environment around a signal shifts, as it always does eventually, the system is already responding. The engine generates, validates, deploys, and monitors continuously.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "aharq",
+    "text": "That is the complete build. That is the alpha engine.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [
+     {
+      "key": 12,
+      "length": 1,
+      "offset": 0
+     }
+    ],
+    "inlineStyleRanges": [],
+    "key": "78lh5",
+    "text": " ",
+    "type": "atomic"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 11,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "7mbr",
+    "text": "The Summary",
+    "type": "header-two"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "5l8o5",
+    "text": "Here is the full system end to end.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 13,
+      "offset": 4,
+      "style": "Bold"
+     }
+    ],
+    "key": "3vb5c",
+    "text": "The research loop ensures every signal entering production has genuinely earned its place. The out of sample lockbox is sealed architecturally before the first iteration. The Deflated Sharpe Ratio accounts for the number of trials, return skewness, and kurtosis simultaneously. Walk forward validation requires consistent performance across multiple distinct windows. A sequential multiple testing correction tightens the exit condition with every iteration the loop runs. A signal clearing all four gates has been processed through every layer the architecture defines. Not by discipline. By the code.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 12,
+      "offset": 4,
+      "style": "Bold"
+     }
+    ],
+    "key": "e6ijo",
+    "text": "The signal graph ensures every node operates in exactly its own lane. Research generates and writes candidates. Risk reads and gates on factor orthogonality against the live book. Sizing calibrates position size against the portfolio's risk budget. Execution reads only what has been fully approved and sized. Monitoring reads everything and writes back to research the moment any dimension needs attention. The path from research to execution passes through every layer designed to protect the integrity of the whole. Nothing crosses a node boundary without explicit permission enforced in code.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 16,
+      "offset": 4,
+      "style": "Bold"
+     }
+    ],
+    "key": "91voa",
+    "text": "The monitoring layer closes the cycle. Rolling Sharpe with temporal persistence for the decay signal. A two state Hidden Markov Model using the HMM forward algorithm for regime divergence, with a secondary correlation check that catches what the model alone can miss. ADV fraction, spread widening, and crowding proxy correlation for capacity pressure. When any dimension flags, research gets a priority input, execution reduces allocation, and risk recalibrates, before the problem appears anywhere a human would routinely look.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "cj9j9",
+    "text": "The five stages every alpha signal goes through are no longer a sequence that ends at deployment and waits for human attention to manage what comes next.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [
+     {
+      "length": 119,
+      "offset": 0,
+      "style": "Bold"
+     }
+    ],
+    "key": "9f19r",
+    "text": "Discovery feeds validation. Validation feeds deployment. Deployment feeds monitoring. Monitoring feeds discovery again.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "3jb5b",
+    "text": "The engine is always running, always watching, always a step ahead of what a static system would catch too late.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "2g84k",
+    "text": "The signal you find matters. The infrastructure you build to manage it across its full lifetime is what determines how long it holds up.",
+    "type": "unstyled"
+   },
+   {
+    "data": {},
+    "entityRanges": [],
+    "inlineStyleRanges": [],
+    "key": "c6ojm",
+    "text": "One question before you close this: the last signal your research loop validated, when did it clear data it has never seen?",
+    "type": "unstyled"
+   }
+  ],
+  "entityMap": [
+   {
+    "key": "12",
+    "value": {
+     "data": {
+      "entityKey": "778ed050-baa4-4e22-866b-13a231873366"
+     },
+     "mutability": "Immutable",
+     "type": "DIVIDER"
+    }
+   },
+   {
+    "key": "8",
+    "value": {
+     "data": {
+      "entityKey": "aebd1685-f24c-4d42-8f5f-c28b6870fb84",
+      "tweetId": "2084665022836560058"
+     },
+     "mutability": "Immutable",
+     "type": "TWEET"
+    }
+   },
+   {
+    "key": "4",
+    "value": {
+     "data": {
+      "entityKey": "38b1e48b-cc1c-4839-8779-1f8b333bdeb0",
+      "markdown": "```python\nfrom scipy.stats import norm\n\nclass ResearchLoop:\n    def __init__(self, data, oos_fraction, max_trials):\n        split = int(len(data) * (1 - oos_fraction))\n        self.train = data[:split]\n        self.oos = data[split:]  \n        self.trials = 0\n        self.max_trials = max_trials\n\n    def _dsr(self, sr, skew, kurt):\n        self.trials += 1  \n        sr_star = self._expected_max_sr()  \n        correction = (1 - skew * sr + ((kurt - 1) / 4) * sr ** 2) ** 0.5\n        return norm.cdf((sr - sr_star) * (len(self.train) - 1) ** 0.5 / correction)\n\n    def _threshold(self, alpha):\n        return 1 - (alpha / (self.trials + 1))\n```"
+     },
+     "mutability": "Mutable",
+     "type": "MARKDOWN"
+    }
+   },
+   {
+    "key": "11",
+    "value": {
+     "data": {
+      "caption": "One bad window is variance. Five consecutive bad windows is a signal.",
+      "entityKey": "785cca7c-f32d-4029-beb6-37e8f15249da",
+      "mediaItems": [
+       {
+        "localMediaId": "10",
+        "mediaCategory": "DraftTweetImage",
+        "mediaId": "2095751971672412160"
+       }
+      ]
+     },
+     "mutability": "Immutable",
+     "type": "MEDIA"
+    }
+   },
+   {
+    "key": "9",
+    "value": {
+     "data": {
+      "entityKey": "e77d9cec-ae68-4d1f-aba3-ca4890c976c9"
+     },
+     "mutability": "Immutable",
+     "type": "DIVIDER"
+    }
+   },
+   {
+    "key": "5",
+    "value": {
+     "data": {
+      "entityKey": "1673e4b8-7303-426d-ac06-ebd423ad793e"
+     },
+     "mutability": "Immutable",
+     "type": "DIVIDER"
+    }
+   },
+   {
+    "key": "10",
+    "value": {
+     "data": {
+      "entityKey": "b9331925-c911-403e-8041-468b45f860b4",
+      "markdown": "```python\ndef check_decay(self, signal_id, live_returns):\n    baseline_sr = self.baselines[signal_id]['in_sample_sharpe']\n\n    periods_below = sum(\n        1 for window in self._rolling_windows(live_returns)\n        if self._sharpe(window) < baseline_sr * self.decay_threshold\n        # decay_threshold: fraction of baseline SR below which a window is flagged (e.g. 0.5)\n    )\n    # sustained_periods: consecutive flagged windows required to confirm decay (e.g. 3)\n    # Fires on sustained deterioration across consecutive periods, not a single bad stretch\n    return periods_below >= self.sustained_periods\n```"
+     },
+     "mutability": "Mutable",
+     "type": "MARKDOWN"
+    }
+   },
+   {
+    "key": "6",
+    "value": {
+     "data": {
+      "caption": "Research to Risk to Sizing to Execution. Every time. No exceptions.",
+      "entityKey": "7fd58f3e-805d-4ef0-8002-f12d0efb53d2",
+      "mediaItems": [
+       {
+        "localMediaId": "8",
+        "mediaCategory": "DraftTweetImage",
+        "mediaId": "2095752100894662656"
+       }
+      ]
+     },
+     "mutability": "Immutable",
+     "type": "MEDIA"
+    }
+   },
+   {
+    "key": "1",
+    "value": {
+     "data": {
+      "caption": "Three forces. Three timescales. All invisible in a backtest.",
+      "entityKey": "ecf7c125-d8ed-4926-9b8d-10ae591a45d6",
+      "mediaItems": [
+       {
+        "localMediaId": "2",
+        "mediaCategory": "DraftTweetImage",
+        "mediaId": "2095751688514834433"
+       }
+      ]
+     },
+     "mutability": "Immutable",
+     "type": "MEDIA"
+    }
+   },
+   {
+    "key": "0",
+    "value": {
+     "data": {
+      "entityKey": "a77ae9bb-eec5-4850-8821-be2cf936f6e0"
+     },
+     "mutability": "Immutable",
+     "type": "DIVIDER"
+    }
+   },
+   {
+    "key": "2",
+    "value": {
+     "data": {
+      "entityKey": "5a407994-cae6-4a90-a04a-fa7c4d673f19"
+     },
+     "mutability": "Immutable",
+     "type": "DIVIDER"
+    }
+   },
+   {
+    "key": "7",
+    "value": {
+     "data": {
+      "entityKey": "f553b373-3ba2-4622-848a-db3e84bd01cf",
+      "markdown": "```python\nWRITE_PERMISSIONS = {\n    'research':   ['CANDIDATE'],\n    'risk':       ['APPROVED', 'REJECTED'],\n    'sizing':     ['SIZED'],\n    'execution':  ['DEPLOYED'],\n    'monitoring': ['FLAGGED'],\n}\n\nREAD_PERMISSIONS = {\n    'research':   ['CANDIDATE', 'APPROVED', 'FLAGGED'],\n    'risk':       ['CANDIDATE', 'APPROVED'],\n    'sizing':     ['APPROVED'],\n    'execution':  ['SIZED'],       \n    'monitoring': ['ALL'],        \n}\n```"
+     },
+     "mutability": "Mutable",
+     "type": "MARKDOWN"
+    }
+   },
+   {
+    "key": "3",
+    "value": {
+     "data": {
+      "caption": "The verifier is what makes the loop a loop.",
+      "entityKey": "9ec6240d-a1a1-4f84-a953-b41baed93952",
+      "mediaItems": [
+       {
+        "localMediaId": "6",
+        "mediaCategory": "DraftTweetImage",
+        "mediaId": "2095751809302462464"
+       }
+      ]
+     },
+     "mutability": "Immutable",
+     "type": "MEDIA"
+    }
+   }
+  ]
+ },
+ "media_entities": [
+  {
+   "id": "QXBpTWVkaWE6DAAFCgABHRWbDpNaEAEKAAIcHVConJqwAAAA",
+   "media_id": "2095751688514834433",
+   "media_info": {
+    "__typename": "ApiImage",
+    "alt_text": "Crowding builds slowly and compounds — each additional participant compressing the edge a little further, the effect accelerating as the signal becomes more widely held. Regime change is discrete and sudden — one environment ends and another begins, and a signal calibrated to the first carries assumptions that no longer hold in the second. Capacity pressure is gradual and scale-driven — the larger the position relative to available liquidity, the more execution begins consuming the edge it is trying to capture. A system designed to handle only one of these three will eventually be destroyed by the other two.",
+    "color_info": {
+     "palette": [
+      {
+       "percentage": 92.3,
+       "rgb": {
+        "blue": 0,
+        "green": 0,
+        "red": 0
+       }
+      },
+      {
+       "percentage": 2.08,
+       "rgb": {
+        "blue": 15,
+        "green": 14,
+        "red": 94
+       }
+      },
+      {
+       "percentage": 1.84,
+       "rgb": {
+        "blue": 21,
+        "green": 54,
+        "red": 20
+       }
+      },
+      {
+       "percentage": 1.35,
+       "rgb": {
+        "blue": 3,
+        "green": 58,
+        "red": 77
+       }
+      },
+      {
+       "percentage": 0.36,
+       "rgb": {
+        "blue": 74,
+        "green": 211,
+        "red": 71
+       }
+      }
+     ]
+    },
+    "original_img_height": 675,
+    "original_img_url": "https://pbs.twimg.com/media/HRWbDpNaEAETsQw.jpg",
+    "original_img_width": 1200
+   },
+   "media_key": "3_2095751688514834433"
+  },
+  {
+   "id": "QXBpTWVkaWE6DAAFCgABHRWbKrLbAAAKAAIcHVConJqwAAAA",
+   "media_id": "2095751809302462464",
+   "media_info": {
+    "__typename": "ApiImage",
+    "alt_text": "Without a verifier, the system cycles through goal, action, and observation indefinitely — iterating without ever confirming whether the result it is observing is real. The verifier changes the architecture. A result that fails goes back through the loop. A result that passes exits to production. The difference between these two diagrams is the difference between a research process and a research engine.",
+    "color_info": {
+     "palette": [
+      {
+       "percentage": 88.62,
+       "rgb": {
+        "blue": 0,
+        "green": 0,
+        "red": 0
+       }
+      },
+      {
+       "percentage": 2.59,
+       "rgb": {
+        "blue": 183,
+        "green": 169,
+        "red": 144
+       }
+      },
+      {
+       "percentage": 2.33,
+       "rgb": {
+        "blue": 128,
+        "green": 251,
+        "red": 126
+       }
+      },
+      {
+       "percentage": 1.64,
+       "rgb": {
+        "blue": 165,
+        "green": 169,
+        "red": 249
+       }
+      },
+      {
+       "percentage": 0.94,
+       "rgb": {
+        "blue": 254,
+        "green": 210,
+        "red": 136
+       }
+      }
+     ]
+    },
+    "original_img_height": 498,
+    "original_img_url": "https://pbs.twimg.com/media/HRWbKrLbAAAv-ev.jpg",
+    "original_img_width": 1200
+   },
+   "media_key": "3_2095751809302462464"
+  },
+  {
+   "id": "QXBpTWVkaWE6DAAFCgABHRWbbpca4AAKAAIcHVConJqwAAAA",
+   "media_id": "2095752100894662656",
+   "media_info": {
+    "__typename": "ApiImage",
+    "alt_text": "The dashed red line is not just wrong — it is the specific failure mode the graph is designed to make architecturally impossible. A direct path from Research to Execution bypasses the risk gate, the orthogonality check, the sizing calibration, and every layer built to protect the integrity of what gets deployed. The graph enforces the valid path at the data level. The shortcut does not fail with an error. It simply does not exist.",
+    "color_info": {
+     "palette": [
+      {
+       "percentage": 82.37,
+       "rgb": {
+        "blue": 0,
+        "green": 0,
+        "red": 0
+       }
+      },
+      {
+       "percentage": 8.97,
+       "rgb": {
+        "blue": 238,
+        "green": 198,
+        "red": 127
+       }
+      },
+      {
+       "percentage": 3.19,
+       "rgb": {
+        "blue": 116,
+        "green": 116,
+        "red": 116
+       }
+      },
+      {
+       "percentage": 1.98,
+       "rgb": {
+        "blue": 20,
+        "green": 22,
+        "red": 74
+       }
+      },
+      {
+       "percentage": 0.99,
+       "rgb": {
+        "blue": 34,
+        "green": 99,
+        "red": 32
+       }
+      }
+     ]
+    },
+    "original_img_height": 351,
+    "original_img_url": "https://pbs.twimg.com/media/HRWbbpca4AAu6Th.jpg",
+    "original_img_width": 1200
+   },
+   "media_key": "3_2095752100894662656"
+  },
+  {
+   "id": "QXBpTWVkaWE6DAAFCgABHRWbUIDb0AAKAAIcHVConJqwAAAA",
+   "media_id": "2095751971672412160",
+   "media_info": {
+    "__typename": "ApiImage",
+    "alt_text": "The monitoring layer is not built to react to noise. A single dip below the baseline threshold means nothing — the rolling Sharpe recovers and the system continues. What the monitor is watching for is directional, consistent deterioration across multiple consecutive windows. When the count of flagged windows reaches sustained_periods, the flag fires. Not before. The distinction between these two patterns is what separates a system that cries wolf from one that signals at the right moment.",
+    "color_info": {
+     "palette": [
+      {
+       "percentage": 92.51,
+       "rgb": {
+        "blue": 0,
+        "green": 0,
+        "red": 0
+       }
+      },
+      {
+       "percentage": 2.32,
+       "rgb": {
+        "blue": 147,
+        "green": 147,
+        "red": 147
+       }
+      },
+      {
+       "percentage": 1.68,
+       "rgb": {
+        "blue": 12,
+        "green": 48,
+        "red": 14
+       }
+      },
+      {
+       "percentage": 0.87,
+       "rgb": {
+        "blue": 2,
+        "green": 2,
+        "red": 47
+       }
+      },
+      {
+       "percentage": 0.58,
+       "rgb": {
+        "blue": 17,
+        "green": 77,
+        "red": 25
+       }
+      }
+     ]
+    },
+    "original_img_height": 548,
+    "original_img_url": "https://pbs.twimg.com/media/HRWbUIDb0AAnI6x.jpg",
+    "original_img_width": 1199
+   },
+   "media_key": "3_2095751971672412160"
+  }
+ ]
+}

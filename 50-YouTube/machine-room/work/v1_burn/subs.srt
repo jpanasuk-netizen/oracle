@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:03,640
+On a Friday morning in late March 2021, one man woke up
+
+2
+00:00:03,640 --> 00:00:07,413
+as one of the richest private investors on Earth — and by
+
+3
+00:00:07,413 --> 00:00:11,914
+Friday night, he had lost more money, faster, than any single person
+
+4
+00:00:11,914 --> 00:00:15,620
+in recorded history. Not over a decade. Not over a year.
+
+5
+00:00:15,620 --> 00:00:21,246
+Over roughly thirty-six hours, roughly twenty billion dollars simply ceased to exist.
+
+6
+00:00:21,246 --> 00:00:25,284
+To put that in perspective: it is the entire annual budget of
+
+7
+00:00:25,284 --> 00:00:30,115
+NASA, erased before the weekend was over. And for years afterward, nobody
+
+8
+00:00:30,115 --> 00:00:33,623
+went to jail. This is the story of Bill Hwang and the
+
+9
+00:00:33,623 --> 00:00:37,859
+Archegos family office — how the fortune was built, how it died,
+
+10
+00:00:37,859 --> 00:00:42,360
+and why the people who fed the machine walked away almost untouched.
+
+11
+00:00:42,710 --> 00:00:46,597
+But to understand the fall, you first have to understand how a
+
+12
+00:00:46,597 --> 00:00:50,546
+fortune that big even existed — because by every normal rule of
+
+13
+00:00:50,546 --> 00:00:54,747
+finance, it shouldn't have. Bill Hwang was not a hedge fund manager
+
+14
+00:00:54,747 --> 00:00:58,696
+in any way you'd recognize. He didn't run other people's money.
+
+15
+00:00:58,696 --> 00:01:02,959
+He didn't have investors. Archegos was a "family office" — a private
+
+16
+00:01:02,959 --> 00:01:06,846
+firm that manages one man's own wealth, in this case a fortune
+
+17
+00:01:06,846 --> 00:01:10,607
+built over nearly a decade of extraordinary trading returns.
+
+18
+00:01:10,607 --> 00:01:15,497
+Hwang was a Korean-born immigrant, a former employee of the legendary investor
+
+19
+00:01:15,497 --> 00:01:20,513
+Julian Robertson at Tiger Management, and a devout Christian who opened meetings
+
+20
+00:01:20,513 --> 00:01:24,901
+with prayer and gave millions to charity. And between roughly 2013 and
+
+21
+00:01:24,901 --> 00:01:29,227
+2021, he turned a few hundred million dollars into something north of
+
+22
+00:01:29,227 --> 00:01:33,740
+ten billion — quietly, off the books, and almost completely invisible to
+
+23
+00:01:33,740 --> 00:01:34,430
+regulators.
+
+24
+00:01:34,780 --> 00:01:38,344
+How? Not with luck. With leverage — and with a trick that
+
+25
+00:01:38,344 --> 00:01:42,534
+let him own enormous amounts of stock without ever appearing to own
+
+26
+00:01:42,534 --> 00:01:47,787
+it. Instead of buying shares outright, Archegos used instruments called total return
+
+27
+00:01:47,787 --> 00:01:51,789
+swaps. In a swap, a bank — Goldman Sachs, Morgan Stanley, Credit
+
+28
+00:01:51,789 --> 00:01:56,166
+Suisse, Nomura, and others — holds the stock on Archegos's behalf, and
+
+29
+00:01:56,166 --> 00:01:59,981
+Archegos simply receives the profits and pays for the losses.
+
+30
+00:01:59,981 --> 00:02:02,982
+The stock shows up on the bank's books, not his.
+
+31
+00:02:02,982 --> 00:02:07,422
+So from the outside, Bill Hwang looked like a modest religious investor
+
+32
+00:02:07,422 --> 00:02:12,362
+running a mid-sized fund. From the inside, he had built concentrated, explosive
+
+33
+00:02:12,362 --> 00:02:17,302
+positions in companies like ViacomCBS and Discovery — in some cases controlling
+
+34
+00:02:17,302 --> 00:02:21,554
+more of a company's shares than anyone realized. And here's the part
+
+35
+00:02:21,554 --> 00:02:25,619
+that should stop you: the same handful of banks were each lending
+
+36
+00:02:25,619 --> 00:02:29,621
+him money against the same positions, and none of them could see
+
+37
+00:02:29,621 --> 00:02:32,748
+the full picture. Each bank knew its own exposure.
+
+38
+00:02:32,748 --> 00:02:36,750
+None of them knew that four of their competitors were making the
+
+39
+00:02:36,750 --> 00:02:40,939
+exact same bet with the exact same man. Everyone thought the margin
+
+40
+00:02:40,939 --> 00:02:45,004
+they required was safe — because everyone was blind to the total.
+
+41
+00:02:45,354 --> 00:02:49,545
+Now, leverage is a promise about the future. A swap position worth
+
+42
+00:02:49,545 --> 00:02:53,736
+ten billion might be controlled with one billion of actual money —
+
+43
+00:02:53,736 --> 00:02:57,800
+a ten-to-one bet. As long as the stocks go up, everyone's happy.
+
+44
+00:02:57,800 --> 00:03:01,865
+But if the stocks fall even slightly, the banks demand more cash
+
+45
+00:03:01,865 --> 00:03:05,738
+to cover the gap. That's called a margin call, and the entire
+
+46
+00:03:05,738 --> 00:03:10,628
+modern financial system depends on a single assumption: when that call comes,
+
+47
+00:03:10,628 --> 00:03:13,866
+the client can pay it, or at least can be forced to
+
+48
+00:03:13,866 --> 00:03:14,946
+sell to cover it.
+
+49
+00:03:15,296 --> 00:03:20,585
+On Monday, March 22nd, 2021, ViacomCBS — one of Archegos's largest positions
+
+50
+00:03:20,585 --> 00:03:24,899
+— announced a plan to sell three billion dollars of new stock.
+
+51
+00:03:24,899 --> 00:03:29,423
+The offering priced on Wednesday. Then, for the first time in the
+
+52
+00:03:29,423 --> 00:03:33,737
+entire run, Viacom stock started to fall. And it kept falling.
+
+53
+00:03:33,737 --> 00:03:38,469
+Every point it dropped, Bill Hwang's entire empire dropped with it —
+
+54
+00:03:38,469 --> 00:03:43,201
+multiplied by leverage. The stock that had powered his fortune for a
+
+55
+00:03:43,201 --> 00:03:46,472
+year was now the weight dragging it underwater.
+
+56
+00:03:46,822 --> 00:03:51,114
+By Thursday, March 25th, his brokers were quietly asking for more cash.
+
+57
+00:03:51,114 --> 00:03:54,137
+And here is the phone call that sealed everything.
+
+58
+00:03:54,137 --> 00:03:57,643
+That evening, the major banks held a meeting — the kind of
+
+59
+00:03:57,643 --> 00:04:03,386
+behind-closed-doors negotiation that almost never becomes public. Their plan was orderly: agree
+
+60
+00:04:03,386 --> 00:04:06,893
+to a standstill, give Hwang a day or two to sell positions
+
+61
+00:04:06,893 --> 00:04:12,213
+gradually, let everyone exit without torching the market. Morgan Stanley, Goldman Sachs,
+
+62
+00:04:12,213 --> 00:04:16,686
+and others agreed — then immediately broke the agreement and began dumping
+
+63
+00:04:16,686 --> 00:04:21,462
+their Archegos collateral into the market that same night, through block trades
+
+64
+00:04:21,462 --> 00:04:26,177
+so massive that entire companies' shares changed hands in single transactions.
+
+65
+00:04:26,177 --> 00:04:30,530
+Goldman sold billions first and lost almost nothing. The banks that kept
+
+66
+00:04:30,530 --> 00:04:33,190
+their word were the ones that got destroyed.
+
+67
+00:04:33,540 --> 00:04:37,824
+Friday, March 26th, 2021, was the single worst trading day in human
+
+68
+00:04:37,824 --> 00:04:42,236
+history for one individual. When it became clear Bill Hwang could not
+
+69
+00:04:42,236 --> 00:04:46,520
+meet the margin calls, his brokers didn't ask anymore — they simply
+
+70
+00:04:46,520 --> 00:04:50,484
+seized everything he had and sold it, all at once, at whatever
+
+71
+00:04:50,484 --> 00:04:55,280
+price the market would take. Roughly twenty billion dollars of his personal
+
+72
+00:04:55,280 --> 00:04:59,308
+wealth — gone in two trading sessions. The block sales that day
+
+73
+00:04:59,308 --> 00:05:03,400
+were so enormous that they were visible in the stock charts like
+
+74
+00:05:03,400 --> 00:05:06,661
+a cliff: Viacom fell nearly thirty percent in days.
+
+75
+00:05:06,661 --> 00:05:10,306
+Discovery, the same. And the losses didn't stop with him.
+
+76
+00:05:10,306 --> 00:05:15,229
+Because the banks had lent against his positions, his private collapse became
+
+77
+00:05:15,229 --> 00:05:16,572
+their public problem.
+
+78
+00:05:16,922 --> 00:05:20,973
+Credit Suisse was the bank that believed him longest — and it
+
+79
+00:05:20,973 --> 00:05:25,623
+paid the ultimate price. When the dust settled, Credit Suisse had lost
+
+80
+00:05:25,623 --> 00:05:29,674
+over five and a half billion dollars, the largest loss from a
+
+81
+00:05:29,674 --> 00:05:34,191
+single client in its 165-year history. Within two years, that loss —
+
+82
+00:05:34,191 --> 00:05:38,840
+combined with earlier scandals — helped push one of the world's oldest
+
+83
+00:05:38,840 --> 00:05:43,223
+and most prestigious banks into the arms of its historic rival: in
+
+84
+00:05:43,223 --> 00:05:48,935
+2023, UBS absorbed Credit Suisse, and a 166-year-old institution effectively ceased to
+
+85
+00:05:48,935 --> 00:05:53,452
+exist. Nomura, Japan's largest brokerage, lost nearly three billion.
+
+86
+00:05:53,452 --> 00:05:58,832
+Mitsubishi lost hundreds of millions more. Even the quick-footed banks took hits.
+
+87
+00:05:58,832 --> 00:06:03,149
+Total bank losses ran to roughly ten billion dollars — the entire
+
+88
+00:06:03,149 --> 00:06:07,466
+wealth of the client, vaporized, plus another ten billion on top.
+
+89
+00:06:07,816 --> 00:06:11,675
+And then came the question everyone asked: who goes to jail for
+
+90
+00:06:11,675 --> 00:06:14,248
+losing twenty billion dollars in two days?
+
+91
+00:06:14,598 --> 00:06:17,478
+The answer, for a very long time, was nobody.
+
+92
+00:06:17,478 --> 00:06:21,190
+No emergency hearings that summer. No handcuffs on camera.
+
+93
+00:06:21,190 --> 00:06:25,350
+The mechanism that made it all possible — total return swaps, the
+
+94
+00:06:25,350 --> 00:06:29,510
+same instruments that keep a fortune invisible — also kept it out
+
+95
+00:06:29,510 --> 00:06:34,950
+of most reporting rules. Family offices like Archegos controlled hundreds of billions
+
+96
+00:06:34,950 --> 00:06:39,558
+of dollars across the industry while sitting in a regulatory blind spot.
+
+97
+00:06:39,558 --> 00:06:44,102
+And here's the detail that tells you everything: Bill Hwang had already
+
+98
+00:06:44,102 --> 00:06:48,838
+been through this before. A decade earlier, his previous fund, Tiger Asia,
+
+99
+00:06:48,838 --> 00:06:53,510
+had been sanctioned and ultimately banned from trading in Hong Kong after
+
+100
+00:06:53,510 --> 00:06:57,094
+pleading guilty in the United States to insider trading.
+
+101
+00:06:57,094 --> 00:07:01,638
+That was public information. The banks knew. And knowing, they lined up
+
+102
+00:07:01,638 --> 00:07:05,222
+anyway to hand him more leverage — because the fees on a
+
+103
+00:07:05,222 --> 00:07:08,742
+client that big were simply too good to walk away from.
+
+104
+00:07:09,092 --> 00:07:13,376
+Justice did eventually arrive — slowly, and only for the man at
+
+105
+00:07:13,376 --> 00:07:19,089
+the center. In April 2022, federal prosecutors charged Bill Hwang with racketeering,
+
+106
+00:07:19,089 --> 00:07:24,530
+securities fraud, wire fraud, and market manipulation. In 2024, he was convicted
+
+107
+00:07:24,530 --> 00:07:29,630
+on multiple counts; he was ultimately sentenced to years in federal prison.
+
+108
+00:07:29,630 --> 00:07:34,186
+But not a single bank executive who approved the loans, ignored the
+
+109
+00:07:34,186 --> 00:07:38,879
+red flags, and broke the standstill agreement faced criminal charges.
+
+110
+00:07:38,879 --> 00:07:43,979
+Not one. The institutions ate the losses, their shareholders paid the bill,
+
+111
+00:07:43,979 --> 00:07:48,740
+and in Credit Suisse's case, tens of thousands of employees lost their
+
+112
+00:07:48,740 --> 00:07:49,964
+employer entirely.
+
+113
+00:07:50,314 --> 00:07:55,738
+So what does the machine teach us? Three lessons worth keeping.
+
+114
+00:07:56,088 --> 00:08:00,907
+One: invisibility is the real leverage. Hwang didn't beat the market —
+
+115
+00:08:00,907 --> 00:08:05,658
+he hid from it. Anything that big, that concentrated, and that hidden
+
+116
+00:08:05,658 --> 00:08:09,858
+is one phone call away from ending. In your own finances, the
+
+117
+00:08:09,858 --> 00:08:14,952
+dangerous risks are the ones that compound quietly where no one, including
+
+118
+00:08:14,952 --> 00:08:16,536
+you, can see the total.
+
+119
+00:08:16,886 --> 00:08:21,727
+Two: everyone knew, and everyone did it anyway. The most expensive words
+
+120
+00:08:21,727 --> 00:08:25,896
+in finance are "the fees were too good." Every risk manager at
+
+121
+00:08:25,896 --> 00:08:30,334
+every bank on that call had a piece of information that, combined,
+
+122
+00:08:30,334 --> 00:08:35,714
+would have stopped this. The system didn't fail because information was missing.
+
+123
+00:08:35,714 --> 00:08:39,950
+It failed because nobody was paid to look at the whole picture.
+
+124
+00:08:40,300 --> 00:08:44,277
+Three: the people who get hurt last are the people who were
+
+125
+00:08:44,277 --> 00:08:49,805
+never at the table. Credit Suisse's shareholders, its employees, the pension funds
+
+126
+00:08:49,805 --> 00:08:53,310
+behind them — they paid for a bet they never placed.
+
+127
+00:08:53,310 --> 00:08:58,636
+That's not a historical curiosity. It's the permanent structure of the machine.
+
+128
+00:08:58,986 --> 00:09:03,774
+I'm the Machine Room. We take the numbers behind the world's biggest
+
+129
+00:09:03,774 --> 00:09:07,858
+money stories and we show you the gears. If this one moved
+
+130
+00:09:07,858 --> 00:09:11,943
+for you, subscribe — next week, the story of the fund that
+
+131
+00:09:11,943 --> 00:09:17,153
+shorted the unshortable. Until then: watch the leverage, and never trust a
+
+132
+00:09:17,153 --> 00:09:19,266
+fortune you can't see. Salute.

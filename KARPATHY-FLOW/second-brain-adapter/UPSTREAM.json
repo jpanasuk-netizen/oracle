@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/undefined-ui/second-brain-os",
+  "commit": "347feee87b305b291f7264890e5024db422e3467",
+  "checkout": "C:/Users/jpana/AppData/Local/hermes/third-party/second-brain-os",
+  "integration_mode": "additive-hermes-native",
+  "installed_at": "2026-09-24",
+  "license_file": "UPSTREAM-LICENSE.txt"
+}

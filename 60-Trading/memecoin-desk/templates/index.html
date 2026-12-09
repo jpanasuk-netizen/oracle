@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memecoin Token Desk</title>
+<!-- Cache buster: change this number to force browser to reload -->
+<meta name="version" content="20260922-1815">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #101114; color: #e7e5e4;
+         font: 15px/1.45 ui-sans-serif, system-ui, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
+  .sub { color: #a8a29e; margin: 0 0 18px; }
+  .paper { display: inline-block; border: 1px solid #d6d3d1; color: #e7e5e4;
+           border-radius: 999px; padding: 1px 8px; font-size: 12px; letter-spacing: .04em; }
+  .paper-meme { display: inline-block; border: 1px solid #f0abfc; color: #f0abfc;
+           border-radius: 999px; padding: 1px 8px; font-size: 12px; letter-spacing: .04em;
+           margin-left: 6px; }
+  .status { background: #1c1c1f; border-radius: 12px; padding: 14px 16px; margin: 0 0 22px; }
+  .status b { font-weight: 600; }
+  h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase;
+       color: #a8a29e; margin: 28px 0 10px; }
+  .empty { color: #a8a29e; }
+  article { background: #18181b; border-radius: 12px; padding: 12px 14px; margin: 0 0 8px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .name { font-weight: 600; }
+  .sym { color: #a8a29e; margin-left: 8px; }
+  .pass { color: #86efac; }
+  .watch { color: #fde68a; }
+  .skip { color: #fca5a5; }
+  .meta { color: #a8a29e; font-size: 13px; margin-top: 4px; word-break: break-all; }
+  .stale { opacity: .72; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+          gap: 6px; margin-top: 8px; }
+  .cell { background: #0f0f12; border-radius: 6px; padding: 6px 8px; font-size: 12px; }
+  .cell b { color: #e7e5e4; font-size: 13px; display: block; }
+  .cell.warn { background: #2a1a1a; }
+  .cell.ok { background: #0f1f12; }
+  .rug-hi { color: #fca5a5; font-weight: 600; }
+  .rug-mid { color: #fde68a; }
+  .rug-lo { color: #86efac; }
+  .legend { color: #a8a29e; font-size: 12px; margin: 4px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Memecoin Token desk <span class="paper">PAPER</span><span class="paper-meme">MEMECOIN</span></h1>
+  <p class="sub">hood.fun launches with memecoin-specific gates. The feed can name a coin. It cannot spend.</p>
+  <div class="status">
+    <b>Read-only mode.</b> Source is the hood.fun board via the local Token desk (port 3010).
+    No brokerage account is connected. Capital available to an agent is $0.
+    The size rule, written before any alert, is a maximum loss of $0.
+    The next action would require approval. None is granted. No order is recorded.
+    Close this page to stop. Nothing is signed in.
+  </div>
+  <div class="status" id="status">Reading the board…</div>
+  <p class="legend">
+    Memecoin columns: HOLDERS (count), TOP10 (concentration %), RUG (0–100 risk), CREATOR (tokens launched by same address before), LP (locked status). WATCH = passes holder + creator checks. SKIP = fails any. RUG score combines concentration, holders, creator history, pool depth.
+  </p>
+  <h2>Inside the last hour</h2>
+  <div id="fresh"></div>
+  <h2>Newest on the board</h2>
+  <p class="empty">Shown so you can see the feed. Older than one hour is not eligible for alerts but the memecoin breakdown still applies.</p>
+  <div id="newest"></div>
+</main>
+<script>
+function age(sec) {
+  if (sec == null) return "no time";
+  sec = Math.max(0, sec);
+  if (sec < 90) return sec + "s";
+  if (sec < 3600) return Math.round(sec / 60) + "m";
+  if (sec < 86400) return Math.round(sec / 3600) + "h";
+  return Math.round(sec / 86400) + "d";
+}
+function short(addr) {
+  if (!addr || addr.length < 12) return addr || "";
+  return addr.slice(0, 6) + "…" + addr.slice(-4);
+}
+function escapeHtml(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function rugClass(score) {
+  if (score >= 60) return 'rug-hi';
+  if (score >= 30) return 'rug-mid';
+  return 'rug-lo';
+}
+function top10Class(pct) {
+  if (pct >= 80) return 'warn';
+  if (pct >= 50) return '';
+  return 'ok';
+}
+function holdersClass(count) {
+  if (count < 50) return 'warn';
+  if (count < 200) return '';
+  return 'ok';
+}
+function creatorClass(n) {
+  if (n > 10) return 'warn';
+  if (n > 3) return '';
+  return 'ok';
+}
+function memecoinVerdict(t) {
+  // Memecoin-specific gate: holders > 50 AND top10 < 70 AND creator < 5
+  const h = (t.holders || {}).count || 0;
+  const top10 = (t.holders || {}).top10_pct || 0;
+  const creator = t.creator_history || 0;
+  if (h >= 100 && top10 < 70 && creator < 5 && (t.real_eth || 0) >= 0.5) return 'WATCH';
+  return 'SKIP';
+}
+function card(t, stale) {
+  const el = document.createElement("article");
+  if (stale) el.className = "stale";
+  const row = document.createElement("div");
+  row.className = "row";
+  const left = document.createElement("div");
+  const name = document.createElement("span");
+  name.className = "name";
+  name.textContent = t.name || "(no name)";
+  const sym = document.createElement("span");
+  sym.className = "sym";
+  sym.textContent = t.symbol || "";
+  left.append(name, sym);
+  const verdict = document.createElement("div");
+  // Use memecoin verdict if enrichment ran, otherwise fall back to original gate verdict
+  let stage = (t.gate && t.gate.stage) || "STOP";
+  let verdictLabel = stage;
+  if (!stale && t.holders) {
+    verdictLabel = memecoinVerdict(t);
+    stage = verdictLabel;
+  }
+  verdict.className = stage === "WATCH" ? "watch" : "skip";
+  verdict.textContent = verdictLabel;
+  row.append(left, verdict);
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  const gate = t.gate || {};
+  meta.textContent = [
+    age(t.age_sec),
+    t.verdict + ": " + t.reason,
+    gate.stage || "",
+    (gate.why || []).join("; "),
+    "real " + Number(t.real_eth || 0).toFixed(4) + " ETH",
+    t.graduated ? "graduated" : "on curve",
+    short(t.creator)
+  ].filter(Boolean).join(" · ");
+  el.append(row, meta);
+
+  // Memecoin breakdown grid (only if enrichment ran)
+  if (t.holders || t.rug || typeof t.creator_history === 'number') {
+    const grid = document.createElement("div");
+    grid.className = "grid";
+    const h = t.holders || { count: 0, top10_pct: 0 };
+    const rug = t.rug || { score: 0, reasons: [] };
+    const creator = t.creator_history || 0;
+
+    const holdersCell = document.createElement('div');
+    holdersCell.className = 'cell ' + holdersClass(h.count);
+    holdersCell.innerHTML = `<b>${h.count}</b>holders`;
+
+    const top10Cell = document.createElement('div');
+    top10Cell.className = 'cell ' + top10Class(h.top10_pct);
+    top10Cell.innerHTML = `<b>${h.top10_pct}%</b>top10`;
+
+    const rugCell = document.createElement('div');
+    rugCell.className = 'cell';
+    rugCell.innerHTML = `<b class="${rugClass(rug.score)}">${rug.score}</b>rug risk` +
+      (rug.reasons && rug.reasons.length ? `<br><span style="color:#a8a29e;font-size:11px">${escapeHtml(rug.reasons.join(' · '))}</span>` : '');
+
+    const creatorCell = document.createElement('div');
+    creatorCell.className = 'cell ' + creatorClass(creator);
+    creatorCell.innerHTML = `<b>${creator}</b>creator history`;
+
+    const lpCell = document.createElement('div');
+    lpCell.className = 'cell';
+    lpCell.innerHTML = `<b>?</b>LP locked`;
+
+    grid.append(holdersCell, top10Cell, rugCell, creatorCell, lpCell);
+    el.append(grid);
+  }
+
+  return el;
+}
+function paint(list, node, stale) {
+  node.replaceChildren();
+  if (!list.length) {
+    const p = document.createElement("p");
+    p.className = "empty";
+    p.textContent = stale ? "Board returned no tokens." : "Nothing launched in the last hour.";
+    node.append(p);
+    return;
+  }
+  for (const t of list) node.append(card(t, stale));
+}
+async function load() {
+  const status = document.getElementById("status");
+  try {
+    const res = await fetch("/api/state", {cache: "no-store"});
+    const s = await res.json();
+    const newestAge = s.newest_ts ? age(Date.now()/1000 - s.newest_ts) : "unknown";
+    const when = s.fetched_at ? new Date(s.fetched_at * 1000).toLocaleTimeString() : "—";
+    status.textContent = s.ok
+      ? "Board up · " + s.token_count + " tokens · newest launch " + newestAge + " ago · read " + when
+      : "Board read failed · " + (s.error || "unknown") + " · " + when;
+    paint(s.fresh || [], document.getElementById("fresh"), false);
+    paint(s.newest || [], document.getElementById("newest"), true);
+  } catch (err) {
+    status.textContent = "Desk unreachable.";
+  }
+}
+load();
+setInterval(load, 5000);
+</script>
+</body>
+</html>

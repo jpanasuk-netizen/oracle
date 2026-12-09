@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://api.upload-post.com/api/uploadposts/users",
+    "hdr": "Authorization",
+    "style": 0,
+    "status": 401,
+    "body": "{\"success\":false,\"message\":\"Invalid API key\"}\n"
+  },
+  {
+    "url": "https://api.upload-post.com/api/uploadposts/users",
+    "hdr": "Authorization",
+    "style": 1,
+    "status": 401,
+    "body": "{\"success\":false,\"message\":\"Invalid or expired token\"}\n"
+  },
+  {
+    "url": "https://api.upload-post.com/api/uploadposts/users",
+    "hdr": "X-API-KEY",
+    "style": 2,
+    "status": 401,
+    "body": "{\"success\":false,\"message\":\"Authorization header required\"}\n"
+  },
+  {
+    "url": "https://api.upload-post.com/api/users",
+    "hdr": "Authorization",
+    "style": 0,
+    "status": 404,
+    "body": "{\"error\":\"Not Found\",\"message\":\"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\"request_id\":\"19f7a5c3fa844e4abb8765beec282fde\"}\n"
+  },
+  {
+    "url": "https://api.upload-post.com/api/users",
+    "hdr": "Authorization",
+    "style": 1,
+    "status": 404,
+    "body": "{\"error\":\"Not Found\",\"message\":\"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\"request_id\":\"c493eed0f4544374a83adcaaa3d098f5\"}\n"
+  },
+  {
+    "url": "https://api.upload-post.com/api/users",
+    "hdr": "X-API-KEY",
+    "style": 2,
+    "status": 404,
+    "body": "{\"error\":\"Not Found\",\"message\":\"The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.\",\"request_id\":\"bf43e80be8024379850cf3339f3dda26\"}\n"
+  }
+]

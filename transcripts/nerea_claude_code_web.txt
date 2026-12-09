@@ -1,0 +1,247 @@
+[0.0s] In this video you will learn how I can create websites just like these using
+[3.4s] cloud code fable 5 model and in this video I'll show you everything you need to know to be able
+[9.0s] to build websites just like these with this beautiful scroll interactive animations with
+[13.8s] these videos playing in the background with this beautiful modern UI everything that you can see
+[18.9s] here was built just by me typing words in my cloud or different AI builder and I built more than
+[25.4s] 200 websites using AI and all of these are very cool websites some of them have 3d videos playing
+[32.3s] in the background some of them have nice colors and some portfolio website and everything I'll show you
+[39.2s] how you can do that yourself I'll share all the tips and tricks I've used to create more than 200
+[44.7s] websites which by the way you can find all of them on motion sites that AI just go here
+[49.6s] and all the websites that I showed you in the beginning can just copy the prompt
+[53.4s] you can just paste it into any AI builder like clobber or clod and get the exact same result
+[59.5s] so without further ado let's get into the video and the first step would be to actually find some
+[64.4s] good references because if you want to create multi-thousand dollar website you have to start
+[68.7s] with something AI is not at the point where you can just spit out the site and have it finished
+[74.5s] without your prior anything and yeah if you do that you'll be able to create good designs like
+[79.8s] for example just combining few references you can create very cool designs in
+[84.2s] judge gpt or whatever AI you're using and then create beautiful videos this video is not affiliated
+[89.8s] by the way with any of the tools all that I'm sharing you is just the things that I used
+[93.8s] and here in Pinterest if you've used to search something related to web design it will suggest
+[99.0s] your couple of options so right off the bat I see this website it looks pretty cool we don't have
+[103.9s] to copy nothing we're just looking for something that we can just take a screenshot and then
+[109.0s] possibly feed our AI to it doesn't have to be good quality I'm just going to place everything
+[115.0s] in figma so then I can later take it from here no don't worry we're not going to be editing
+[120.6s] anything in figma so let's just look for some designs that we like and let's scroll a couple
+[126.9s] of more minutes so in terms of colors I think this looks pretty cool so we can actually take
+[132.1s] that and you see once I click on something I have a lot more of ideas that I can take from
+[138.0s] this process usually takes around 20 to 30 minutes I'd say it's the most time consuming process where
+[143.4s] you have to go through all of these stuff and just look for some colors so let's say I like this
+[148.2s] result in terms of colors I can just put it here and let's say I want to have something in terms
+[154.9s] of graphics so I can just say butterfly dark AI generated so let's just look for some other
+[164.2s] images that I can add or let's say something like butterfly pro pro and just find some designs
+[175.0s] that you like and I'll later show you how you can combine everything into one nice beautiful website
+[180.2s] that will look very good by the end of this video I can also type something like branch and for
+[186.3s] example I like this one it is it doesn't fit the style of our website but that's not a problem
+[191.7s] at all because again with AI we can just remix a lot of stuff together which would look unique
+[196.6s] and it's not like something of any of the assets that would be make alone so again we can take part
+[203.0s] of this so we can just put it together here and show AI how is how can it look like
+[210.2s] in terms of the actual design of the branch I want to change it to be something different so
+[216.3s] let's say some like fluffy purple 3d object or something like that
+[227.8s] say I want it to be something like this I can just again take a screenshot of this thing
+[234.5s] doesn't have to be a good quality and just paste it in here and now we can go to any AI
+[239.8s] like generator you can go do its trade in figma so if you have a paid option of figma
+[245.3s] can click edit with prompt and just type here stop as well just for quickness and usability I'm
+[251.8s] going to be using Higgs field and but feel free to do whatever you prefer so here what I have to do
+[258.0s] is just start with designing our landing page so let's say we're designing a app or a website for
+[263.3s] a meditation app so we're going to take this I'm gonna copy this from here and I'm just gonna
+[269.4s] paste it in here and also I'm going to copy kind of this branch
+[277.3s] copy this I'm gonna paste this
+[282.9s] I'm gonna paste this as well
+[288.8s] I'm gonna say so the reason that I'm copying this is not for anything it's just how these
+[294.1s] two elements of text located so all that I am taking from this design is basically these
+[299.8s] two elements of text so this is not considered like copying or anything that's what I'm gonna
+[304.5s] say to the AI I'm gonna say in the first image basically a website let's replace all of the
+[314.9s] content to be around meditation website so we're going to be building meditation app
+[321.7s] this is unrelated so for now remove the nav bar and also remove the image of the tree in the center
+[330.1s] just add the branch from the second and the third kind of images across the whole hero section
+[337.1s] and keep it similar style to the second image but make the background of those images to be
+[345.3s] the same as in the first image so all I have to just say and is that and just send that and see
+[352.6s] what it comes back with and these are three results that we've received so this one is
+[357.4s] not particularly good this one is a little bit better and I like this one the most the next step
+[362.2s] is to actually use the colors that we prepared so I can just get rid of everything in the previous
+[367.3s] prompt and for this one I'm just gonna copy this style of the image that I that we found earlier
+[375.0s] on the reference preparation stage and so we want to change the colors into the dark mode
+[381.4s] we want to change the brands to be in the same style of the moss as this image and the wipe
+[387.7s] should be similar to this image so all we have to say is in the first image please make the tree
+[395.7s] brand to be the same kind of style texture as the second image and replace the whole background
+[402.4s] to be kind of this dark gradient that you can see on the second image turn the whole
+[408.4s] content into a light mode I mean into a dark mode and and do not add the yellow circle please
+[417.8s] do not add that anywhere on the screen so we can just enter the dark
+[425.8s] with the whole background with the dark gradient you can see the whole thing
+[430.4s] and we could just send that and see what it comes back with
+[434.2s] and this is what we have now we have to turn this into final prompt so we have final steps
+[440.5s] before we move into cloud this is because we need to separate the text from the image itself
+[446.7s] because currently we cannot really add this to our cloud background because the text is just
+[452.3s] an image so the prompt that we have to use is very simple I'm gonna click on reference get rid of
+[458.3s] all of these stuff in here I'm gonna say create me an image exactly like this in 4k just remove all
+[464.6s] of the text the buttons the icons the circles from the background I just want to have the same absolute
+[471.4s] background without anything
+[477.9s] and we can just send that and another prompt we would need to have just the text position
+[483.4s] of the elements without the image so we can send it to the cloud and he can build this for us
+[488.3s] so let's say that at the same time we can say
+[492.7s] create me an image like this in 8k only background no logo as well remove it oh yeah I think that's the
+[498.7s] prompt for the previous one so the second prompt is please create an image for me in 8k with
+[504.7s] you can drop that with the text position the same way remove the background leaving only the text
+[509.6s] and icons and a plain black background I don't want a background gradient or any images on the page
+[516.6s] so again just send that and see what it comes back with and these are the images that we received
+[522.5s] so the first one is just UI elements that now cloud can build very simply without
+[527.7s] getting distracted on anything so let's just prepare it for our cloud development so I'm just
+[534.4s] gonna say logo and by the way the fonts like if you just send this to cloud and you tell it
+[539.6s] to build something like this it will get the fonts very wrong so the simplest way to find
+[544.5s] the fonts is using google fonts but google fonts has more than hundreds and hundreds of fonts so if
+[550.8s] you just scroll through them you will be in a lot of trouble so just type google fonts free top
+[558.1s] popular fonts something like that and just click on images and basically what will it do is you
+[565.6s] can just compare the fonts that you can see the most popular fonts with the images with the
+[572.3s] image that you had here so let's just zoom in a little bit and let's just scroll through
+[577.0s] so this doesn't look like it has anything that would be similar to me google free top
+[586.8s] or just say something on google fonts best free fonts and here as you can see we have
+[592.2s] this very similar font which is instrumental serif so now we just have to copy the name let's go
+[598.1s] to cloud code let's create a new project so all I have to do is just click on new session let's make
+[604.8s] sure that the new site is selected I'm gonna name it same meditation site and let's just open it
+[614.8s] make sure that you trust the workspace and I'm gonna say build me a hero section on a pure
+[620.6s] black background position the text and the content same as on the reference images
+[626.6s] and use this font so and we just have to put the font and say imported from google fonts
+[639.0s] let's make sure font and now all we have to do is just copy our images that we created let's say our
+[645.8s] meditation apps name name dictate rocket whatever
+[656.2s] and we can just put it here for the icons we can just say something let me first copy this
+[665.5s] image as mpng just paste in here for the icons you can see at the bottom just import some icon
+[675.0s] library and put those three icons the same way as they position on the screenshot make sure everything
+[680.8s] is mobile responsive don't forget to add with that this will make sure that our site looks great
+[687.5s] on the devices so let's make sure that fable 5 is selected and let's send and see what it comes
+[692.1s] back with and this is the result that we received as you can see it works perfectly you have these
+[697.5s] icons that are almost exactly what we need we have this hover effect so everything also works
+[702.8s] in the mobile as you can see if i turn make it smaller we have everything optimized so now let's
+[709.8s] actually make it look interesting and get to our video so let's see the image that we have
+[716.6s] generated the prompt that we use is create an image like this in 8k highest resolution
+[721.8s] and now we have this image that we can create animation of so i'm gonna just click on turn
+[726.2s] into a video and although i have to say is animate this no zoom or zoom out so for the
+[735.0s] animation i'm using clean 3.0 just go directly to the their website or you can use it directly
+[741.1s] into the hicks field so i'm gonna say animate this no zoom and yeah let's just click on 10 seconds
+[748.8s] you don't really need 4k 1080p works well and let's just click on generate
+[754.9s] while we wait we can experiment a little bit more so i want to try create an effect like this
+[760.8s] with our image and the way that you can do that is with seared ends you can actually
+[765.8s] upload a video reference so we can just save this video and do not create a video
+[772.8s] exact like this but just create a video using the same effect so all i have to do is just
+[779.6s] use any video recording tool i'm using clean shot for now so i'm just going to click on
+[785.6s] record screen and just kind of do something like this just record a video for a couple
+[793.6s] of seconds just to hopefully give ai the understanding of what we're looking for doesn't
+[798.6s] have to be too long so like seven seconds could work now we can just upload this into our
+[804.2s] students for the prompt we can try saying something like animate the first image just take the effect
+[812.2s] from the second image do not take any colors any elements from the second image just create
+[820.7s] like take the effect of that animation of the effect of those stuff appearing into our
+[827.7s] video and animated so yeah i didn't probably explain this as good as best as i could and if i did
+[833.6s] i would probably get better result but let's just shoot it and see what what we received with this
+[839.2s] one and this is what we received i think it could be used probably could have been better but
+[846.6s] this is just from one prompt so i didn't have experience with this kind of stuff animation
+[850.6s] before but if we were to go simpler there is this original prompt that we had animate this
+[856.0s] no zoom in or zoom out which we could have used but let's try to use this one and just
+[861.2s] kind of see how it's going to look on the website so all i have to do is just kind of open it in the new tab
+[869.1s] so let's just download this and let's go to clode and here we can just say something like
+[875.8s] just to test out how it's going to look like please add this video to the background of
+[879.9s] our hero section do not add any overlay over the video
+[884.0s] and let's just put it here and this is what we have right now so we have perfectly looping video in the
+[893.0s] background but the text is not readable so let's improve a few things i'm going to say i'm going
+[897.0s] to select sonet 5 for this because these are minor edits so all i have to do is just say
+[901.7s] first of all let's kind of decrease the size of all the fonts on the page by around 10 or 15
+[907.8s] for the headline which is find comb within let's decrease the font size
+[913.3s] by 30% and also let's remove the divider between the relaxed focus and restore
+[920.4s] tip block so i don't remove that divider because currently it's kind of messing up with these
+[926.9s] and it's not really serving any so remove the divider and not serving any kind of useful stuff so
+[934.5s] let's see if we can improve the hero section or we have to revert to the video without these animation
+[941.6s] which is very simple kind of just almost static but also not static video so let's see which one
+[949.2s] and depending on your audience like if your audience are 20 30 years old they might
+[954.1s] prefer something like this if your audience is a little bit older then you can use something
+[958.8s] more calmer like this and this is the result that we received it's much better but again let's
+[964.7s] try to use some different videos that we generated to kind of see if it's going to be better so let's
+[969.0s] try with this one so this is how it looks now i think this one looks pretty cool there are a few
+[975.4s] others that are generated and we can try adding but i think you get the point just generate a
+[979.9s] couple of videos see which one works better and then we can start building the rest of the website
+[985.6s] so let's go here let's make sure that fable 5 is selected and we're gonna build the rest of the
+[990.8s] sign i'm gonna say please build the rest of the website the second section let's say we want we
+[995.8s] want to have three different features of our app using the uh chess format so we have
+[1003.4s] kind of card with the video on the left side you can use the same video that we have in the
+[1007.4s] hero section and then on the left side we're going to have some text and then below that
+[1013.3s] the same layout just swap the elements then under that we're going to have three more
+[1019.4s] feature sections similarly to with the icons like we have in the hero section right now
+[1024.6s] and then we're going to have maybe some testimonials and maybe we're going to have food or after that
+[1030.8s] you can keep the same kind of style for the fonts you for the headlines use uppercase for the
+[1037.2s] descriptions you can use the same font as it says right now for guided meditation breathing
+[1042.2s] exercises and mindful practices and stuff like that
+[1047.7s] and yeah let's try to build the rest of the site using one prompt and see what it comes back with
+[1056.2s] and this is what we've got right now so as you can see ai created what we've asked let's now
+[1060.6s] make it look super cool with some edits that i wanted to add let's start with saying in the
+[1066.1s] three cards that we have with the kind of chess layout let's drop the third card i just
+[1071.9s] want to have two of them and in those two cards remove the stroke and the
+[1077.9s] fill of the whole card i just wanted to have the video and then the text on the side
+[1083.7s] so remove the kind of the stroke the div box that we had on those two cards and yeah that
+[1091.5s] would be it for the first draft and now it kind of uses the same video as we had so let's
+[1099.3s] change that again just generate a couple of videos let's say i wanted to have a few of the
+[1104.4s] videos that i already generated let's say i wanted to have this video let's just download that and
+[1111.5s] say i want to put also this video and let's just paste that those two videos and i'm gonna say
+[1118.2s] and let's have different URLs for the videos so in the first card we're going to have the first
+[1123.0s] link and then the second card the second link please update that as well
+[1129.6s] also add white buttons under each of those description in each of those cards
+[1137.0s] having buttons on the page is extremely important i think we can also add later the button to here
+[1143.4s] when we improve that but next let's kind of wait what it comes back with this is what we've got
+[1149.1s] let's now create something pretty cool let's take a screenshot of this so we can kind of
+[1153.5s] i show you what i mean and also take a screenshot of this section and now i'm just gonna open Figma
+[1160.6s] just for demonstrative purposes and let's say we have these two designs here i want to create
+[1168.2s] a cool divider so i've owned many images that we generated in the first step we can take one
+[1173.0s] let's say we had this one all we have to do is just download this and also we had some other ones like
+[1180.9s] say um something other say something like this with just the branch now just paste it into Figma
+[1192.6s] and i'm gonna remove the background and see which one fits better as the divider between
+[1197.8s] these two sections so let's say i wanted to have a little bit more black color here
+[1202.5s] it's just for me to kind of visualize it we will do everything with ai later and now i can just paste
+[1208.9s] it in here let's move everything a little bit down rotate the image slightly yeah this one doesn't
+[1216.6s] really work because this covers the text so let's try with the other one that we just don't load
+[1220.9s] it let's do with this one let's remove the background as well by the way you can find
+[1227.1s] any remover background online you don't have to use paid option which Figma provides you
+[1232.2s] but i think something like this works really well so now we have a divider
+[1236.7s] that we can paste into this between these two sections so something like this would work
+[1242.5s] pretty cool let's now just copy this image cruise the size oops and copy this
+[1251.4s] and let's paste it into our image or into our cloud
+[1260.8s] say something like first add around 200 pixels padding top padding for the section experience so
+[1268.6s] i want to have more black space above that's between the hero section and and experience
+[1274.6s] everything you need to slow down section and i need a divider that would be between the hero
+[1280.4s] section and between the features section between the second section so it's kind of
+[1286.1s] i don't know how to explain in words but it should be absolute position on the middle of those two
+[1290.9s] sections if you understand what i mean i'm not a developer so i cannot explain those
+[1294.4s] imperfect words but hopefully you will understand and create what i need
+[1300.9s] so let's just send up not here here
+[1304.6s] and here's the result that we've got we have this nice divider now let's let's look at the mobile
+[1312.3s] version and also improve it because i think there are a lot of things to improve not a lot of it's
+[1316.8s] mostly mobile it's like exactly mobile responsive but in terms of how you want it to look like
+[1322.8s] you want to improve the design slightly so that's what i'm going to do is on the mobile i'm going
+[1327.7s] to say only on the mobile section where we have relaxed focus and restored in the hero section let's
+[1335.0s] have them in one row not in three rows so they should be just smaller size and stacked like next
+[1341.5s] to each other not under each other let's fix that let's make sure that fable five selected
+[1350.6s] and this is what we have now on the mobile as you can see we have this nice hero section the
+[1354.8s] text everything is readable and then one big problem with ai is this fills that it's different from the
+[1362.2s] background or the stroke kind of add the stroke on the field let's get rid of that so in the section
+[1367.3s] with testimonials let's remove the fill from the cards let's just have the same stroke as it is
+[1372.6s] now but just get rid of the fill on the both on mobile and desktop and also the dividers it's
+[1379.5s] really annoying thing so also remove the divider between footer and between the testimonial section
+[1387.6s] like maybe things that if it adds this line we will miss the footer from the divider
+[1395.0s] and also i think we need to align the spacing here the same spacing should be from this section
+[1399.6s] as from this but we'll do that and yeah let's wait and see what it comes back with so i also
+[1405.5s] generated one more video but i just asked the background of the whole video should be pure black
+[1410.1s] it's the same prompt as i showed you in the beginning and the way we can do that is just
+[1414.5s] have this video placed between the footer and between this section so let's do that i'm gonna also say
+[1422.5s] under the feature section it says sleep breathe live let's center align this between the section
+[1429.4s] of testimonials and the feature section now it's kind of closer to the feature section i want to
+[1435.0s] have the same spacing as between the testimonial which is community section
+[1441.8s] and let's just finish that and also let's position this video as a divider between footer
+[1449.4s] and between the under the community which is testimonial section just increase the distance
+[1454.7s] between these two sections around 200 to 300 pixels
+[1459.0s] and let's just paste this video here and see what it comes back with
+[1466.6s] and this is what we have right now as you can see we have this beautiful landing page that i wish
+[1470.9s] i could create more pages i've just hit the usage limit so that would be it for now but yeah
+[1476.2s] hopefully you've learned a thing or two if you did please leave a like and subscribe and also don't
+[1480.7s] forget to check motion sites where you can have access to a lot of different animated videos
+[1485.4s] you can have all success to apps you can build apps like these just from a single prompt whether
+[1490.6s] you're building mobile app or desktop app you can have that and also you have access to obviously
+[1495.9s] a lot of beautiful designs websites animated websites that you can learn from you can literally
+[1500.5s] see how each website is made just by copying the prompt and then pasting the prompt into
+[1504.9s] the notes app and seeing that also you'll have access to the recent designs you can
+[1509.6s] see a lot of beautiful recent designs that have been uploaded here so yeah thank you for watching
+[1514.2s] and i'll see you in the next one

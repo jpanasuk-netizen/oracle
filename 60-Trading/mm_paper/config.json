@@ -1,0 +1,18 @@
+{
+ "symbol": "BTCUSD",
+ "poll_url": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=1",
+ "fee_rate": 0.004,
+ "gamma": 3.6e-07,
+ "k": 1.5,
+ "T_hours": 0.25,
+ "q_max_btc": 0.005,
+ "order_size_btc": 0.001,
+ "max_notional_usd": 500.0,
+ "max_daily_paper_loss_usd": 25.0,
+ "vol_lookback_ticks": 50,
+ "vol_spike_multiple": 3.0,
+ "stale_book_seconds": 30,
+ "tick_interval_seconds": 60,
+ "session_date": "2026-09-05",
+ "T_ticks": 1
+}

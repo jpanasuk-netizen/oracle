@@ -1,0 +1,69 @@
+{
+ "channel": "NEW faceless channel (NOT Ret Paladin) \u2014 working name: 'The Machine Room' (finance/business/AI docs, high-RPM triangle per RUX)",
+ "doctrine_applied": "RUX (RPM triangle, pattern interrupt, 45s loops), Copymanuel (format rules per video), Winston (promise open, salute close), Abdullah (3 hook variants per video), Sergio (honest-numbers framing, long-form for RPM), six-biases (loss-aversion hooks), demo-video (one promise per video)",
+ "videos": [
+  {
+   "id": "V1",
+   "title": "The Man Who Lost $10 Billion Overnight \u2014 And Nobody Went to Jail",
+   "format": "Documentary (Copymanuel #2: hook earns attention BEFORE the what/when/who)",
+   "niche": "Finance & Wealth ($15-30 RPM triangle)",
+   "length_words": 1500,
+   "hook_options": [
+    "FOUNDERS: In 2008 one man watched his personal fortune drop by $10 billion in a single week. This is how it happened \u2014 and why he never saw it coming.",
+    "PAIN: You think your bad month was brutal? This man lost more money in 7 days than you will earn in 40 lifetimes.",
+    "DREAM: This is the story of the fastest fortune ever built \u2014 and the fastest one ever destroyed."
+   ],
+   "script_beats": [
+    "0:00 pattern interrupt \u2014 the single worst trading day in human history (loss aversion hook, six-biases #3)",
+    "0:20 the empire \u2014 who he was, the machine he built (curiosity loop 1: how does a fortune that big even exist?)",
+    "1:30 the trade \u2014 the position that was too big to unwind (loop 2: the phone call that sealed it)",
+    "3:00 the unraveling \u2014 45-second pacing loop on each domino",
+    "5:00 the aftermath \u2014 nobody went to jail. Why. (loop 3: the rule that changed)",
+    "6:30 contributions close \u2014 3 lessons the machine teaches, salute ending (Winston)"
+   ],
+   "production": "MPT render: Pexels finance/trading imagery, edge-TTS deep narrator voice, 16:9 long-form"
+  },
+  {
+   "id": "V2",
+   "title": "Why 90% of New Businesses Fail in Year One (The Real Numbers)",
+   "format": "Explainer (Copymanuel #5: payoff visible in seconds) + Listicle bones (mini setup-payoff per section)",
+   "niche": "Business Storytelling ($12-25 RPM)",
+   "length_words": 1500,
+   "hook_options": [
+    "PAIN: 9 out of 10 new businesses die in the first year \u2014 and the reason isn't money. It's something you can fix today.",
+    "FOUNDERS: The number-one killer of new businesses isn't competition, isn't funding, isn't the economy. It's this.",
+    "DREAM: If you understand one statistic, your odds of survival more than double. Most founders have never heard it."
+   ],
+   "script_beats": [
+    "0:00 hook \u2014 the real survival numbers (pattern interrupt)",
+    "0:25 section 1: the myth (it's not lack of funding) \u2014 mini loop",
+    "1:45 section 2: the actual killer \u2014 with the stat reveal (mini loop)",
+    "3:30 section 3: the survivors' pattern \u2014 3 concrete behaviors",
+    "5:15 section 4: what to do differently this week (deliver on the promise \u2014 how-to rule #4)",
+    "6:45 close: contributions + salute"
+   ],
+   "production": "MPT render: business/stats imagery, edge-TTS, 16:9"
+  },
+  {
+   "id": "V3",
+   "title": "The $60 Video That Makes $700 While You Sleep (Faceless YouTube Math)",
+   "format": "How-to (Copymanuel #4: DELIVER on the promise) \u2014 meta video, our own playbook",
+   "niche": "Make Money Online / Tech-AI ($10-20 RPM)",
+   "length_words": 1400,
+   "hook_options": [
+    "DREAM: A channel started 30 days ago just made $3,300 with videos people fall asleep to. The math is simpler than you think.",
+    "PAIN: Everyone shows you faceless channels making $50k/month. Nobody shows you the honest first-month numbers. Here they are.",
+    "FOUNDERS: One video cost $20 to make. It earned $700. Multiply that by a content calendar \u2014 that's the whole business."
+   ],
+   "script_beats": [
+    "0:00 hook \u2014 Sleepy Time History's real first-month numbers (verified, honest framing per Sergio)",
+    "0:30 the honest floor (97% of channels under 1,000 subs \u2014 credibility through honesty, social proof done right)",
+    "1:30 the exact workflow: script (Claude/transcript-emulation) \u2192 voice (TTS) \u2192 images \u2192 CapCut assembly \u2014 deliver every step (how-to rule)",
+    "3:30 the cost math: $20/video, $5 RPM, break-even views",
+    "5:00 the failure modes: YouTube's spam crackdown, week-4 quit window, low-effort ban",
+    "6:30 close: contributions + salute + what's next on the channel"
+   ],
+   "production": "MPT render: screen-record style + workspace imagery, edge-TTS, 16:9"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "hvacloadcalc": {
+  "status": "NEXT BUILD (promoted 2026-09-05, boringmarketer #10 commercial HVAC) — build before aquarium/coop",
+  "spec": "BTU / Manual-J-lite calculator (room dims, insulation, climate, sun, occupancy) + 3 BOFU articles targeting homeowners AND facility managers (mini-split sizing, duct CFM already drafted). Lead-gen slots for HVAC operators.",
+  "search": "room BTU calc, mini-split sizing, manual j calculator, duct CFM",
+  "community": "r/HVAC (pro-side intel), r/homeowners, r/hvacadvice, r/CommercialHVAC",
+  "affiliate": "Amazon mini-splits/thermostats + operator lead-gen (Jeremy-gated)"
+ },
+ "refrigerationload": {
+  "status": "TIER 2 — VALIDATED (2026-09-05, boringmarketer #3 commercial refrigeration)",
+  "spec": "Walk-in cooler/freezer BTU-per-day load calc (ASHRAE 5-component: transmission, product, infiltration, equipment, defrost) → condensing unit size in tons. BOFU: find-a-commercial-refrigeration-service targeting restaurant/grocery owners.",
+  "search": "walk-in cooler BTU calculator, refrigeration load calc, condensing unit sizing",
+  "community": "r/refrigeration (active pro sub), r/HVAC, restaurant-owner groups",
+  "affiliate": "Amazon refrigeration test gear + operator lead-gen (Jeremy-gated)"
+ },
+ "aircompressorcfm": {
+  "status": "TIER 2 — VALIDATED (2026-09-05, boringmarketer #7 air compressor service)",
+  "spec": "CFM demand calculator (tool SCFM × simultaneous × trigger duty ÷ compressor duty + reserve) vs delivered SCFM at working PSI. BOFU: compressor service/install + shop-air plumbing operators.",
+  "search": "air compressor CFM calculator, what size compressor for tools, SCFM vs CFM",
+  "community": "r/aircompressors, GarageJournal forum, r/Welding overlap (shop air)",
+  "affiliate": "Amazon compressors/dryers/filters + operator lead-gen (Jeremy-gated)"
+ },
+ "roofsnowload": {
+  "status": "TIER 2 — VALIDATED (2026-09-05, boringmarketer #5 roofing; strong Upper-Midwest local angle for <region>)",
+  "spec": "ASCE 7-lite: pg × 0.7 × Ce × Ct × Is, slope factor Cs by pitch → psf design load + actual-snow-weight vs design comparison. BOFU: find-a-roofing-contractor / snow-removal-safety articles.",
+  "search": "roof snow load calculator, how much snow can my roof hold, snow load by zip",
+  "community": "r/Roofing, r/HomeImprovement, northern-WI/MI seasonal spike (winter search volume)",
+  "affiliate": "Amazon roof rakes/snow guards + roofing-operator lead-gen (Jeremy-gated)"
+ },
+ "solarsizer": {
+  "status": "LIVE — validation retro-check due",
+  "search": "off-grid solar sizing, panel count calculator",
+  "community": "r/solar, r/OffGridCabins, r/SolarDIY",
+  "affiliate": "solar kit affiliates ($50-200 payouts), Amazon panels"
+ },
+ "weldingcalc": {
+  "status": "LIVE — validation retro-check due",
+  "search": "weld thickness, MIG settings chart, wire speed",
+  "community": "r/Welding (huge, active)",
+  "affiliate": "Amazon welders/gear, welding-supply programs"
+ },
+ "aquarium": {
+  "status": "TIER 2 — queued after hvacloadcalc (demoted 2026-09-05)",
+  "search": "fish stocking calculator, tank size, heater wattage",
+  "community": "r/Aquariums (massive)",
+  "affiliate": "Amazon aquarium, Chewy"
+ },
+ "coop": {
+  "status": "TIER 2 — queued after hvacloadcalc (demoted 2026-09-05)",
+  "search": "chicken coop size per bird, feed calc",
+  "community": "r/BackYardChickens (massive)",
+  "affiliate": "Amazon coop supplies, feed"
+ },
+ "tow": {
+  "status": "BUILT (TrailerTowCalc, source in vault) — pending launch",
+  "search": "towing capacity calc, tongue weight, GVWR",
+  "community": "r/Trucks, r/RVLiving",
+  "affiliate": "Amazon hitches, RV accessories"
+ }
+}

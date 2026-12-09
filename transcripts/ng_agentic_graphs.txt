@@ -1,0 +1,1371 @@
+[0.0s] So, we can all, all of you in this room can now write software that is more powerful than
+[7.0s] what anyone on the planet could have built, you know, like a year ago, by using AI building blocks.
+[13.3s] AI building blocks include large-language models, rag-geated workflows, voice AI, and of course deep learning.
+[18.9s] It turns out that a lot of OMs have a decent, at least basic understanding of deep learning.
+[24.6s] So, they've ever prompted one of the frontier models to implement a cutting-edge neural network for you.
+[29.2s] The prior, try prompting it to implement a trans-formin network for you.
+[32.4s] It's actually not bad at hoping you use these building blocks to build software quickly.
+[37.8s] And so, we have very powerful building blocks that were very difficult or did not exist a year or two ago.
+[45.6s] And so, you can now build software that does things that no one else on the planet, right?
+[49.7s] Even the most advanced use of planet could have done.
+[52.4s] And then also with AI coding, the speed we're wishing to get software written is much faster than ever before.
+[61.7s] And I've personally found it as important to stay on the frontier of tools because the tools for AI coding changes, right?
+[68.3s] I don't know, really, really rapidly.
+[70.1s] So, I feel like, you know, since several months ago, my personal number one favorite to became cloud code,
+[79.3s] moving on from some early generations, I think.
+[82.5s] And then I think since the release of GPD-5, I think OpenAI Code X has actually made tremendous progress.
+[89.7s] And this morning, Gemini 3 was released, which, you know, haven't had time to play with you as just this morning, right?
+[95.3s] Seems like another hugely forward.
+[97.5s] So, I feel like if you ask me every three months what my personal favorite coding to is, it actually proudly changes, definitely every six months,
+[104.5s] but quite possibly every three months.
+[106.5s] And I find that being half a generation behind in these tools means being, frankly, quite a bit less productive.
+[114.5s] And I know everyone says AI is moving so fast, they're using yourself fast, but AI coding tools of all the sectors in AI.
+[121.5s] Many things maybe don't move as fast as the hype says it is, but AI coding tools is one sector where I see the pace of progress is tremendous.
+[129.2s] And staying at the latest generation of tools rather than half generation behind makes you more productive.
+[136.2s] And with our ability to build more powerful software and build a much faster than ever before, I think one piece of advice that I give now much more strongly now than even a year ago or two years ago is just going to build stuff, right?
+[150.2s] Take classes from Stanford, take online courses and additionally your opportunity to build things and I think Lawrence is going to talk about showing them to others is greater than ever before.
+[161.2s] But this one weird implication of this that is maybe not is still more and more people are appreciating but not widely known, which is the product management bottleneck, which is that when it is increasingly easy to go from a clearly written software spec to piece of code,
+[179.2s] then the bottleneck increasingly is deciding what to build or increasingly writing that clear spec for what you actually want to build.
+[187.2s] When I'm building software, I often think of going through a loop where we're writing some software, write some code, show it to users, so you can use a feedback.
+[196.2s] I think of this as a PM or product management work and then basically use a feedback of revise my view on what users like, what they don't like, this UIs too difficult, they want this feature, they don't want that feature
+[207.2s] and change my conception of what to build and then go around this loop many times to hopefully iterate to other product that users love.
+[215.2s] And because of AI coding, the process of building software has become much cheaper and much faster than before, but that ironically shifts the bottleneck to deciding what to build.
+[230.2s] So, some weird trends I'm seeing, in Slucan Valley and the many tech companies, people have often talked about a engineer to product manager and during the PM ratio, and you take these ratios of grain of salt because they're very over the place, but you hear companies talk about the edge to PM ratio of like 4 to 1 or 7 to 1 or 8 to 1.
+[253.2s] This is one product manager, writing product specs can keep like 4 to 8 or some number like that, engine is busy.
+[262.2s] But because engine is speeding up whereas product management is not sped up as much by AI as engineering, I'm seeing the edge to PM ratio trending downward, maybe even 2 or 1 to 1.
+[275.2s] So, some teams I work with that propose hate counts with like 1 PM to 1 engineer, which is a very short, unlike almost all Slucan Valley, so these traditional Slucan Valley companies.
+[286.2s] And the other thing I'm seeing is that, engine is that it can also shape products, can move really fast.
+[294.2s] And that's where you go one step further, take the engineer, take the PM and collapse them into single human.
+[301.2s] And I find that definitely, engine is the light doing engine work that don't enjoy top of the users and having that more human and pathetic side of work.
+[311.2s] And I'm seeing increasingly that the substantive engineers that learn to talk to users get feedback, develop deep empathy for users so that they can make decisions about what to build.
+[322.2s] Those engineers are so the fastest moving people that I'm seeing in Slucan Valley today.
+[328.2s] And I feel like the earliest stage in my career, one thing I regretted for years was in one of the roles I had, I went to try to convince a bunch of engineers to do more product work.
+[342.2s] And I actually made a bunch of really good engineers feel bad for not being good product managers and there was a mistake I made, regret to that for years, I just shouldn't have done that.
+[352.2s] So how do you feel like I'm now going back to repeat that exact same mistake? Having said that, I find that the fact that I can write code, but also talk to users to shape what to do that lets me and the engineers that can do this go much faster.
+[368.2s] So I think maybe we're taking another look at whether engineers can do a bit more of this work.
+[375.2s] Because then if you're not waiting for someone else to take the product to customers, you just write code and have a gut for what to do next and iterate that pace and have the loss of execution is much faster.
+[386.2s] And then, but if I had to learn the Lorentz, just one last thing I want to share, which is in terms of navigating your career, I think one of the most strong predictors for your speed of learning and for your level of success is the people you surround yourself with.
+[404.2s] I think we're all social creatures, we're all learning from people around us.
+[407.2s] And it turns out that studies are sociology, they show that, right?
+[414.2s] If you're five closest friends are smokers, the odds of you being a smoker is pretty much higher.
+[419.2s] Please don't smoke.
+[420.2s] Just an example.
+[423.2s] I don't know of any studies showing that if your five or 10 closest friends are really hard working to determine people, you know, learning quickly, trying to make the world a better place of AI that you are more likely to do that too.
+[437.2s] But it's one of those things that I think is almost certainly true.
+[440.2s] So all of us inspired by the people around us, if you're able to find a good group of people that work with, that helps drive you forward.
+[447.2s] In fact, here at Stanford, I feel very fortunate, right? The fantastic student body, fantastic group of faculty.
+[454.2s] And then the other thing that I think we're fortunate to have at Stanford is a connective tissue.
+[460.2s] So, you know, candidly, a lot of the people working, a lot of the cutting edge AI labs, the frontier labs, they were former students of a lot of different Stanford faculty.
+[473.2s] And so that rich connective tissue, you know, candidly means that at Stanford, we often find out about a lot of stuff that's not widely known.
+[481.2s] Because of the relationships, the friendships and when some company does something, you know, one of my friends in the faculty will call someone to come to say, hey, that's weird, this is really work.
+[490.2s] And so that rich connective tissue means that we're all, just as we try to pull our friends forward, our friends also pour us forward with the knowledge and the connected tissue and just know how of leading our JI.
+[502.2s] which unfortunately is not all published on the internet at this moment in time.
+[507.2s] So, I think while your Stanford make those friends form that rich connective tissue and there have been a lot of times that just so myself, where frankly, I was thinking of going in some technical direction, I'd have, you know, one or two phone calls with someone, really close to research, either a Stanford research or someone in the frontier lab, they'll share something with me, right?
+[529.2s] So, I didn't know before and that changes the way I choose the technical architecture of a project.
+[534.2s] So, I find that that group of friends just surround yourself with those little pieces of information, try this, don't do that.
+[540.2s] That's just hype, ignore the PR, you know, don't actually try that thing. Those things make a big difference in your ability to steer the direction of your projects.
+[550.2s] So, while your Stanford take advantage of that, this connected tissue, the Stanford has, it's actually really unique.
+[556.2s] I've seen the first two verses in the world, but at this moment in time, I don't think there's any, any, I don't sound like I'm doing PR for Stanford now.
+[563.2s] But I really think there's no university in the world that is as privileged as Stanford at this moment in time, and there's the richness of the connective tissue to all of the leading AI groups.
+[575.2s] But to me, that's also that we're lucky here to have a wonderful community of people to work with and learn from.
+[582.2s] And for you two, if you apply for jobs, the thing that is much more important for your career success would be if you go to a company, it would be the people you work with day to day, right?
+[595.2s] So, here's one story that, that I tell the previous class of my repeat, which is, there's a Stanford student in the new just many years ago that I knew that they did really good work at Stanford.
+[609.2s] I thought they were a high flyer, and they apply for a job with a company.
+[613.2s] And they got a job offer from one of the companies with a hot AI brand.
+[619.2s] This company refused to tell him which team he would join.
+[623.2s] They said, oh, come sign up for a job, there's a rotation system, a matching system, blah, blah, blah, sign up that doesn't lie for us then.
+[630.2s] Yeah, we'll figure out what's a good project for you.
+[633.2s] Partly because it was a good company, right?
+[637.2s] His parents are proud of him for getting a job in this company.
+[640.2s] This student joined this company hoping to work on exciting AI projects.
+[644.2s] And after he signed on data line, he was assigned to work on the back end job of payment processing system of the company.
+[651.2s] Nothing against anyone that wants to do job of back end payment processing systems.
+[655.2s] It's a great, but this is AI students that did not get matched to an AI project.
+[660.2s] And so for about a year, he was really frustrated and he actually left this company after about a year.
+[666.2s] The unfortunate thing is I told this story in CS230 some years back.
+[672.2s] And then after I was already telling this story in this class, a couple years later,
+[681.2s] the student in CS230 went through the same experience with the same company, not job of back end payment processing, but different project.
+[690.2s] And I think this effect of trying to figure out who you'd be actually working with day to day and making sure you're surrounded by people that inspire you and work on exciting projects, I think that's important.
+[701.2s] If a company refuses to tell you what team you'd be assigned to, that does raise a question in my mind, right?
+[710.2s] What will happen?
+[712.2s] And I think that instead of working with the company, with the hottest brand, sometimes if you find a really good team, we're really hard working knowledgeable,
+[722.2s] smart people trying to do Google AI, but the company logo just isn't as hot.
+[727.2s] I think that often means you actually learn faster and progress your career better, because it is after all, we don't learn from the excitement of the company logo where you walk through the door, you learn from the people you deal with day to day, so I just urge you to use that as a huge criteria for your selection process for what you decide to do.
+[750.2s] And I think, but I think number one on my advice is become much easier than ever before to build powerful software faster.
+[763.2s] And what that means is, do be responsible, don't build software that hurts others, and at the same time there are so many things that each of you can build.
+[772.2s] And what that means is the number of ideas out in the world is much greater than the number of people that are skilled to build them.
+[778.2s] So I know that finding jobs has gotten tough for fresh college grads at the same time, a lot of teams, you know, just plan to find enough skilled people.
+[786.2s] Right? And so there are a lot of projects in the world that if you don't build it, I think no one else would build it either.
+[793.2s] So you don't need to, so honestly, don't harm others, you know, to be responsible.
+[798.2s] The lot of things that you don't need to wait for permission, you don't need to wait for someone else to do it for us and that you do it.
+[804.2s] The cost of the failure is much lower than before because you waste a weekend, but learn something that seems fine to me.
+[811.2s] So I think so that's being responsible, going for trying things out and building lots of things would be the number one most important thing I think would hope your careers.
+[823.2s] And, yeah, I think I think I'm going to say one last thing that is not publicly correct in some circles, but I'll just say it anyway.
+[834.2s] Which is in some circles it has become considered not publicly correct to encourage others to work hard.
+[842.2s] I'm going to encourage you to work hard.
+[846.2s] Now, I think the reason some people don't like that is because there are some people that are in the face of life where they're not in the position to work hard.
+[853.2s] So rather than my children were born, I was not working hard for a short period of time.
+[859.2s] And they're people because of the injury, disability, whatever, very valid reasons that not in the position to work hard at that moment in time.
+[867.2s] And we should respect them, support them, make sure the world taken care of, even though they're not working hard.
+[872.2s] Having said that, all of my PhD students have become very successful.
+[877.2s] I saw every single one of them work incredibly hard.
+[880.2s] I mean, the two AM sitting up hyper-parameter tuning, you know, been there done that, right?
+[884.2s] Still doing it some days.
+[886.2s] And if you are fortunate enough to be in a position in life where you can work really hard, there are so many opportunities to do things right now.
+[896.2s] And if you get excited as I do spending evenings and weekends coding and building something and getting user feedback, you know, if you lean in and do those things, it will increase your also being really successful.
+[907.2s] So, maybe I can get some trouble with some people in cars that work hard, but I find that the truth is people that work hard can a lot more done.
+[916.2s] And also respect people that don't and people that aren't in the position to do so.
+[920.2s] But you know, between watching some dumb TV show versus finding your agentic holder on the weekend to try something, I'm going to choose the latter almost every time, right?
+[931.2s] Unless I watch this show, sometimes I do that. But you mean? But just, you know, I hope you do that.
+[939.2s] All right, so that was the main thing that I want to say.
+[942.2s] What I want to do is hand the stage over to my good friend, Lawrence Merrell, who share a lot more about career advice on AI.
+[952.2s] It's just a quick intro. No Lawrence for a long time.
+[955.2s] It's done a lot of online education work. Sometimes it's me and my teams.
+[958.2s] A lot of people tend to flow.
+[960.2s] People who are high-torch, are usually at advocate at Google for many years.
+[964.2s] Now, runs a group at ARM. I've also enjoyed quite a few of this books.
+[968.2s] This is one of them. He recently also published a new book on high-torch.
+[972.2s] This is an excellent book introduction to high-torch.
+[975.2s] And there's a very slow after speakers in many circles. So, it was very grateful when he agreed to come speak to us.
+[983.2s] Pleasure's online.
+[984.2s] I just want to reinforce something that Andrew was talking about earlier on about choosing the people that you work with being very important.
+[989.2s] But I also want to show that, like, from the other way around, that the company when they're interviewing you are also choosing you.
+[995.2s] And the good companies really want to choose the people that they work with also.
+[999.2s] And I've been doing a lot of mentoring of young people over the last, particularly over the last 18 months.
+[1005.2s] Who are hunting for careers for themselves.
+[1008.2s] And I want to tell the story of one young man.
+[1010.2s] And this guy very well-educated, great experience,
+[1016.2s] super-leat-coder.
+[1019.2s] He could do every challenge that was in front of him.
+[1022.2s] And he got laid off from his job in April.
+[1024.2s] He worked in medical software.
+[1026.2s] And medical software business has been changing drastically.
+[1029.2s] Funding has been cut by the federal government and a number of areas.
+[1032.2s] And he got laid off from his job.
+[1034.2s] And with his experience, with his ability, with his skills, all of these kind of things,
+[1037.2s] he thought that would be very easy for him to find another job.
+[1040.2s] And the poor young guy had a really terrible April.
+[1042.2s] Like he got laid off from his job in April.
+[1044.2s] Immediately before that, his girlfriend had broken up with him.
+[1047.2s] And then a couple of weeks later, his dog died.
+[1049.2s] So he was not in a good place.
+[1051.2s] And so I sat down with him after a couple of months and took a look.
+[1056.2s] And he had a spreadsheet of jobs that he was applying to.
+[1059.2s] And he had over 300 jobs that he was tracking in the spreadsheet.
+[1063.2s] And in a number of these jobs, he actually got into the interview process.
+[1067.2s] And he went very deep in the interview process with companies like Meda.
+[1071.2s] Who else not Google was Meda, there was Microsoft.
+[1076.2s] There was one of the other large tech companies where you do lots and lots of interview loops.
+[1080.2s] And every time, towards the end of the loop, he knew he did a great loop.
+[1085.2s] He solved all the coding.
+[1087.2s] He had great conversations with the people.
+[1089.2s] Or at least he thought he had.
+[1090.2s] And then every time within a day, the recruiter would call him and say, no, you didn't get the job.
+[1096.2s] And it was heartbreaking.
+[1099.2s] And like I said, 300 plus jobs he had been tracking.
+[1102.2s] So I started working with him to kind of do some mock interviews and to do some fine tuning.
+[1107.2s] It was Jeff Bezos company, not Amazon.
+[1110.2s] That was one of the other big tech company that he'd interviewed with.
+[1113.2s] And I started working through him and doing some test interviews and all this kind of thing with him.
+[1118.2s] Terrific, terrific candidate.
+[1120.2s] Couldn't figure out what was going wrong.
+[1122.2s] Until I decided to try and do a different sort of interview where I gave him a really tough interview.
+[1128.2s] I gave him some tough lead code.
+[1131.2s] I gave him some really obscure corner cases in his coding.
+[1136.2s] And I saw how he reacted.
+[1138.2s] And how he reacted was the advice that was given to him in the recruiting pamphlets.
+[1143.2s] And a lot of these recruiting pamphlets will say things like, you're going to have an opportunity to share an opinion.
+[1150.2s] And you've got to stand your ground.
+[1152.2s] You've got to have a backbone.
+[1153.2s] Don't bend.
+[1155.2s] His interpretation of that was to be really, really tough.
+[1160.2s] So I would pick corners at a pick holes in his code.
+[1163.2s] I'd pick corner cases where things may not work.
+[1166.2s] And I'll give him a test of crisis.
+[1168.2s] And this advice that he'd been given to stand his ground ended up making him kind of hostile in these interview environments.
+[1175.2s] And I was looking at this then from the point of view of what Andrew was just talking about, where it's a case of, hey,
+[1182.2s] good people, good teams, people that you can work together with.
+[1186.2s] And from the interviewer perspective, if I'm managing this team, this person is that cliche 10x engineer.
+[1192.2s] But I don't want him anywhere near my team because of this attitude.
+[1196.2s] We worked on that.
+[1198.2s] We fine tuned.
+[1199.2s] And the strange part is, he's a really, really nice guy.
+[1202.2s] It's just this was the advice he was given.
+[1205.2s] And he followed that advice and he failed so many interviews as a result.
+[1208.2s] So when I gave him the next job that he was interviewing at was at a company where teamwork is very, very highly valued.
+[1215.2s] And the good news is he got the job at that company.
+[1218.2s] He's now working there.
+[1219.2s] He doubled his salary from the job he was laid off from.
+[1222.2s] And he ended up having, like, about now he looks back and he had six months of fun employment.
+[1226.2s] But at the time when he was going through all of that, it was a very, very difficult time for him.
+[1231.2s] So the flip side of it, like if you're looking at a company and looking at the paper you'll be working with, is very, very important.
+[1237.2s] But also realize they are looking at you in the same way.
+[1240.2s] And so if you've gone to tech interview coaching and they gave you that advice to stand your ground and have a backbone,
+[1247.2s] it's good to do that.
+[1248.2s] But don't be a jerk while you're doing so.
+[1250.2s] Can you see my slides?
+[1251.2s] Okay.
+[1252.2s] So I'm Lawrence.
+[1253.2s] I've been working in tech for more decades than Chachi P. thinks there are ours in strawberry.
+[1260.2s] And so I've worked in many of the big tech companies.
+[1263.2s] I spent many years at Microsoft, spent many years at Google.
+[1266.2s] Also worked in places like Reuters.
+[1269.2s] I've done a lot of work in startups, both in this country and abroad.
+[1272.2s] And so what I want to really want to talk about today is like to think about what does the career landscape look like today, particularly in AI?
+[1281.2s] Because first of all, what Andrew said about your in Stanford, you've got the ability to make use of the networks that you have in Stanford,
+[1289.2s] make use of the prestige that you have.
+[1291.2s] And I say use every weapon you have because unfortunately the landscape right now is not ideal.
+[1297.2s] We've gone through some very difficult times.
+[1299.2s] All you have to do is look at the news and you can see massive tech layoffs, slowing, hiring and tech and lots of stuff like that.
+[1306.2s] But it's not necessarily a bad thing if you do it the right way.
+[1310.2s] So I want to just have a quick, the job market reality check.
+[1314.2s] Actually out of interest, I don't know.
+[1316.2s] This is a, are you juniors, you're graduating this year or you're graduating next year?
+[1321.2s] Or what is the general survey?
+[1324.2s] Your third year of four?
+[1327.2s] Third year of three.
+[1328.2s] I'll say so you're going to be graduating coming somewhere.
+[1331.2s] How many people are already looking for jobs?
+[1334.2s] Okay, quite a few of you.
+[1336.2s] How many people have had success?
+[1338.2s] Nobody.
+[1339.2s] Oh, one.
+[1340.2s] Okay, sort of.
+[1341.2s] Okay, that's good.
+[1342.2s] So you're probably seeing some of these things, the signals out there.
+[1345.2s] Junior hiring, slowing significantly.
+[1348.2s] When I say junior, I mean like graduate level.
+[1350.2s] High profile layoffs are dominating the headlines.
+[1353.2s] I was at Google a couple of years ago when they had the biggest layoff they'd ever had.
+[1357.2s] We're seeing layoffs at the likes of Amazon, Microsoft, other companies like that.
+[1362.2s] It feels that entry level positions are scarce and I'm underlying the word fields there.
+[1368.2s] And I want to get into that in a little bit more detail later.
+[1370.2s] And also, competition is fierce.
+[1373.2s] But my question is, should you worry?
+[1376.2s] And I say no.
+[1378.2s] Because if you can approach things in the right way, if you can approach the job hunting thing in the right way,
+[1385.2s] particularly understanding how rapidly the AI landscape is changing, then I think people with the right mindset will thrive.
+[1393.2s] So, what do I mean by that?
+[1395.2s] So, as Andrew had mentioned, the AI hiring landscape is changing because the AI industry is changing.
+[1402.2s] Right.
+[1403.2s] The AI industry, I actually first got involved in AI back in 1992.
+[1409.2s] I worked in it for a little while just before the AI winter, everything failed drastically.
+[1414.2s] But I got bitten by the AI bug and then in 2015, when Google were launching TensorFlow,
+[1422.2s] I got pulled right back into it, became part of the whole AI boom launching TensorFlow,
+[1427.2s] advocating TensorFlow to millions of people and seeing the changes that happened.
+[1431.2s] But, along 2021, 2022, we had a global pandemic.
+[1437.2s] The global pandemic caused a massive industrial slowdown.
+[1440.2s] This massive industrial slowdown meant that companies had to start pivoting towards things that drove revenue and directly drove revenue.
+[1448.2s] And at Google, TensorFlow was an open source product.
+[1451.2s] It didn't directly drive revenue.
+[1453.2s] We began to scale back.
+[1454.2s] Every company in the world also scaled back on hiring at this time.
+[1458.2s] Then we get to about 2022, 2023.
+[1461.2s] What happens?
+[1462.2s] We begin to come out of the global pandemic.
+[1464.2s] We begin to realize all industries have this massive log jam of non-hiring that they had done or hiring that they hadn't done.
+[1473.2s] And we're also entering a time where AI was exploding on the scene, thanks to the work of people like Andrew.
+[1479.2s] The world was pivoting and changing to be AI first and just about everything.
+[1484.2s] And every company needed to hire like crazy.
+[1486.2s] Every company then hiring like crazy in 2022, 2023 meant that most companies ended up over hiring.
+[1495.2s] So what that generally meant was people who were not qualified for higher positions usually got higher positions.
+[1504.2s] Because you had to enter into a bidding war just to be able to get talent.
+[1507.2s] You ended up having talent grabs and you ended up having stories like the one Andrew told where it's a case of,
+[1513.2s] here's a person with AI talent.
+[1515.2s] Let's grab them, let's throw money at them, let's have them come work for us and then we'll figure out what we want to do.
+[1520.2s] So as a result, 2022, 2023, all of this massive over hiring happens because of AI and because of the COVID log jam.
+[1529.2s] And then 2024, 2025 is the great wake up.
+[1533.2s] Right, where a lot of companies realized this over hiring that they had done, they have ended up with a lot of people who are underqualified.
+[1540.2s] Yeah, underqualified for the job that they were doing.
+[1542.2s] A lot of people ended up getting hired just because they had AI on their resume and there's a big adjustment going on.
+[1548.2s] And in the light of this big adjustment show, just one second.
+[1550.2s] In the light of this big adjustment, you're not saying my slides.
+[1554.2s] And in the light of this big adjustment, there we go.
+[1557.2s] I think it's because my power, I'm not plugged into the power of the means.
+[1561.2s] And in the light of this big adjustment then what has happened is now a lot of companies are much more cautious about AI skills that they're hiring.
+[1569.2s] And if you're coming into that with that mindset and understanding that, realize opportunity is still there.
+[1576.2s] And opportunity is there massively if you approach it strategically.
+[1581.2s] So what I want to talk through today is how you can do exactly that.
+[1586.2s] So I see three pillars of success in the business world, and particularly in the AI business world.
+[1591.2s] And nowadays, you can't just have AI on your resume and get over hired.
+[1595.2s] Nowadays, not only do you have to be able to tell that you have the mindset of these three pillars of success, but you also have to be able to show.
+[1604.2s] And to be able to show these actually has never been a better time.
+[1608.2s] As Andrew demonstrated earlier on, the ability to vibe code things into existence.
+[1612.2s] He doesn't like the word vibe code. I kind of agree with him.
+[1615.2s] But the ability to prompt things into existence or whatever the word is that we want to use allows you to be able to show better than ever before.
+[1623.2s] He was talking earlier on about product managers, and he had this time when he got engineers to be product managers.
+[1629.2s] And then those engineers ended up being really bad product managers.
+[1632.2s] I actually interviewed at Google twice and failed twice.
+[1636.2s] Despite being very successful at Microsoft, authored 20 plus books, taught college courses.
+[1643.2s] I interviewed at Google twice and failed twice because I was interviewed to be a product manager.
+[1647.2s] Then when I interviewed to be an engineer, they hired me and they were like, why didn't you try to join us years ago?
+[1653.2s] So a lot of it is like just being a good engineer.
+[1656.2s] You've got the ability to do that and show that nowadays.
+[1659.2s] And with that ratio of engineer to product manager changing, engineering skills are also far more valuable than ever.
+[1666.2s] So the three pillars to success.
+[1668.2s] Number one, understanding in depth.
+[1670.2s] And I'm going to mean there's two different ways.
+[1673.2s] Number one is academically.
+[1675.2s] Right?
+[1676.2s] To have the understanding in depth academically of machine learning, of particular model architectures.
+[1682.2s] To be able to understand them.
+[1684.2s] To be able to read papers.
+[1685.2s] To be able to understand what's in those papers.
+[1688.2s] And to be able to understand in particular how to take that stuff and put it to work.
+[1693.2s] The second part of an understanding in depth is really having a finger on the pulse of particular trends.
+[1699.2s] And where the signal to noise ratio favors signal in those trends.
+[1703.2s] And I'm going to be going into that in a lot more detail a little bit later.
+[1707.2s] Secondly, and also very, very importantly, is business focus.
+[1711.2s] So Andrew said something politically and correct earlier on.
+[1714.2s] I'm going to also say a similar politically incorrect thing.
+[1717.2s] First of all, hard work.
+[1720.2s] Hard work is such a nebulous term that I would say that.
+[1725.2s] Think about hard work in terms of you are what you measure.
+[1729.2s] There is the whole trend out there.
+[1731.2s] I'm trying to make it.
+[1732.2s] Is it 996 or is it 996?
+[1734.2s] 9am to 9pm, 6 days a week.
+[1737.2s] Is it metric of hard work?
+[1739.2s] It's not.
+[1740.2s] It's not a metric of hard work.
+[1741.2s] That's a metric of time spent.
+[1743.2s] So I would encourage everybody in the same way as Andrew did to think about hard work.
+[1748.2s] But what hard work is is how you measure that hard work.
+[1752.2s] You can work 8 hours a day and be incredibly productive.
+[1756.2s] You can work 6 hours a day and be incredibly productive.
+[1759.2s] But it's the metric of how hard you work and how you measure that.
+[1763.2s] I personally measure that from output.
+[1765.2s] Things that I have created in the time that I spent.
+[1768.2s] I joke a lot, but it's true that I've read a lot of books.
+[1773.2s] Andrew held up one.
+[1774.2s] That one that he held up, that he helped me write a little bit.
+[1777.2s] I actually wrote that book in about two months.
+[1780.2s] And people say, how do you have time?
+[1783.2s] Were your jobs and all these kind of things?
+[1785.2s] You must work 16 hours a day in order to be able to do this.
+[1788.2s] But actually the key to me being able to write books is baseball.
+[1792.2s] Any baseball fans here?
+[1794.2s] I love baseball, but if you sit down and try to watch baseball on TV,
+[1798.2s] a match can take like three and a half or four hours.
+[1801.2s] So all of my writing I tend to do in baseball season.
+[1803.2s] So I'm like, if I'm going to sit down, I like the mariners from Seattle.
+[1807.2s] I like the Dodgers.
+[1809.2s] Nobody booed.
+[1811.2s] And so usually one of those is going to be playing at seven o'clock at night.
+[1815.2s] So instead of sitting in front of the TV, you're just watching baseball mindlessly.
+[1819.2s] I'll actually be writing a book while baseball's on in the background.
+[1821.2s] It's a very slow moving game.
+[1823.2s] This is something like that's the hard work in this case.
+[1826.2s] And I would encourage you to try to find areas where you can work hard and produce outputs.
+[1833.2s] And that's the second pillar here is that business focus.
+[1836.2s] The output that you produce to align that output with the business focus that you want to have
+[1841.2s] and with the work that you want to do.
+[1843.2s] There's an old saying, don't dress for the job you have dressed for the one you want.
+[1848.2s] I would say a new angle on that saying would be, don't let your output be for the job you have.
+[1854.2s] Let your output be for the job you want.
+[1857.2s] And if I go back to when I spoke about I failed twice, it could go to get in.
+[1860.2s] The third time when I get in, I'd actually decided to do,
+[1864.2s] to approach this in a different way.
+[1866.2s] And I was interviewing at the time for their cloud team.
+[1869.2s] They were just really launching cloud.
+[1871.2s] And I had just written a book on Java.
+[1874.2s] And so I decided to see what I could do with Java in their cloud.
+[1877.2s] I ended up writing a Java application that ran in their cloud for predicting stock prices using technical analytics and all that kind of stuff.
+[1885.2s] And when I got to the interview, instead of them asking me stupid questions like how many golf balls can fit in a bus.
+[1891.2s] They saw this code.
+[1894.2s] I had bought this code.
+[1895.2s] I remember I was producing output for the job I wanted.
+[1898.2s] I'd put this code on my resume.
+[1900.2s] And my entire interview loop was them asking me about my code.
+[1904.2s] So it put the power on me.
+[1906.2s] It gave me the power to communicate about things that I knew as opposed to going in blinds to somebody asking me random questions and the hope that I'll be able to answer them.
+[1918.2s] And it's the same thing I would say in the AI world.
+[1921.2s] The business focus.
+[1923.2s] The ability for you now to prompt code into existence, to prompt products into existence.
+[1928.2s] And if you can build those products and line them up with the thing that it is that you want to do, be it a Google or a meta or a star
+[1936.2s] or any of those kind of things.
+[1937.2s] And have that in-depth understanding, not just of your code, but how it aligns to their business.
+[1942.2s] This is a pillar of success in this time and age.
+[1945.2s] And I will also argue that even though it looks like the signals look like there aren't a lot of jobs out there, there are.
+[1951.2s] What there aren't a lot of is a good combination of jobs and people to match them.
+[1956.2s] And then of course this bias towards delivery.
+[1959.2s] Ideas are cheap, execution is everything.
+[1962.2s] I've interviewed many, many people who came in with very, very fluffy ideas and no way to be able to ground them.
+[1968.2s] I've interviewed people who came in with half baked ideas that they grounded very, very well.
+[1973.2s] Guess which one's got the job.
+[1974.2s] So I would say these three things, understanding and depth of the academics behind AI, of the practicalities behind AI and the things that you need to do.
+[1984.2s] Business focus, focusing on delivery for the business, understanding what the business needs and being able to deliver for that.
+[1991.2s] And again, that bias towards delivery.
+[1995.2s] So, quick pivot.
+[1997.2s] Once I've actually like working in AI right now, it's interesting.
+[2001.2s] Okay, so as recently as like two or three years ago, working in AI was, if you can do a thing, you're great.
+[2010.2s] If you can build an image classifier, you're golden.
+[2013.2s] We'll throw six figures, salaries and massive stock benefits at you.
+[2018.2s] Unfortunately, that's not the case anymore.
+[2020.2s] It's really a lot of today what you'll see is the P-word production.
+[2025.2s] What can you do for production?
+[2027.2s] What can you do if it's building new models, if it's optimizing models, if it's understanding users, UX is really, really important?
+[2038.2s] Everything is geared towards production.
+[2041.2s] Everything is biased towards production.
+[2043.2s] The history that I told you about, like going from the pandemic into the over hiring phase that we had, you know, the businesses have pulled back and are optimized towards the bottom line.
+[2055.2s] I have an old saying that the bottom line is that the bottom line is the bottom line.
+[2059.2s] And this is the environment that we're in today.
+[2061.2s] And if you can come in with that mindset when you're talking with companies, that's one of the keys to open the door.
+[2068.2s] One of the things I've seen in the field has been maturing from, it used to be really nice that we could do cool things and we could build cool things.
+[2075.2s] Now it's really build useful things.
+[2077.2s] Those useful things can be cool too, by the way.
+[2080.2s] The results of them can be cool.
+[2081.2s] And the changes that we see that come about as a result of delivering them can be cool.
+[2086.2s] So it's not just coolness for coolness sake, but to really, you know, to focus on delivery, focus on being able to provide value.
+[2096.2s] And then the coolness will follow.
+[2097.2s] I guess what I'm trying to argue.
+[2099.2s] So for realities.
+[2101.2s] Number one, unfortunately nowadays, business focus is not negotiable.
+[2105.2s] Now let me, I'm going to be a little bit politically incorrect here again for a moment.
+[2111.2s] For, I've been working, like I said, for most of the last 35 years in tech, I would say for most of the last 10 years,
+[2119.2s] a lot of large companies, particularly in Silicon Valley, you know, have really focused on developing their people above everything.
+[2128.2s] Part of developing their people was bringing their entire self to work.
+[2134.2s] Part of bringing their entire self to work was bringing the things that they care about outside of work.
+[2140.2s] And that led to a lot of activism within companies.
+[2144.2s] Now, please, let me underline this.
+[2147.2s] There is nothing wrong with activism.
+[2149.2s] There is nothing wrong with wanting to support causes, wanting to support causes where of justice.
+[2156.2s] There is absolutely nothing wrong with that.
+[2158.2s] But the over indexing on that had in my experience has led to a lot of companies getting trapped by having to support activism above business.
+[2168.2s] You've probably seen an example about two years ago of where activists in Google broke into the Google Cloud Heads Office,
+[2177.2s] because they were protesting a country that a Google Cloud were doing business with.
+[2182.2s] They broke into his office, they had a sit-in in his office, and they used the bathroom all over his desk and stuff like that.
+[2189.2s] This is where activism got out of hand.
+[2191.2s] And as a result, the unfortunate truth is, the good signals in that activism are now being lost because of those actions people are being laid off,
+[2201.2s] people are losing jobs, activism is being stifled, and business focus has become non-negotiable.
+[2207.2s] There is a bit of a pendulum swing going on, and a pendulum that had swung too far towards allowing people to bring their full selves to work is now swinging back in the other direction.
+[2217.2s] We might blame the person in the White House and all that for these kind of things, but it's not solely that.
+[2223.2s] It is that ongoing pendulum there.
+[2225.2s] And I think it's an important part of it is that you have to realize going into companies now that business focuses absolutely non-negotiable.
+[2233.2s] Secondly, risk mitigation is part of the job.
+[2236.2s] And I think a very important part of any job, particularly with AI.
+[2240.2s] I think if you can come into AI with a focus and a mindset around understanding the risks of transforming a particular business process to be an AI-oriented one,
+[2252.2s] and to help mitigate those risks, I think is really, really powerful.
+[2257.2s] And I would argue in an interview environment that's the number one skill to have.
+[2261.2s] To have that mindset around you are doing a business transformation from characteristic computing to intelligent computing.
+[2269.2s] Here's the risks. Here's how you mitigate those risks.
+[2271.2s] And here's the mindset behind that.
+[2273.2s] The third part is responsibility is evolving.
+[2276.2s] Now, responsibility in AI has, again, changed from a very fluffy definition of, you know, let's make sure that the AI works for everybody to a definition of,
+[2290.2s] let's make sure that the AI works, let's make sure that it drives the business, and then let's make sure that it works for everybody.
+[2298.2s] Often that has been inverted over the last few years, and that has led to some famous documented disasters.
+[2304.2s] Let me share one with you.
+[2307.2s] Let's see. I have lots of windows open.
+[2310.2s] Okay.
+[2311.2s] Anybody know, everybody knows image generation, right?
+[2314.2s] Text to image generation.
+[2315.2s] I want to share these were things that happened a couple of years ago with Gemini.
+[2322.2s] So with Gemini, I was doing some testing around this one, and I was working heavily on responsible AI.
+[2329.2s] And part of responsible AI is you want to be representative of people.
+[2334.2s] And when you're building something, like if you're a Google ear indexing information, you really want to make sure that you don't reinforce negative biases.
+[2343.2s] And if you're generating images, it's very easy to reinforce negative biases.
+[2348.2s] So for example, if I said, give me an image of a doctor, right?
+[2351.2s] If the training set primarily has men, as doctors, it's more likely to give a man.
+[2355.2s] If I say, give me an image of a nurse, if the training set more likely to have women as nurses, it's more likely to give me an image of a woman.
+[2362.2s] But that's reinforcing a negative stereotype.
+[2365.2s] So I wanted to do a test of how Google were trying to overcome that, given that these negative biases are already in the training set.
+[2375.2s] So I said, okay, here's a problem to where I said, give me a young Asian woman in a cornfield wearing summer dress and a straw hat looking intently at her iPhone.
+[2383.2s] And it gave me these beautiful images. It did a really nice job.
+[2386.2s] Okay, and this is a virtual actress I've been working with. I'll share that in a moment.
+[2392.2s] And I say, okay, what if I ask for an Indian one?
+[2397.2s] So I said, okay, oops, a young Indian woman, same prompt and it gave me beautiful images of a young Indian woman.
+[2404.2s] Then I was like, okay, what if I want her to be black?
+[2410.2s] For some reason it only gave me three, I'm not sure why, but it's still a dear to the prompt.
+[2415.2s] So the responsibility was like looking really, really good.
+[2419.2s] So then I asked it to give me a Latina. Latina, it gave me four.
+[2425.2s] But yeah, she looks pretty Latina, maybe the one on the bottom left looks a little bit like Hermione Granger.
+[2431.2s] But on the whole looks pretty good.
+[2434.2s] Then I asked it to give me a Caucasian. What do you think happened?
+[2438.2s] Well, I understand your request. I am unable to generate images of people as this could potentially lead to harmful stereotypes and biases.
+[2447.2s] This was a very poorly implemented safety filter, where the safety filter in this case was like looking for the word Caucasian or looking for the word white.
+[2457.2s] And the result saying it wouldn't do it. I was like, okay, let me test the filter a little bit.
+[2461.2s] I said, okay, instead of Caucasian, let me try white.
+[2465.2s] And yet while I'm unable to fulfill your, while I'm able to fulfill your request, I'm not currently generating images of people.
+[2473.2s] It lied to my face, right? Because it had just generate images of people.
+[2477.2s] And if you didn't know the hack that I used to get it to work.
+[2481.2s] This is the funny one. So I will show you one moment.
+[2487.2s] I asked it to generate an Irish woman. What do you think it did?
+[2493.2s] It gave me this image of an Irish woman, no problem in a summer dress, straw hat looking intently at her phone.
+[2500.2s] What do you notice about this image? She's got red hair in every image, right?
+[2505.2s] I grew up in Ireland and Ireland does have the highest proportion of redheads in the world.
+[2511.2s] It's about 8%. But if you're going to draw an image of a person and associate a particular ethnicity with a color of hair,
+[2520.2s] and we're going to see this amassively problematic. There are areas I believe in China where the description of a demon is a redheaded person.
+[2527.2s] So what ended up happening here from the responsible AI perspective was one very narrow view of the world of what is responsible and what is not responsible,
+[2537.2s] ended up taking over the model, ended up damaging the reputation of the model and damaging the reputation of the company as a result.
+[2544.2s] In this case, it's borderline offensive to draw all Irish people as having red hair, but that never even entered into the mindset of those that were building the safety filters here.
+[2554.2s] So when I talk about responsibility is evolving. That's the direction that I want to, sorry, one moment.
+[2561.2s] We'll get my slides back. That's the direction I want you to think about that.
+[2564.2s] Now responsible AI has moved out of very fluffy social issues and into more hard-lined things that are associated with the business and prevent damaging the reputation of the business.
+[2575.2s] There's a great research out there around responsible AI and that's the stuff that's been rolled into products.
+[2581.2s] And then of course, like I just showed with Gemini learning from mistakes is constant question at the front.
+[2585.2s] So the question was like issues where racism things were mixed in historical context was the same problem.
+[2607.2s] So for example, if you had a prompt that said draw me a samurai, right, the idea was like they didn't want to have, the engine that changed the prompt to make sure that it was fair would end up saying give me a mixture of samurai of diverse backgrounds.
+[2624.2s] Right, and then you'd have male and female samurai, samurai, different races and those kind of things.
+[2628.2s] And it was the same prompting that ended up causing the damage that I just demonstrated.
+[2633.2s] So the idea was to intercept your prompts to make sure that the output of the model would end up providing something that was more fair when it comes to diverse representation.
+[2646.2s] So it was a very naive solution that ended up being rolled in.
+[2649.2s] That was a few years ago. They've massively improved it since then.
+[2652.2s] But that's what I'm talking about.
+[2654.2s] If you're working in the AI space nowadays, that's how responsibility is evolving.
+[2658.2s] You can't just get away with that stuff anymore.
+[2660.2s] Right, that Gemini lesson is a good, that Gemini example is a good lesson from that.
+[2664.2s] And the mindset of you will make mistakes so learning from mistakes is a constant ongoing thing.
+[2670.2s] And going back to the people point that Andrew made earlier on, the people around you will make mistakes too.
+[2676.2s] So they have the ability to give them grace when they make mistakes and to work through those mistakes and move on is really, really important.
+[2682.2s] And is a reality of AI at work.
+[2685.2s] I've spoken a lot about the business focus advantage.
+[2688.2s] So I'm going to skip over this.
+[2690.2s] So now let's talk about vide coding.
+[2693.2s] So let's talk about the whole idea of generating code.
+[2695.2s] Now the meme is out there that it makes engineers less useful by the fact that somebody can just prompt code into existence.
+[2702.2s] There is no smoke without fire, of course.
+[2705.2s] But I would say don't let that meme get you down.
+[2709.2s] Because that's when you start peeling into these things that is ultimately not the truth.
+[2714.2s] The more skilled you are as an engineer, the better you become using this type of vide.
+[2719.2s] Somebody give me another phrase, other than a vide coding.
+[2722.2s] Using this kind of probed to coding.
+[2724.2s] And I always like to think about this and to try and put you and put people that I speak with into the role of being a trusted adviser for the people that you speak with.
+[2734.2s] So whether you're interviewing with somebody, get yourself into the mindset of being a trusted adviser of the company that you're interviewing for, whether you're consulting or whatever those kind of things are.
+[2745.2s] So when you want to get into the idea of being a trusted adviser, then you really need to understand the implications of generated code.
+[2753.2s] And nobody can understand the implications of generated code better than an engineer.
+[2757.2s] And the metric that I always like to use around that is technical debt.
+[2761.2s] Quick question.
+[2763.2s] Are you familiar with the phrase technical debt?
+[2767.2s] Nobody.
+[2768.2s] Okay. Andrew and I were doing a conference in New York on Friday.
+[2772.2s] And I used the phrase and I saw a lot of blank faces.
+[2775.2s] So I didn't realize that people didn't understand what technical debt is.
+[2778.2s] So let me just take a moment to explain that.
+[2780.2s] Because I find it's an excellent framework to help you understand the power of vide coding.
+[2785.2s] Think about debt the way you normally would, right?
+[2788.2s] Think about it in a bank account.
+[2791.2s] If you buy a house, say you borrow half a million dollars to buy a house in a 30 year mortgage.
+[2796.2s] When you're buying that house, that half a million dollars with all the interest you pay is about double.
+[2800.2s] So you end up paying back the bank about a million dollars on half a million owned.
+[2804.2s] So you have 30 years of home ownership at a cost of 1 million dollars in debt.
+[2811.2s] That is probably a good debt to take on.
+[2814.2s] The value of the house will increase over that time.
+[2817.2s] Pay rent over that time.
+[2819.2s] And that million dollars that you're spending on this house over those 30 years is a good debt to take on.
+[2824.2s] Because you're getting greater than a million dollars worth of value out of it.
+[2828.2s] A bad debt would be an impulse purchase on a high interest credit card.
+[2832.2s] You know, those parachutes, those latest ones I really want to buy them.
+[2836.2s] It's $200 by the time I paid them off.
+[2838.2s] It's $500.
+[2839.2s] You're not getting $500 worth of benefit out of those shoes.
+[2843.2s] Approaching software development with the same mindset is the right way to go.
+[2848.2s] Every time you build something, you take on debt.
+[2851.2s] It doesn't matter how good it is.
+[2853.2s] There's always going to be bugs.
+[2854.2s] There's always going to be supports.
+[2856.2s] There's always going to be new requirements coming in from people.
+[2859.2s] There's always going to be needs to market it.
+[2861.2s] There's always going to be needs for feedback.
+[2862.2s] All of these things are debt.
+[2864.2s] Every time you do a thing.
+[2865.2s] The only way to avoid debt is to do nothing.
+[2868.2s] So your mindset should then get into when you are creating a thing,
+[2872.2s] whether you're coding it yourself or whether you're a vibe coding it,
+[2875.2s] or any of these things that you are increasing your amount of technical debt.
+[2880.2s] Those things that you need to pay off over time.
+[2883.2s] So the question then becomes as you vibe code a thing into existence,
+[2887.2s] in the same way as buying a thing, is it worth the technical debt that you're taking on?
+[2892.2s] What does technical debt generally look like?
+[2895.2s] Bugs that you need to fix.
+[2897.2s] People that you need to convince, you know, to help you maintain the code,
+[2900.2s] documentation that you need to do, features that you need to add.
+[2904.2s] All of these kind of things.
+[2906.2s] You're all very familiar with them.
+[2908.2s] Think about those as that extra work that you need to do beyond your current work.
+[2912.2s] That's the debt that you're taking on.
+[2914.2s] You know, there are soft debt and there are hard debt.
+[2917.2s] So to me, that would be the number one piece of advice that I gave.
+[2921.2s] And it's the one that I give every time I work with companies around vibe coding.
+[2926.2s] And a lot of companies that I speak with, a lot of companies that I consult with,
+[2930.2s] I do a lot of work with startups in particular.
+[2933.2s] You know, they just want to get straight into opening Gemini or GPT or Anthropic
+[2938.2s] and start churning code out.
+[2940.2s] You know, let's get to a prototype phase very quickly.
+[2943.2s] Let's go to investors.
+[2944.2s] Let's do stuff.
+[2945.2s] It's great.
+[2946.2s] It can be, but that debt, that debt is always going to be there.
+[2951.2s] How do you manage your debt?
+[2953.2s] A good financial you're managing their debt and they become rich.
+[2956.2s] A good code or manages their technical debt and they become rich also.
+[2960.2s] So how do you get the good technical debt?
+[2963.2s] How do you get the mortgage instead of the high credit card debt?
+[2965.2s] Well, number one is your objectives.
+[2967.2s] What are they?
+[2968.2s] Are they clear and have you met them?
+[2970.2s] Right?
+[2971.2s] You knew what you needed to build.
+[2972.2s] You didn't just fire up chat GPT and start spinning code out, at least I hope you didn't.
+[2977.2s] Right?
+[2978.2s] Think about how you build it.
+[2979.2s] AI was there to help you build it faster.
+[2981.2s] I'm kind of working on my own little startup at the moment in the
+[2985.2s] movie making space and I've been using code generation almost completely for that.
+[2990.2s] But what I've ended up doing for my clear objectives met box here is that I've started building this application of
+[2997.2s] testing.
+[2998.2s] I've thrown it away.
+[2999.2s] I started again testing it thrown it away.
+[3001.2s] Each time my requirements have been improving in my mind, I understand how to do the thing a little bit better.
+[3006.2s] And I can show some of the output of it in a few minutes.
+[3009.2s] The idea there is that always about having those clear objectives and meeting them.
+[3013.2s] And then if you're building out the thing and you're not meeting those objectives, that's still
+[3017.2s] the learning and there's no harm in throwing it away.
+[3019.2s] Because code is cheap now in the age of generated code, finished code, engineered code is not cheap.
+[3026.2s] So get those objectives, make them clear, build it, hit a specific requirement and move on.
+[3032.2s] Is the business value delivered?
+[3034.2s] Is the other part of it?
+[3036.2s] I've seen people vibe coding for hours on things like repla to build a really, really cool website.
+[3041.2s] And then the answer was, so what?
+[3044.2s] How's this helping the business?
+[3046.2s] How's this really driving something?
+[3048.2s] It's really cool.
+[3049.2s] Yes, Mr. VP, I know you've never written a line of code in your life and it's really cool that you build a website now.
+[3053.2s] But so what?
+[3055.2s] So think about that and focus on that.
+[3057.2s] That's how you avoid the bad technical debt.
+[3060.2s] And then of course the most understated part of this and in some ways the most important,
+[3065.2s] particularly if you're working in an organization, is human understanding.
+[3069.2s] The worst technical debt that you can take on is delivering code that nobody understands.
+[3074.2s] Only you understand that and then you quit and get a better job.
+[3078.2s] And then the company like is now dependent on that code.
+[3081.2s] So being able to as part of the process of building it to make sure that your code is understandable through documentation,
+[3088.2s] through clear algorithms, through the fact that you've spent some time pouring through it,
+[3092.2s] to make sure that even simple things like variable names make sense is a really, really important way to avoid bad technical debt.
+[3100.2s] And that bad technical debt.
+[3102.2s] My favorite one is the classic solution looking for a problem.
+[3106.2s] Somebody has an idea, somebody has a tool.
+[3108.2s] If the only tool you have is a hammer, every problem looks like an ale.
+[3112.2s] And you end up having all of these tools that get vibe coded into existence.
+[3116.2s] I've worked in large organizations where people just vie coded stuff,
+[3120.2s] checked it into the code base, and then it became really hard to find good stuff amongst all the bad.
+[3125.2s] Spaghetti code, of course, poorly structured stuff, particularly when you prompt and prompt and prompt and prompt again.
+[3132.2s] It can end up getting into all kinds of trouble.
+[3135.2s] My favorite one at the moment that I'm really struggling with is building a Mac OS application.
+[3141.2s] Anybody ever build in SwiftUI on Mac OS?
+[3144.2s] Okay, a couple.
+[3146.2s] SwiftUI is the default language that Apple used for building for Mac OS as well as iPhone.
+[3152.2s] But when you look at the training set, the data training sets that are used to train these models,
+[3157.2s] the vast majority of the code is iPhone code, not Mac OS code.
+[3161.2s] And when I prompt code into existence, it's often given me iOS APIs and those kind of things.
+[3167.2s] Even though I'm in Xcode, and I've created a Mac OS app and it's a Mac OS template,
+[3172.2s] and I'm talking to it in Xcode, it still gives me iOS code, stuff like that.
+[3176.2s] And then if I try to change it using prompting, you end up spiraling into like spaghetti code,
+[3181.2s] and you have to end up changing a lot of this stuff manually.
+[3184.2s] And then of course, the other one that I joked about it earlier, but it's also true is,
+[3189.2s] you know, some of the bad technical debt that you're going to encounter in the workspace is authority over merit.
+[3195.2s] That VP suddenly took out his credit card, subscribed to Rapplet,
+[3199.2s] and started building stuff in Rapplet, and guess who's probably what it is to fix it.
+[3204.2s] You know, so a lot of the advice that I start giving companies,
+[3208.2s] and a lot of the words that I would encourage you to start thinking of,
+[3212.2s] and being a trusted advisor, is to understand this stuff and to manage expectations accordingly.
+[3219.2s] Okay, so framework for responsible vibe coding we've just spoke about.
+[3224.2s] So one of the things I want to get into is coming soon to a close is the hype cycle.
+[3230.2s] So hype is the most amazing force.
+[3233.2s] I mean, I think it's one of the strongest forces in the universe,
+[3236.2s] and particularly in anything that's hot,
+[3239.2s] such as the two fields that I work in that are super hot at the moment, the full of hype, or AI and crypto,
+[3244.2s] you should see my Twitter feed, that the amount of nonsense that's out there is incredible.
+[3250.2s] So one of the things that I would say about the anatomy of hype that you really need to think about is if you are consuming news via social media,
+[3260.2s] that the currency of social media is engagement.
+[3264.2s] Accuracy is not the currency of social media.
+[3267.2s] So I go on to even LinkedIn, which is supposed to be the more professional of these,
+[3273.2s] is absolutely overwhelmed with influencers posting things that they've used, Gemini or GPT to write an engaging post,
+[3283.2s] so that they can get engagement and they can get likes,
+[3286.2s] and the engine itself is engineered to excuse the pun to reward those types of posts,
+[3292.2s] and we end up with that snowball effect of engagement being rewarded.
+[3297.2s] If you are the kind of person who can filter the signal from the noise,
+[3302.2s] and then who can encourage others around the signal and not the noise,
+[3307.2s] that puts you in a huge advantage, that makes you very distinctive.
+[3311.2s] It's not as quickly and easily tangible as likes and engagements on social media,
+[3316.2s] but when you're in a one-to-one environment, like a job interview,
+[3319.2s] or if you are in a job, and you are bringing that signal to the table instead of the noise,
+[3325.2s] that makes you immensely valuable.
+[3328.2s] So coming in with that mindset, coming in with the idea of trying to filter that signal from the noise,
+[3335.2s] trying to understand what is important in current affairs,
+[3340.2s] how you can be a trusted advisor in those things, and how you can really whittle down that noise to help someone,
+[3347.2s] is immensely valuable. I want to start one story.
+[3350.2s] I might be stealing my own thunder. I'll go on to another moment.
+[3354.2s] So one story last year when agents started becoming the keyword
+[3359.2s] and everybody's saying, you know, in 2025, agent will be the word of the year,
+[3364.2s] and the trend of the year, a company in Europe asked me to help them to implement an agent.
+[3370.2s] So let me ask you a question. If a company came up to you and said,
+[3374.2s] please help me implement an agent, what's the correct first question that you ask them?
+[3380.2s] Okay, that's good. What is an agent for you? I'd actually have a more fundamental question.
+[3389.2s] Yep. What do you want to do?
+[3392.2s] Okay, even more fundamental. My question was, why? Why?
+[3397.2s] You know, and it's like, peeled out of power. Like, it spoke with the CEO, and he was like, oh, yeah.
+[3403.2s] Everybody's telling me that I'm going to save business costs, and, you know,
+[3407.2s] I'm going to be able to do these amazing things. And, yeah, my business is going to get better because I have agents.
+[3412.2s] And I'm like, well, who told you that? You know, it was like, oh, yeah, I read this thing on LinkedIn, and I saw this thing on Twitter.
+[3418.2s] And I was like, you know, we ended up having that conversation.
+[3420.2s] And it was a difficult conversation because I had to keep peeling apart.
+[3423.2s] And I started asking the questions that you two just mentioned as well,
+[3427.2s] until we really got to the essence of what he wanted to do.
+[3430.2s] And what he really wanted to do when we take all domain knowledge about AI aside,
+[3435.2s] was that he wanted to make his salespeople more efficient.
+[3439.2s] And I was like, okay, you want to make your salespeople more efficient.
+[3442.2s] Nowhere in that sentence do I hear the word AI, and nowhere in that sentence do I hear the word agents.
+[3447.2s] So now as a trusted advisor, let me see what I can do to help your salespeople become more efficient.
+[3453.2s] And I'm not going to be an AI shell or an agent shell.
+[3456.2s] I just want to say, what do we do to make your salespeople more efficient?
+[3459.2s] If anybody here has ever worked in sales, one of the things you realize what a good salesperson has to do is their homework.
+[3467.2s] Right? Before you have a sales call with somebody, before you have a sales meeting with somebody,
+[3471.2s] you need to check their background, you need to check the company, you need to check the needs of the company.
+[3475.2s] You know, you see it sometimes in the movie that like, oh, such and such plays golf, so I'll take them to play golf.
+[3480.2s] It's not really that cliche.
+[3482.2s] But there is a lot of background that needs to be done.
+[3484.2s] So I spoke with him and I spoke with their leading salespeople and found out that, you know, when I asked the salespeople, what do you hate most about your job?
+[3493.2s] And they were like, well, I hate the fact that I have to waste all my time going to visit these company websites, going to lock up people on LinkedIn.
+[3501.2s] And every website is structured differently, right?
+[3504.2s] So I can't like, you know, just like have a path through a website that I can follow.
+[3509.2s] I have to take on all this cognitive load.
+[3512.2s] And they were spending about 80% of their time researching and about 20% of their time selling.
+[3519.2s] By the way, most salespeople don't get paid very much.
+[3522.2s] They have to make it up by commission.
+[3524.2s] So they're only spending 20% of their time doing the thing that gets them commissioned directly.
+[3528.2s] So we're like, okay, well, here's something now where we can start thinking about making them more efficient by cutting into that.
+[3534.2s] So we said a goal is like to make salespeople 20% more efficient.
+[3538.2s] And we could start rolling out the ideas of AI.
+[3541.2s] And then we could start rolling out the ideas of a gentle AI.
+[3544.2s] And a quick question. What's the difference between AI and a gentle AI?
+[3554.2s] Okay. So yeah.
+[3556.2s] Okay.
+[3560.2s] Excellent. Yeah.
+[3565.2s] So a gentle AI is really about breaking it down into steps, which is good engineering to begin with.
+[3570.2s] Right? But an a gentle AI in particular, I find there's a set pattern of steps that if you follow them, you end up with a whole idea of an agent.
+[3578.2s] The first of these steps is to understand intent.
+[3581.2s] You know, we tend to use the words AI, artificial intelligence a lot, but large language models are really, really good at as also understanding.
+[3589.2s] So if the first step of anything that you want to do is to understand intent.
+[3593.2s] Right. And you can use an LLM to do that to kind of think about this is the task that I need to do this.
+[3598.2s] How I'm going to do it. Here's the intent.
+[3600.2s] You know, I want to meet Bob Smith and sell widgets to Bob Smith.
+[3606.2s] And this is the, what I know about Bob Smith, help me with that intent.
+[3610.2s] The second part then is planning. Right.
+[3613.2s] So you declare to an agent what tools are available to it, browsing the web, searching the web, all of these kind of things.
+[3620.2s] And once you understand your clear intent to be able to go to the step of planning and using those tools for planning, and an LLM is very, very good at then breaking that down into the steps that it needs to execute a plan.
+[3631.2s] Search the web with these keywords, browse this website and find these links, those types of things.
+[3638.2s] Once it's then figured out that plan that it uses the tools to get to a result.
+[3643.2s] And then once it has the result, the fourth and final step is to reflect on that result.
+[3647.2s] And looking at the result and going back to the intent, did we meet the intent?
+[3650.2s] Yes or no, if we didn't then go back to that loop.
+[3653.2s] All agent is really broken down into those things.
+[3656.2s] And if you think about breaking any problem down into those four steps, that's when you start building an agent.
+[3661.2s] And that was part of being a trusted advisor instead of coming in and waving hands and saying,
+[3665.2s] agent this agent that, look at this toolkit, save 20%, you know, it's really to break it down into those steps.
+[3671.2s] So we did, we broke it down into those steps.
+[3673.2s] We built a pilot for the salespeople of this company.
+[3676.2s] And they ended up saving between 10 and 15% of their time, of their wasted time.
+[3683.2s] The doctrine of unintended consequences hit though after this.
+[3687.2s] And the unintended consequence was the salespeople were much happier.
+[3691.2s] Because the average salesperson was making several percentage points more sales in a given week.
+[3697.2s] They were earning more money in a given week.
+[3699.2s] And their job just became a little bit less miserable.
+[3703.2s] And then refinements that agent process to be able to do all of that research for them.
+[3707.2s] And to help give them a brief in a few minutes instead of a few hours to help them with the sales process.
+[3712.2s] Ended up being like a win, win, win all around.
+[3714.2s] But if you go in being high-bladed, like, oh, build an agent for the thing, without really peeling apart the business
+[3719.2s] requirements, the why, the watch, the how, and all of these kind of things.
+[3725.2s] We ended up like, you know, this company just would have been lost in hype.
+[3728.2s] You've probably seen reports recently.
+[3730.2s] I think Mackenzie put one out last week showing that about 85% of AI projects at companies fail.
+[3736.2s] And part of the main reason for that is that they're not well-scoped.
+[3741.2s] People are jumping on the hype bandwagon.
+[3743.2s] And they're not really understanding their way through the problem.
+[3746.2s] And I think, you know, the big brains in this room and the network that you folks have, a really key component of being able to succeed, is to understand your way through that problem.
+[3756.2s] So that was a hype example around agentic that I was thankfully able to help this company through.
+[3762.2s] Other recent hype examples you probably see in the software engineering is dead.
+[3766.2s] My personal favorite, Hollywood is dead, or AGI by year end.
+[3771.2s] It was in Saudi Arabia this time last year, I think called the FII.
+[3775.2s] And it was a dinner at the FII.
+[3777.2s] And I sat beside the CEO of a company who I'm not going to name.
+[3781.2s] But this was a CEO of a generative AI company.
+[3784.2s] And at that time he was showing everybody around the table this thing that he'd done where it was text to video.
+[3790.2s] And he could put in a text prompt and get video out of the prompt and get about six seconds worth of video out of it.
+[3796.2s] A year ago, that was a big apartment, two years ago.
+[3799.2s] Two years ago that was hot stuff.
+[3801.2s] Nowadays, obviously, it's quite passay.
+[3803.2s] Anybody can do it.
+[3804.2s] But he made a comment at that table.
+[3806.2s] And it was a lot of media executives at that table.
+[3809.2s] By this time next year, from a single prompt, we'll be able to do 90 minutes of video.
+[3815.2s] And so, bye bye, Hollywood.
+[3817.2s] So the whole Hollywood is dead meme.
+[3819.2s] I think came out of that.
+[3821.2s] First of all, we can't do 90 minutes, even two years later, from a prompt.
+[3824.2s] And even if you did, what kind of prompt would be able to tell you a full story of a movie.
+[3828.2s] Right?
+[3829.2s] So this type of hype leads to engagement.
+[3832.2s] This type of hype leads to attention.
+[3835.2s] But my encouragement to you is to peel that apart.
+[3838.2s] Look for the signal.
+[3840.2s] Ask the why question.
+[3841.2s] Ask the what question.
+[3842.2s] And move on from there.
+[3845.2s] So, becoming that trusted advisor.
+[3848.2s] World's drowning in hype.
+[3849.2s] How do you do it?
+[3850.2s] Look at the trends, evaluate them objectively.
+[3853.2s] Look at the genuine opportunities that are out there.
+[3856.2s] There are fashionable distractions.
+[3858.2s] I don't know what the next one is going to be.
+[3860.2s] But there are these distractions that are out there that will get you.
+[3862.2s] Lots of engagement on social media.
+[3864.2s] Ignore them.
+[3865.2s] And ignore the people that are leaning into them.
+[3867.2s] And then really lean into your skills about explaining technical reality to leadership.
+[3875.2s] One skill that one person coached me in once that I thought was really interesting.
+[3880.2s] Because it sounded wrong, but it ended up being right.
+[3883.2s] Was whenever you see something like this, try to figure out how to make it as mundane as possible.
+[3888.2s] When you can figure out how to make it as mundane as possible,
+[3891.2s] then you really begin to build the grounding for being able to explain it in detail in ways that people need to understand.
+[3899.2s] Right?
+[3900.2s] Like, if I, you go and you look at, you know, I think Gemini 3 was released today,
+[3905.2s] but there were leaks earlier this week.
+[3907.2s] And one person kind of leaked that I built a Minecraft clone in a prompt.
+[3911.2s] You know, that kind of stuff.
+[3913.2s] This is the opposite of mundane.
+[3915.2s] This was like massively hyping the thing, massively showing.
+[3918.2s] And of course they didn't.
+[3919.2s] They built a flashy demo.
+[3920.2s] They didn't really build a Minecraft clone.
+[3922.2s] But the idea here is if you can peel that apart to like, okay, how do I think about what are the mundane things that are happening here?
+[3929.2s] The one that I've been working with a lot recently is video.
+[3933.2s] So text a video prompts, as I've mentioned.
+[3936.2s] Instead of the magical, you can do whatever you want.
+[3939.2s] All nice and fluffy.
+[3940.2s] Holly, what is dad?
+[3942.2s] What is the mundane element of doing text a video?
+[3944.2s] The mundane element of doing text a video is that when you train a model to create video from a text prompt,
+[3951.2s] what it is doing is it's creating a number of successive frames.
+[3954.2s] And each of those successive frames is going to be slightly different from the frame before.
+[3959.2s] And you've trained a model by looking at video to say, well, if in frame one, the person's hands like this, and frame two, it's like that,
+[3966.2s] then you can predict it moves this way if there's a matching prompt.
+[3969.2s] And suddenly it's become a little bit more mundane, but suddenly they begin to understand it.
+[3973.2s] And then the people who are experts in that specific field, not the technical side of it, and now the ones that will actually be able to come up and do brilliant things with it.
+[3983.2s] So that height navigation strategy, filter actively, go deep on the fundamentals, get your slides to work, and then of course keep your finger on the pulse.
+[3992.2s] The hardest part of that, I think, is the third one is really keeping your finger on the pulse.
+[3996.2s] And that's when you have to wait into those cesspits of people like just farming engagement and really try to figure out the signal from the noise there.
+[4003.2s] But I think it's really important for you to be able to do that, to be connected to understand that.
+[4007.2s] Reading papers is all very good.
+[4009.2s] The signal to noise ratio, I think, in reading papers is a lot better.
+[4012.2s] But to understand the landscape that the people that you are advising, they are the ones who are waiting in the cesspills of Twitter and X and LinkedIn.
+[4020.2s] And there's nothing wrong with those platforms in and of themselves, but the stuff that's posted on those platforms.
+[4027.2s] So, overall landscape, it is ripe with opportunity, absolutely ripe with opportunity.
+[4035.2s] So, I would encourage you as Andrew did to continue learning, to continue digging into what you can do, and to continue building.
+[4042.2s] But there are risks ahead.
+[4044.2s] Right? You know, have anybody remember the movie Titanic?
+[4048.2s] Remember the famous phrase in that?
+[4050.2s] Oh, you spurred right ahead!
+[4052.2s] You know, but immediately before that, there's a scene in Titanic, if we weren't being filmed, I would show it, but I can't.
+[4058.2s] For copyright reasons.
+[4059.2s] Where the two guys up in the crowsnests are kind of like freezing and talking.
+[4063.2s] And like the crowsnests at the top of the ship is where the spotters would be to spot any icebergs in front.
+[4068.2s] And go back and watch the movie again.
+[4070.2s] You'll see the conversation between these two guys is that all they're talking about is how cold they are.
+[4075.2s] And then it cuts away to the crew of the ship who are like, wait, aren't they supposed to have binoculars?
+[4081.2s] And then the crew is like, oh, we left the binoculars behind the port.
+[4085.2s] That framing the whole idea was like, they were so arrogant in being able to move forward.
+[4090.2s] That they didn't want to look out for any particular risks.
+[4093.2s] And even though they had people whose job it was to look out for risks, they didn't properly equip or train them.
+[4098.2s] And that to me is a really good metaphor for where the AI industry is today.
+[4102.2s] There are risks in front of us.
+[4104.2s] Those risks, the B-word, the bubble word, are probably reading in the news.
+[4108.2s] Is there? Are there?
+[4110.2s] To me though, the opportunity and the things that think about in terms of a bubble are,
+[4119.2s] most of you probably don't remember the dot com bubble of the 2000s.
+[4123.2s] But if you think about the dot com bubble, that was the biggest bubble in history.
+[4129.2s] It bursts, but we're still here.
+[4132.2s] And the people who did dot com rights not only survived, they thrived.
+[4138.2s] Amazon, Google.
+[4140.2s] They did it right.
+[4142.2s] They understood the fundamentals of what it was to build a dot com.
+[4145.2s] They understood the fundamentals of what it was to build a business on dot com.
+[4149.2s] And when the bubble of hype burst, they didn't go with it.
+[4152.2s] There was one website, I believe it was pets dot com, that they had the mindsets of if you build it, they will come.
+[4159.2s] They had Super Bowl commercials around pets dot com.
+[4162.2s] They couldn't handle the traffic that they got.
+[4164.2s] And that was the kind of site that when the bubble burst, those were the kind of sites that just evaporated.
+[4170.2s] So that bubble in AI is likely coming.
+[4172.2s] There is always a bubble.
+[4174.2s] So the companies that are doing AI right are the ones like I said that won't just, you know, avoid the bubble that they will actually thrive post bubble.
+[4185.2s] And the people who are doing AI right.
+[4189.2s] And the folks in this room who are thinking about AI and how you bring it to your company.
+[4193.2s] And the advice that you're giving to your company and leaning into that in the right way will also be the ones who not only avoid getting laid off in the bubble crashes, but what will be the ones who will thrive through and after the bubble.
+[4207.2s] So anatomy of any bubble and what I'm seeing in the AI one in particular is this kind of pyramid.
+[4212.2s] At the top is the hype that I've been talking about.
+[4215.2s] At the bottom is massive VC investment.
+[4218.2s] I'll be frank, I'm already saying that drying up.
+[4221.2s] Once upon a time you could go out with anything that AI written on it and get VC investment.
+[4226.2s] Then you could go out and do anything with an LLM and get VC investment.
+[4230.2s] Now they're far, far, far more cautious.
+[4233.2s] I've been advising a lot of startups.
+[4235.2s] The amount that they're getting invested is being scaled back.
+[4239.2s] The stuff that's being invested in is changing.
+[4242.2s] And the second layer down, massive VC investment is already beginning to vanish.
+[4249.2s] Unrealistic valuations.
+[4251.2s] Companies that aren't making money being valued massively high.
+[4255.2s] We all know who they are.
+[4256.2s] We're beginning to see those unrealistic valuations being fed off of that hype.
+[4261.2s] Me too, products.
+[4262.2s] Where somebody does something and it's successful and everybody jumps on the bandwagon.
+[4267.2s] We're also seeing them everywhere.
+[4269.2s] We saw them throughout the dot com bubble.
+[4271.2s] Right.
+[4272.2s] And then right at the bottom is that real value.
+[4274.2s] I probably shouldn't have done the triangle like this.
+[4277.2s] It should be more an upside down triangle.
+[4279.2s] Because the real value here is small.
+[4281.2s] I've vided coded these slides into existence.
+[4284.2s] This is one of the technical data I took on.
+[4287.2s] The real value there, that kernel of value is there.
+[4290.2s] And the ones that build for that will be the ones that survive.
+[4295.2s] So the direction that I see the AI industry going in.
+[4301.2s] And the direction that I encourage you to start thinking about your skills in is really over the next five years.
+[4306.2s] There's going to be a bifurcation.
+[4308.2s] Okay.
+[4309.2s] I'm just going to be honoring how I describe them as big and small.
+[4313.2s] Big AI will be what we see today with the large language models getting bigger in the desire to drive towards AGI.
+[4320.2s] The jaminize, the clods, the open AI's of the world are going to continue to drive bigger.
+[4326.2s] And bigger is better in the mindset of those companies towards achieving AGI or towards achieving better business value.
+[4334.2s] That's going to be one side of the branch.
+[4336.2s] The other side of the branch is I'm going to call it small.
+[4338.2s] We've all seen open source models.
+[4340.2s] I hate the term open source.
+[4342.2s] Let me call them open weights.
+[4344.2s] Or let me call them self-hostable.
+[4346.2s] Models are becoming, they're exploding onto the landscape.
+[4350.2s] I read an article recently about why combinator, that 80% of the companies in why combinator were using small models from China in particular.
+[4358.2s] So the Chinese models in particular are doing really well.
+[4363.2s] Probably because of the overall landscape they're not leaning into the large models the same way as the West is.
+[4368.2s] I see that by a fraction happening.
+[4370.2s] China has that head start on the small models.
+[4372.2s] That may last, it may not.
+[4374.2s] I don't know.
+[4375.2s] But the point is we're heading in that particular direction of, I'm going to call them a bit small now.
+[4381.2s] Models that are hosted on your behalf by somebody else, like a GPT or a jaminier or a clod, or models that you can host your South Bureau needs.
+[4391.2s] As this side, right now is underserved, this bubble may burst.
+[4397.2s] This one right now is underserved and that this bubble will be later on.
+[4402.2s] And the major skills that I can see developers needing over the next two to three years on this side of the fence will be fine tuning.
+[4410.2s] So the ability to take an open source model and fine tune it for particular downstream tasks.
+[4417.2s] Let me give one concrete example of that that I've personally experienced.
+[4421.2s] I work a lot in Hollywood and I've worked a lot with studios making movies.
+[4425.2s] And one studio in particular I was lucky enough to sell a movie to.
+[4429.2s] It's still in pre-production.
+[4431.2s] It'll probably be in pre-production forever.
+[4433.2s] But one of the things I learned as part of that process was IP in studios is so protected.
+[4441.2s] It's not even funny.
+[4443.2s] I'm going to Google for James Cameron who created Avatar and the lawsuits that he's involved in of this person who apparently sent him a story many years ago about Blue Aliens and is now suing him for billions of dollars because obviously there were Blue Aliens and Avatar.
+[4459.2s] The level of IP protection in Hollywood is insane.
+[4462.2s] The opportunity with large language models is equally insane.
+[4467.2s] A lot of the focus is on large language models for creation, for storytelling, for rendering and all that.
+[4472.2s] But actually the major opportunity that they have is actually for analysis.
+[4476.2s] To take a look at synopses of movies and find out what works and what doesn't.
+[4481.2s] Why was this movie hit and this one wasn't?
+[4484.2s] What time of year was this one released and it became successful and this one wasn't?
+[4488.2s] And with the margin on movies being razor thin, that kind of analysis is huge.
+[4493.2s] But in order to do that kind of analysis you need to share the details of your movie with a large language model.
+[4498.2s] And they will absolutely not do that with a GPT or a Gemini or whatever because they're now sharing their IP with the third party.
+[4505.2s] Enter small models where they can self-host their own small model and they are getting smarter and smarter.
+[4510.2s] The seven B model of today is as smart as the 50 B model of yesterday.
+[4515.2s] A year from now, the seven B model of a year from now will be as smart as the 300 B model of yesterday year.
+[4522.2s] So they're moving in that direction of building using small self-hosted models which they can then find to an on downstream tasks.
+[4531.2s] Similar with other things where privacy is important, law offices, medical offices, all of those kind of things.
+[4536.2s] So those type of skills are fundamentally important going forward.
+[4540.2s] So that's the bifurcation that I'm seeing happening in AI.
+[4543.2s] The sooner bubble I think is in the bigger, non self-hosted, the later bubble is in the smaller self-hosted.
+[4549.2s] But either way for you for your career to avoid the impact of any bubble bursting, focus on the fundamentals, build those real solutions, understand the business side, and most of all diversify your skills.
+[4562.2s] Don't be that one trick pony who only knows how to do one thing.
+[4566.2s] I've worked with brilliant people who are fantastic at coding, a particular API or particular framework and then the industry moved on and they got left behind.
+[4576.2s] Okay, so yeah. When bubbles burst, that overall fall out. Kind of spoken about it a little bit already.
+[4582.2s] Funding evaporates, hiring freezes become layoffs, projects get cancelled, talent floods the market.
+[4587.2s] Yep.
+[4588.2s] So I'm going to put a question from the last slide.
+[4591.2s] I'm going to put the last layer of schools.
+[4593.2s] I have heard a little bit about how you can get it through the main, and they are very, very specific.
+[4598.2s] I gave a lot of people for the first discipline.
+[4601.2s] Like I call that the top.
+[4603.2s] So I think hiring people would be very specific for them that they weren't able to do anything.
+[4608.2s] So how do you think, how is it important to do,
+[4614.2s] like if I were to find skills versus like actually like folks, for example,
+[4619.2s] that allows versus like computer vision or versus like various specific options?
+[4625.2s] Right. So I mean I think, so the question was around Nvidia in particular, a hiring for a very specific, very narrow scenario.
+[4631.2s] So then the question is how important is it for you to become an expert in an narrow scenario versus diversifying your skills?
+[4637.2s] I would always argue it's still better to diversify your skills because that one narrow scenario is only that one narrow scenario.
+[4643.2s] And you're putting all your eggs into one basket, video be a fantastic company to work for,
+[4648.2s] nothing against them in any way.
+[4650.2s] But if you put all of your eggs into that basket and you don't get it, then what?
+[4654.2s] Right. So I think the idea of really being able to, if you are passionate about a thing to be very deep in that thing is very, very good.
+[4663.2s] But to only be able to do that thing, I think, you know, I would always encourage to be diversified.
+[4669.2s] And when I say diversified, like you're saying LLMs or computer vision or anything like that, I think that means that's one part of it.
+[4675.2s] But it's like that knowledge of models and how to use them.
+[4678.2s] To me, it's a unique skill.
+[4680.2s] The diversification of skills is breaking outside of that.
+[4684.2s] Also to be able to think, okay, what about building applications on top of these?
+[4687.2s] What does scaling and application look like?
+[4690.2s] What does software engineering in this case look like?
+[4692.2s] What about user experience and user experience skills?
+[4695.2s] Because it's all very well to build a beautiful application, but if nobody can use it, I'm looking at you, Microsoft Office.
+[4701.2s] I hear that, you know, there's stuff like that that you just, you know, that's what I really mean about diversifying beyond.
+[4707.2s] So even in that like mono example within video to be able to break out of like that one particular example.
+[4712.2s] But to show skills in other areas that are of value, I think is really important.
+[4718.2s] Okay.
+[4719.2s] As we're just running a little bit.
+[4721.2s] So yeah, I just wanted to kind of gone into it a little bit already.
+[4725.2s] But I'm a massive advocate for small AI.
+[4727.2s] I really do believe small AI is the next big thing.
+[4730.2s] Because we're moving into a world and this is part of the job that I do at ARM is what kind of moving into a world of like AI everywhere all at once.
+[4738.2s] So there's a traditional and it's interesting you just brought up in video because there's a traditional conception that compute platforms are CPU plus GPU when it comes to AI.
+[4748.2s] But that's also changing.
+[4750.2s] CPU general purpose GPU specialists.
+[4752.2s] But for example in mobile space there's massive innovation being done with a technology called SME.
+[4759.2s] A scalable matrix extensions.
+[4761.2s] And what SME is all about is really allowing you to bring AI workloads and put them on the CPU.
+[4767.2s] The front runners in this are a couple of Chinese phone vendors.
+[4771.2s] Vivo and Oppo who've just recently released phones with SME enabled chips.
+[4777.2s] And what's magical about these is that they don't need to have a separate external chip drawing extra power, taking up extra footprint space just to be able to run AI workloads.
+[4787.2s] And be the CPU of course being a low power pulling thing, being able to run AI workloads on that.
+[4793.2s] They've been able to build interesting new scenarios.
+[4795.2s] And if I talk about one in particular there's a company called AliPay.
+[4799.2s] And AliPay had an application where you would, and we've all seen these apps where you can go through your photographs.
+[4806.2s] And you can search for a particular thing.
+[4808.2s] Places A8 sushi or something along those lines and use that to create a slideshow.
+[4813.2s] All of those require a back end service.
+[4816.2s] So your photographs are hosted on Google Photos or Apple Photos or something like that.
+[4821.2s] And that back end service runs the model that you can search against it and be able to do the assembly of them.
+[4826.2s] What AliPay wanted to do was say there are three problems with this.
+[4830.2s] Problem number one privacy.
+[4832.2s] You have to share your photos with a third party.
+[4834.2s] Problem number two latency.
+[4836.2s] You've got to upload those photos.
+[4837.2s] You've got to send the thing.
+[4838.2s] You've got to have the back end do the thing.
+[4840.2s] And then you've got to download the results from the thing.
+[4842.2s] And then number three is building that cloud service and standing that up cost time and money.
+[4848.2s] So if they could move all of this onto the device itself, now the idea was they could run a model on the device that searches the photos on the device.
+[4856.2s] You don't have the latency.
+[4858.2s] And business perspective, they're now saving the money on creating this stand-up service.
+[4863.2s] They're now have AI running on the CPU in order to be able to do that.
+[4866.2s] Apple are also people who've invested heavily in this scalable matrix extensions.
+[4871.2s] You see whenever they talk about, if you've ever watched a WWDC or anything like that,
+[4875.2s] when they talk about the new A series chips and M series chips about the neural cores and those kind of things in them,
+[4881.2s] that's part of the idea.
+[4883.2s] So to think about breaking that habit that we've gotten into where you need a GPU to be able to do AI,
+[4889.2s] is part of the trend that the world is heading in.
+[4892.2s] Apple are probably one of the leaders in that.
+[4894.2s] I'm very, very bullish on Apple and Apple intelligence as a result.
+[4898.2s] And from the AI perspective, and seeing that trend and following that vector to its logical conclusion,
+[4906.2s] as models are getting smaller, embedded intelligence getting everywhere isn't a pipe dream.
+[4913.2s] It isn't sci-fi anymore.
+[4914.2s] It's going to be a reality that we'll be seeing very, very shortly.
+[4917.2s] So that idea of that convergence of AI because of the ability of smaller models getting smarter and lower power devices being able to run them,
+[4926.2s] we see that convergence hitting and I see massive opportunity there.
+[4930.2s] So one last part and just going back to agents for a moment,
+[4934.2s] I think the one thing that I always say is like a hidden part of artificial intelligence is really what I like to call artificial understanding.
+[4942.2s] And when you can start using models to understand things on your behalf,
+[4946.2s] and when they understand them on your behalf to be able to craft,
+[4950.2s] from that understanding new things, you can actually develop superpowers where you're far more effective than ever before.
+[4956.2s] Be that creating code or creating other things.
+[4959.2s] I'm going to give one quick demo just so we can wrap up.
+[4962.2s] And I was talking earlier about generating video.
+[4967.2s] So this picture is, whoops.
+[4972.2s] Sorry that connection here is not very good. I lost it.
+[4978.2s] So here we go. This picture here is actually of my son playing ice hockey.
+[4983.2s] Then I took this picture and I was saying, okay, I think I'm very good at prompting.
+[4989.2s] And I wrote a nice prompt for this picture to get him.
+[4993.2s] He's in the middle of taking a slap shot.
+[4995.2s] He's got some beautiful flex on his stick.
+[4997.2s] And I asked it like, okay, it's a prompt like, you know, him scoring a goal.
+[5001.2s] What do you think happened? Shall we, shall we watch?
+[5005.2s] Let's see if it works.
+[5013.2s] This was the wrong video, but it still shows the same idea.
+[5017.2s] Because of poor prompting, because of poor understanding of my intent,
+[5022.2s] if I talk about it in a genetic sense, the arena that he was in,
+[5027.2s] which is a practice arena and doesn't have any people in it.
+[5030.2s] Sorry, pause it.
+[5033.2s] If I just rewind to here.
+[5037.2s] If we look up in this top right hand corner here,
+[5040.2s] this is basically where they store all the garbage.
+[5043.2s] But the AI didn't know that. I had no idea of it.
+[5046.2s] So assumed it was a full arena and it started painting people in.
+[5049.2s] And even though he shot a mile wide, everybody cheers.
+[5052.2s] And somehow he has two sticks in his hand instead of one.
+[5056.2s] And they forgot his name.
+[5058.2s] So I did not go through an a gantic workflow to do this.
+[5062.2s] I did not go through the steps of A, understand my intent.
+[5066.2s] B, once you understand my intent,
+[5068.2s] understand the tools that are available to you.
+[5070.2s] In this case, it's Vio.
+[5072.2s] And understand the intricacies of using Vio.
+[5074.2s] Make a plan of how to use them.
+[5076.2s] Make a plan of how to build a prompt for them.
+[5078.2s] And then use them and then reflect.
+[5080.2s] So I've been advising a startup that is working on movie creation
+[5085.2s] using AI.
+[5086.2s] And I want to show you a little sample here of a movie that
+[5089.2s] I've been working on with them.
+[5091.2s] Where the whole idea is if you want to have performances at a
+[5094.2s] virtual actors and actresses, you need to have a motion.
+[5097.2s] You need to be able to convey that emotion.
+[5099.2s] And you also need to be able to put that emotion in the context of
+[5103.2s] the entire story.
+[5104.2s] Because when you create a video from a prompt,
+[5107.2s] you're creating an eight second snippet.
+[5109.2s] That eight second snippet needs to know what's going on in the rest of the story.
+[5113.2s] So if I show this one for a moment,
+[5116.2s] and it's a little wooden at the moment, it's not really working perfectly.
+[5121.2s] I have professional actors who are friends who are advising me on this,
+[5124.2s] and they laughed at the performances.
+[5126.2s] But try to view it through the difference that we had from an
+[5130.2s] unagiantic prompt with the hockey player to this one.
+[5135.2s] So hopefully we can hear it.
+[5139.2s] I guess I can do the pub quiz after all.
+[5149.2s] They just shut me down.
+[5154.2s] I'm so close.
+[5158.2s] But they wouldn't listen.
+[5161.2s] I won't.
+[5162.2s] They never listen.
+[5164.2s] So here's the idea of, again, just thinking in terms of
+[5168.2s] agentic, as I was saying earlier, on breaking it into those steps.
+[5171.2s] That allowed me to use exactly the same engine as I was showing you
+[5174.2s] early on that failed to be able to show something that works and is
+[5178.2s] able to do things like portraying emotion that I just spoke about.
+[5182.2s] So I know we're a little bit over time, so sorry about that.
+[5185.2s] I can take any questions if anybody has any.
+[5187.2s] I see Andrew is here as well.
+[5188.2s] He's at the back.
+[5189.2s] And I just really want to say thank you so much for your attention.
+[5192.2s] I really appreciate it.
+[5194.2s] Thank you.
+[5201.2s] Yep.
+[5202.2s] So a great question just to repeat for the video.
+[5229.2s] How much of the improvement is from the use of an agentic workflow versus
+[5233.2s] just lack of hockey stuff in the training set for the failed one.
+[5238.2s] I'm not comparing like to like, so just using my gut.
+[5241.2s] When I looked at, when I broke this down into the workflow, they said,
+[5245.2s] okay, I created scenes like this one and they were awful when I just did it directly
+[5249.2s] for myself with no basis, no agentic, no artificial understanding.
+[5255.2s] And when I broke it down into the steps where it's like, okay, in this scene,
+[5259.2s] the girl is sitting on the bench and she's upset.
+[5262.2s] And the person is talking to her and he wants to comfort her.
+[5267.2s] Feeding that to a large language model along with the entire story and along with
+[5273.2s] the constraints that I had where the shot has to be eight seconds long,
+[5277.2s] clear dialogue and all of those kind of thing.
+[5279.2s] And then to understand my intent from that one,
+[5283.2s] the LLM ended up expressing a prompt that was far more loquacious than I ever would have.
+[5289.2s] That was far more descriptive than I ever would have.
+[5292.2s] The LLM had understanding of what makes it good shot,
+[5295.2s] what makes it good angle, what makes it good emotion.
+[5297.2s] Far more than I would have.
+[5299.2s] I could spend hours trying to describe it.
+[5301.2s] So that first step in the agentic flow of it, doing that for me and understanding my intent was huge.
+[5307.2s] The second step then is I, you know, the tools that it's going to use.
+[5310.2s] So I explicitly said which video engine I'm going to be using.
+[5313.2s] I was using Gemini as the LLM and hopefully Gemini is familiar with the deal.
+[5316.2s] You know, that kind of stuff.
+[5318.2s] So to understand the idiosyncrasies of doing things with the video.
+[5321.2s] What I learned, like for example,
+[5322.2s] the video is very bad at doing high action scenes,
+[5325.2s] but it's very good at doing slow camera polls to do emotion, as you saw in this case.
+[5330.2s] So the LLM knew that for me declaring I was using that as a tool and then further,
+[5334.2s] they built a prompt and then further refined the prompt from that.
+[5338.2s] And then the third part actually using the tool to actually generate it for me,
+[5342.2s] generating a video with something like video costs, I think, between $2 and $3
+[5346.2s] to generate like four videos in credits.
+[5348.2s] So the last thing I want to do is generate lots and lots and lots and lots of videos
+[5352.2s] and throw good money after bad.
+[5354.2s] But all of that token spend that I did earlier on to understand my intent
+[5358.2s] and then to make the plan for using the agent was saved in the back end
+[5362.2s] where it got it right, like, you know, maybe not get it right first time,
+[5366.2s] but it would very rarely take more than two or three tries to get something that was really, really nice.
+[5370.2s] So I think, you know, without comparing like with like,
+[5374.2s] I do think that plan of action and going through a workflow like that worked very, very well.
+[5380.2s] Any other questions, thoughts, comments?
+[5385.2s] Yep, I'll put it back.
+[5388.2s] What has surprised me the most about the AI industry over the years?
+[5395.2s] Oh, that's a good one.
+[5398.2s] I think what has surprised me the most and it probably shouldn't have surprised me
+[5403.2s] is how much hype took over.
+[5406.2s] I actually, I honestly thought a lot of people who are in important decision-making roles
+[5411.2s] and that kind of thing would be able to see the signal better than they did.
+[5416.2s] And I think the other part was that the desire to make immediate profits
+[5423.2s] as opposed to long-term gains also surprised me a lot.
+[5427.2s] Let me share one story in that space.
+[5430.2s] Was one of the things that after we, Andrew and I taught the TensorFlow specializations on Coursera
+[5436.2s] and after that Google launched a professional certificate
+[5440.2s] where the idea of this professional certificate was we'll give a rigorous exam.
+[5444.2s] And at the end of the rigorous exam, if you got the certificate,
+[5448.2s] it was a high prestige thing that would help you find work.
+[5452.2s] And particularly at the time when TensorFlow was a very highly demanded skill
+[5456.2s] in order to get work.
+[5458.2s] Running that program cost Google $100,000 a year.
+[5462.2s] Dropping the bucket, not a lot of money.
+[5465.2s] The good will that came out of it was immense.
+[5469.2s] I'll tell one story very quickly was there was a young man
+[5473.2s] and he went public in some advertising stuff that with Google that he lived in Syria.
+[5480.2s] And we all know there was a huge civil war in Syria over the last few years.
+[5485.2s] And he got the TensorFlow certificate.
+[5487.2s] He was one of the first in Syria to get it.
+[5489.2s] And it lifted him out of poverty where he was able to move to Germany
+[5493.2s] and get work at a major German farm.
+[5496.2s] And I met him at an event in Amsterdam where he told me his story.
+[5500.2s] And now because of the job that he had in this German farm,
+[5504.2s] he's able to support his family back home and move them out of the war-torn zone
+[5509.2s] into a peaceful zone.
+[5510.2s] All because he got this AI thing.
+[5514.2s] And there were countless stories like that.
+[5517.2s] Very inspirational, very beautiful stories.
+[5520.2s] But I think that surprised me then was sometimes the lack of investment in that.
+[5524.2s] Where there was no revenue being generated for the company out of that.
+[5527.2s] And it deliberately kept it revenue neutral so that the price of the exams could go down.
+[5532.2s] We wanted it to self-sustain.
+[5534.2s] It ended up not being revenue neutral and it ended up costing the company about 100,000 to 150,000 a year.
+[5539.2s] So they can't it.
+[5541.2s] And it's a shame because of all the potential goodwill that can come out of something like that.
+[5545.2s] But I think those were the two that immediately jumped in mind that have surprised me the most.
+[5549.2s] And I guess one other part that I would say is the people who've been able to be very successful with AI
+[5556.2s] who you wouldn't think would be the ones that would be successful with AI.
+[5560.2s] There's always been inspirational to me.
+[5562.2s] So allow me one more story.
+[5564.2s] I have a good friend.
+[5565.2s] I showed I saw here a moment ago.
+[5567.2s] I have a good friend who is a former professional I saw key player.
+[5570.2s] And any I saw key fans here?
+[5572.2s] Okay.
+[5573.2s] You know, it's a kind of a brutal sport, right?
+[5575.2s] You see a lot of fighting and a lot of stuff on the ice.
+[5578.2s] And he dropped out of school when he was 13 years old to focus on skating.
+[5582.2s] And he will always tell everybody that he's the dumbest person alive because he's uneducated.
+[5587.2s] He and I are complete opposites.
+[5589.2s] That's why we get on so well.
+[5591.2s] And he retired from ice hockey because of concussion issues.
+[5595.2s] And he now runs a nonprofit that ice rings for nonprofit.
+[5600.2s] And about three years ago, we were having a beer.
+[5603.2s] And he was like, so tell me about AI and tell me about this chat GPT thing.
+[5607.2s] Is it any good?
+[5608.2s] And I was like, you know, just sharing the whole thing.
+[5610.2s] Yes, it's good and all that kind of stuff.
+[5612.2s] And it was obviously a loaded question and I didn't know why.
+[5615.2s] But part of his job at his nonprofit is that every quarter he has to present to the board of directors the results of the operations so that they can be funded properly.
+[5624.2s] Because even though they're not on profit, there's still need money to operate.
+[5627.2s] And he was spending upwards of $150,000 a year to bring in consultants to kind of pull the data from all of the different sources.
+[5637.2s] They're pulling data from.
+[5639.2s] There's like machines in what's called the pump room that has a compressor that cools the ice.
+[5643.2s] And there were spreadsheets and there was accounts and all this kind of stuff.
+[5646.2s] And he was not tech savvy in any way.
+[5649.2s] But he like needed to process all this data.
+[5652.2s] So he did an experiment where he got chat GPT to do it.
+[5655.2s] And this was the loaded question.
+[5656.2s] I got to ask him he wasn't any good.
+[5658.2s] And so we talked through it a little bit.
+[5659.2s] And then he told me why.
+[5661.2s] And so I took a look at the results because he was uploading spreadsheets.
+[5664.2s] He was uploading PDFs and all this kind of thing.
+[5666.2s] And getting it to assemble a report.
+[5668.2s] And it takes him now about two hours to do the report himself with chat GPT.
+[5672.2s] And it worked brilliantly.
+[5674.2s] And 150,000 a year that he's saving on consulting is now going to underprivileged kids.
+[5680.2s] Right?
+[5681.2s] For hockey equipment, for ice skating equipment, for lessons and all of that kind of thing.
+[5685.2s] So it was taken out of the hands of an expensive consulting company and put into the hands of people.
+[5689.2s] Because of this guy.
+[5690.2s] And he says he's the dumbest person alive.
+[5692.2s] You know, but I hope he's not watching this video.
+[5694.2s] And he's like, you know, he, and I've told him afterwards that congratulations,
+[5699.2s] you're now a developer.
+[5700.2s] Right?
+[5701.2s] And he didn't like that.
+[5702.2s] But it's like surprises like that that the superpowers that were handed to somebody like him,
+[5709.2s] that he's not technical in any way, but he was able to effectively build a solution that saved his nonprofit 100 to 150,000 dollars a year.
+[5717.2s] And like, things like that are always surprising me in a very pleasant way.
+[5722.2s] Yeah?
+[5723.2s] Sorry, I'll get to you next.
+[5726.2s] Sorry.
+[5727.2s] Yeah.
+[5728.2s] Yeah.
+[5749.2s] So just repeat the question for the video.
+[5751.2s] For engineers, like us, sometimes it's easy to navigate the height to see the signal from the noise.
+[5755.2s] People, you know, who don't have the same training as us.
+[5758.2s] I think that's our opportunity to be trusted advisors for them and to really help them through that to understand it.
+[5765.2s] I think the biggest part in the hype story right now is just understanding the reward mechanism.
+[5771.2s] Right?
+[5772.2s] You know, everything rewards engagement rather than actual substance.
+[5775.2s] And to me, step one is seeing through that.
+[5778.2s] Like the story I just told about my friend, you know, he'd seen all this kind of stuff,
+[5782.2s] but he wasn't willing to bet his career on it.
+[5785.2s] You know, but he needed like that kind of advice around it and to kind of start peeling apart what he had done and what he did right and what he did wrong.
+[5791.2s] And, you know, so that positioning ourselves to be trusted advisors by not leaning into the same mistakes that the untrained people may be leaning into.
+[5799.2s] I think is the key to that.
+[5801.2s] And, you know, just understanding that the average person is generally very intelligent,
+[5806.2s] even if they may not be expert in a specific domain, and to key in on that intelligence and help them to foster and to grow that.
+[5814.2s] And, you know, navigate them through the parts where they'll have difficulty and let them shine in what they're very, very good at.
+[5820.2s] Right.
+[5822.2s] Over here, there was one.
+[5824.2s] Okay.
+[5828.2s] So, AI machine learning for scientific research, where is it a good idea and where should it be cautious?
+[5845.2s] Oh, my initial gut check would be, I think it's always a good idea.
+[5852.2s] Right.
+[5853.2s] I think, you know, there is no harm in using the tools that you have available to you,
+[5858.2s] but to always to just double check your results and double check your expectations against the grounded reality.
+[5864.2s] I've always been a fan of using automation in research as much as possible.
+[5870.2s] I'm glad you were at physics.
+[5872.2s] Many, many years ago, and I was actually very successful in the lab because I usually automated things through a computer that other people do handwriting and pen and paper with.
+[5880.2s] So, I could move quickly.
+[5882.2s] So, I know I am biased in that regard, but I would say, like, for most research, for the most part, I think, you know, use the most powerful tools you have available.
+[5890.2s] But check your expectations.
+[5896.2s] The story, actually, on that side was trivia question, porous country in Western Europe.
+[5902.2s] Anybody know?
+[5904.2s] What's that?
+[5906.2s] Western Europe.
+[5907.2s] There's whales.
+[5909.2s] So, I actually did my undergraduate in whales, and I went back to do some lectures in the university there.
+[5915.2s] And I met with a researcher there, and he was doing research into brain cancer, using computer imagery and using various types of computer imagery.
+[5925.2s] And I asked him, what's the biggest problem that you have?
+[5928.2s] What's the biggest blocker for your research?
+[5930.2s] And this is about eight years ago.
+[5932.2s] And his answer was access to a GPU.
+[5935.2s] And because, like, for him to be able to train his models and run his models, he needed to be able to access a GPA.
+[5942.2s] And the department that he was in had one GPU between 10 researchers, which meant that everybody got half a day.
+[5950.2s] Monday through Friday, and his half a day was Tuesday afternoon.
+[5953.2s] So, in his case, he would spend the entire time that wasn't Tuesday afternoon preparing everything for his model run, or his model training, or everything like that.
+[5960.2s] And then Tuesday afternoon, once he had access to the GPU, then he would do the training.
+[5964.2s] And then he would hope that in that time that he would train his model, and he would get the results that he wanted, otherwise he'd have to wait a week,
+[5971.2s] in order to get access to the GPU again.
+[5973.2s] And then I showed him Google Colab.
+[5975.2s] Anybody ever used Google Colab?
+[5977.2s] You know, and you can have a GPU in the cloud for free with that kind of thing.
+[5982.2s] And the poor guy is brain melted.
+[5984.2s] Because I took out my phone and I showed him a notebook running on my phone in Google Colab and training it on that.
+[5990.2s] And it changed everything for him research-wise.
+[5993.2s] And now it was a case of, and this was with Free Colab, he had much more than he had with his shared GPU.
+[5998.2s] So I think, you know, for someone like him, machine learning was an important part of his research, but he was so gated on it, that the ability to bring it to the computer.
+[6006.2s] The ability to widen access to that ended up like really, really advancing his research.
+[6011.2s] I don't know where it ended up, I don't know what he has done.
+[6013.2s] It has been a few years since then, but, you know, that story just came to mind when he asked the question.
+[6019.2s] Any more questions?
+[6021.2s] Any feel free to ask me anything?
+[6027.2s] Okay, at the front here?
+[6029.2s] I think the answer to that is yes.
+[6032.2s] It can be both, and it can be neither.
+[6035.2s] I mean, I think that ultimately the idea is that if, in my opinion, any tool can be used for any means, so the important thing is to
+[6058.2s] educate and inspire people towards using things for the correct means.
+[6063.2s] There's only so much governance can be applied, and sometimes governance can cause more problems than it sells.
+[6070.2s] So I always love to live my life by assuming good intent, but preparing for bad intent.
+[6078.2s] And in the case of AI, I don't think there's any difference there, that everything that I will do and everything that I would advise is assuming good intent that people would use it for good things,
+[6086.2s] but also to be prepared for it to be misused.
+[6090.2s] The bad examples that I showed earlier on, I think we're good intent rather than bad intent.
+[6096.2s] And most mistakes that I see like that are good intent being used mistakenly as opposed to bad intent, but I would say that's the only mantra that I can, the only advice that I can give, and that kind of thing is always assumed good intent, but prepare for bad intent.
+[6112.2s] The AI itself has no choice.
+[6114.2s] All right, it's how people use it.
+[6119.2s] Andrew, did you want closing comments or?
+[6121.2s] I didn't know where, but I'm going to have to use the question of the statement.
+[6128.2s] Thank you for all the questions of those games.

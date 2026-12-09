@@ -1,0 +1,1100 @@
+{
+  "vault": "C:\\Users\\jpana\\Documents\\HermesVault",
+  "files_scanned": 4377,
+  "findings": [
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "00-Continuity/_digest_scratch/win_mem_USER.md",
+      "line": 9
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "10-Fleet/FREEMODELS_LANE_DRAFT.md",
+      "line": 184
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "10-Fleet/FREEMODELS_LANE_DRAFT.md",
+      "line": 185
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "agency-agents/security/security-ai-generated-code-auditor.md",
+      "line": 72
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "agency-agents/security/security-ai-generated-code-auditor.md",
+      "line": 77
+    },
+    {
+      "severity": "critical",
+      "kind": "private-key",
+      "file": "agency-agents/security/security-senior-secops.md",
+      "line": 46
+    },
+    {
+      "severity": "critical",
+      "kind": "private-key",
+      "file": "agency-agents/security/security-senior-secops.md",
+      "line": 47
+    },
+    {
+      "severity": "critical",
+      "kind": "private-key",
+      "file": "agency-agents/security/security-senior-secops.md",
+      "line": 48
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "agency-agents/security/security-senior-secops.md",
+      "line": 60
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "agency-agents/testing/testing-api-tester.md",
+      "line": 77
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "agency-agents/testing/testing-performance-benchmarker.md",
+      "line": 93
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "Agent-Reach/tests/test_config.py",
+      "line": 76
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "Agent-Reach/tests/test_p0_cli.py",
+      "line": 35
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "Agent-Reach/tests/test_p0_cli.py",
+      "line": 65
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "codebase-memory-mcp/tests/test_security_strings_allowlist.sh",
+      "line": 99
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 32
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 61
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 90
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 119
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 148
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 177
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 212
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 241
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 270
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 299
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 328
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 357
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 386
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 415
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 444
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 473
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 502
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 531
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 565
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 599
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 628
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 657
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 686
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 715
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 744
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 773
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 802
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 831
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 860
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 889
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 918
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 947
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 976
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1005
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1034
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1063
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1092
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1121
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1150
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1179
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1214
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1243
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1277
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1306
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1335
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1364
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1393
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1422
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1451
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1480
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1509
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1538
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1567
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1602
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1637
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1672
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1701
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1730
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1759
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1788
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1817
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1846
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1875
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1904
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1939
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1968
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 1997
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2026
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2055
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2084
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2113
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2142
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2171
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2200
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2229
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2258
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2287
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2316
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2345
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2380
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2415
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2444
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2473
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2508
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2537
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2566
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2595
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2629
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2664
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2693
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2722
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2757
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2786
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2815
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2844
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2873
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2902
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2931
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2960
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 2989
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3018
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3047
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3076
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3105
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3134
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3163
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3192
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3221
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3250
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3285
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3314
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3343
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3372
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3401
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3430
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3459
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3488
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3517
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3551
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3580
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3609
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3638
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3667
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3696
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3725
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3754
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3783
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3818
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3847
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3876
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3905
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3934
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3963
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "DarkForest-Hunter-OpenAI/results/api_keys_result.json",
+      "line": 3998
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/skills/last30days/scripts/last30days.py",
+      "line": 2588
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/skills/last30days/scripts/last30days.py",
+      "line": 3006
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-base.js",
+      "line": 19
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/tests/test_corpus_source.py",
+      "line": 572
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/tests/test_doctor.py",
+      "line": 1438
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/tests/test_doctor.py",
+      "line": 1478
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/tests/test_doctor.py",
+      "line": 1479
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/tests/test_doctor.py",
+      "line": 1536
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "last30days-skill/tests/test_doctor.py",
+      "line": 1625
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/.agents/skills/bfl-api/references/code-examples/typescript-client.ts",
+      "line": 461
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/.agents/skills/remotion-best-practices/rules/maps.md",
+      "line": 68
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/.agents/skills/speech-to-text/references/realtime-client-side.md",
+      "line": 25
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/.claude/skills/bfl-api/references/code-examples/typescript-client.ts",
+      "line": 461
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/.claude/skills/remotion-best-practices/rules/maps.md",
+      "line": 68
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/.claude/skills/speech-to-text/references/realtime-client-side.md",
+      "line": 25
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/agency-agents/security/security-ai-generated-code-auditor.md",
+      "line": 72
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/agency-agents/security/security-ai-generated-code-auditor.md",
+      "line": 77
+    },
+    {
+      "severity": "critical",
+      "kind": "private-key",
+      "file": "OpenMontage/agency-agents/security/security-senior-secops.md",
+      "line": 46
+    },
+    {
+      "severity": "critical",
+      "kind": "private-key",
+      "file": "OpenMontage/agency-agents/security/security-senior-secops.md",
+      "line": 47
+    },
+    {
+      "severity": "critical",
+      "kind": "private-key",
+      "file": "OpenMontage/agency-agents/security/security-senior-secops.md",
+      "line": 48
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/agency-agents/security/security-senior-secops.md",
+      "line": 60
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/agency-agents/testing/testing-api-tester.md",
+      "line": 77
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/agency-agents/testing/testing-performance-benchmarker.md",
+      "line": 93
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "OpenMontage/tests/test_network_guard.py",
+      "line": 51
+    },
+    {
+      "severity": "critical",
+      "kind": "openai-style-key",
+      "file": "OpenMontage/tests/test_network_guard.py",
+      "line": 60
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/tests/contracts/test_seedance_ark_video.py",
+      "line": 346
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/tests/tools/test_fal_elevenlabs_music.py",
+      "line": 94
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/tests/tools/test_fal_elevenlabs_tts.py",
+      "line": 125
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/tests/tools/test_google_tts_scoped_key.py",
+      "line": 18
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/tools/graphics/atlas_image.py",
+      "line": 204
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/tools/video/atlas_video.py",
+      "line": 355
+    },
+    {
+      "severity": "review",
+      "kind": "credential-assignment",
+      "file": "OpenMontage/tools/video/veo_video.py",
+      "line": 547
+    }
+  ],
+  "finding_count": 182,
+  "git_remote": ""
+}

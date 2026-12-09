@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your Property — [FIX] Done</title>
+<style>
+  :root { --ink:#15202b; --muted:#5c6a79; --accent:#0a7d4f; --card:#fff; --bg:#f4f6f8; }
+  * { box-sizing:border-box; margin:0; }
+  body { font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+  .wrap { max-width:680px; margin:0 auto; padding:0 16px 48px; }
+  .render { width:100%; border-radius:0 0 14px 14px; display:block; }
+  h1 { font-size:1.35rem; margin:20px 0 6px; }
+  .addr { color:var(--muted); font-size:.95rem; margin-bottom:14px; }
+  .line { font-size:1.05rem; margin-bottom:8px; }
+  .spec { background:var(--card); border:1px solid #e2e7ec; border-radius:12px; padding:14px 16px; margin:18px 0; font-size:.95rem; }
+  .spec b { color:var(--accent); }
+  form { background:var(--card); border:1px solid #e2e7ec; border-radius:14px; padding:20px; margin-top:22px; }
+  label { display:block; font-size:.85rem; font-weight:600; margin:12px 0 4px; }
+  input, select { width:100%; padding:10px 12px; border:1px solid #cfd8e0; border-radius:8px; font-size:1rem; }
+  button { margin-top:18px; width:100%; background:var(--accent); color:#fff; border:0; border-radius:8px; padding:13px; font-size:1.05rem; font-weight:700; cursor:pointer; }
+  .fine { font-size:.78rem; color:var(--muted); margin-top:10px; }
+  .thanks { display:none; text-align:center; padding:28px 10px; }
+  .thanks h2 { margin-bottom:8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- 1. RENDER: full-bleed at top. Replace src with the HeliosGen render of THIS property. -->
+  <img class="render" src="RENDER_PLACEHOLDER.jpg" alt="Rendering of the property with the completed install">
+
+  <h1>[STREET ADDRESS]</h1>
+  <div class="addr">[CITY, STATE ZIP]</div>
+
+  <p class="line">This is your property with [the fix — e.g. a standby generator] done, sized for homes like yours.</p>
+
+  <!-- 2. CALC RESULT: credibility block, filled from the calculator -->
+  <div class="spec">
+    Sized for this home: <b>[XX] kW</b> · covers [what it powers] · typical install for this size:
+    <b>[$ range]</b> · [X]-day typical install.
+  </div>
+
+  <!-- 3. FORM: name / ZIP / phone / when would you like a quote. STAGED — posts nowhere. -->
+  <form id="qform">
+    <label for="name">Name</label>
+    <input id="name" name="name" maxlength="80" autocomplete="name" required>
+    <label for="zip">ZIP code</label>
+    <input id="zip" name="zip" inputmode="numeric" maxlength="10" autocomplete="postal-code" pattern="\d{5}(-\d{4})?" required>
+    <label for="phone">Phone</label>
+    <input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel" required>
+    <label for="when">When would you like a quote?</label>
+    <select id="when" name="when">
+      <option>As soon as possible</option>
+      <option>This week</option>
+      <option>Next week</option>
+      <option>Just researching for now</option>
+    </select>
+    <button type="submit">See what it takes</button>
+    <p class="fine">No spam. One local, licensed installer follows up about your quote — that's it.</p>
+  </form>
+  <div class="thanks" id="thanks">
+    <h2>Got it 👍</h2>
+    <p>An installer will reach out about your quote. Your sizing summary is saved with your request.</p>
+  </div>
+</div>
+<script>
+// STAGED: local confirmation only, posts NOWHERE. No endpoint/storage/email until
+// Jeremy approves an operator deal in writing (see gs-repo/lead-form-fields.md).
+document.getElementById('qform').addEventListener('submit', function(e){
+  e.preventDefault();
+  this.style.display='none';
+  document.getElementById('thanks').style.display='block';
+});
+</script>
+</body>
+</html>
